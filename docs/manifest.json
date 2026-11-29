@@ -198,6 +198,19 @@
                 "troubleshooting",
                 "support"
               ]
+            },
+            {
+              "id": "app-cad-mode-and-pro-measure",
+              "title": "CAD Mode & Pro Measurement Guide",
+              "path": "docs/en/app-guide/cad-mode-and-pro-measure.md",
+              "summary": "2D sketching, extrude/cut/revolve, direct modeling, pattern, tolerance, and CAD measurement tools.",
+              "tags": [
+                "cad",
+                "sketch",
+                "extrude",
+                "measure",
+                "wall-thickness"
+              ]
             }
           ]
         },
@@ -347,6 +360,21 @@
                 "knowledge-hub",
                 "guides",
                 "hardware"
+              ]
+            },
+            {
+              "id": "web-b2b-mcp-embed",
+              "title": "MCP & E-Commerce Storefront Integration",
+              "path": "docs/en/web-guide/b2b-mcp-embed.md",
+              "summary": "Connect AI assistants via MCP or embed commercial-licensed 3D models with automatic weight-based pricing into your online store.",
+              "tags": [
+                "mcp",
+                "api-key",
+                "b2b",
+                "ecommerce",
+                "embed",
+                "shopify",
+                "pricing"
               ]
             }
           ]
@@ -917,6 +945,19 @@
                 "destek",
                 "hata-bildirimi"
               ]
+            },
+            {
+              "id": "app-cad-mode-and-pro-measure",
+              "title": "CAD Modu ve Profesyonel Ölçüm Rehberi",
+              "path": "docs/tr/app-guide/cad-mode-and-pro-measure.md",
+              "summary": "2B çizim, ekstrüzyon/kesme/döndürme, doğrudan modelleme, çoğaltma, tolerans ve CAD ölçüm araçları.",
+              "tags": [
+                "cad",
+                "sketch",
+                "extrude",
+                "olcum",
+                "et-kalinligi"
+              ]
             }
           ]
         },
@@ -1065,6 +1106,21 @@
                 "bilgi-portali",
                 "rehberler",
                 "donanim"
+              ]
+            },
+            {
+              "id": "web-b2b-mcp-embed",
+              "title": "MCP ve E-Ticaret Mağaza Entegrasyonu",
+              "path": "docs/tr/web-guide/b2b-mcp-embed.md",
+              "summary": "Yapay zeka asistanlarını MCP ile bağlayın veya ticari lisanslı 3D modelleri otomatik gramaj ve fiyat hesabıyla e-ticaret sitenize gömün.",
+              "tags": [
+                "mcp",
+                "api-key",
+                "b2b",
+                "e-ticaret",
+                "embed",
+                "shopify",
+                "fiyatlandirma"
               ]
             }
           ]
