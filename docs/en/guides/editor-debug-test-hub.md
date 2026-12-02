@@ -22,17 +22,19 @@ There is no menu entry and no keyboard shortcut; the toolbar button is the only 
 
 ## 2. What Is Inside
 
-The hub contains **43 manual test cases**, organised into seven groups:
+The hub contains **53 test cases**, organised into seven groups. **22 of them are automated**: a single command runs them and reports real pass/fail, so you only need to test the **31 manual** cases by hand.
 
-| Group | Cases |
-| --- | --- |
-| **Transform** | 6 |
-| **View** | 10 |
-| **Scene** | 7 |
-| **Paint** | 3 |
-| **Mesh** | 8 |
-| **File / Export** | 6 |
-| **Printer** | 3 |
+| Group | Cases | Automated |
+| --- | --- | --- |
+| **Transform** | 6 | 0 |
+| **View** | 10 | 9 |
+| **Scene** | 11 | 4 |
+| **Paint** | 5 | 2 |
+| **Mesh** | 12 | 3 |
+| **File / Export** | 6 | 3 |
+| **Printer** | 3 | 1 |
+
+Cases that are automated are still listed in the hub so you can see what is covered and why. Leave their status alone unless you are specifically re-checking them.
 
 Every case carries the same information:
 
@@ -41,6 +43,20 @@ Every case carries the same information:
 - **Related shortcuts** — the keyboard or toolbar equivalent, so you can test both paths.
 - **Status chips** — **Untested**, **Pass**, **Fail**, **Blocked**.
 - **Gut note** — a free-text field for anything the formal fields do not capture.
+
+### Automated coverage
+
+Each case record also knows **how it is verified**. A maintainer can run the whole automated set in one go; every automated case is executed for real and reports back its own pass or fail with a duration, and the run ends with a line like:
+
+> `Summary: 22 pass, 0 fail, 31 manual (total 53)`
+
+What that means for you as a tester:
+
+- **Automated cases** have already been exercised on this build. Their pass/fail is trustworthy because it comes from an actual execution, not from someone ticking a box.
+- **Manual cases** are the remainder — behaviour that needs eyes on it (a painted surface looking right, a transform handle feeling correct, a printer responding). These are the ones worth your time.
+- If an automated case fails, it is a real defect: do not re-classify it by hand, report it.
+
+The automated set is deliberately conservative: a case is only automated once a stable check exists for it. Anything unproven stays manual, so a green summary never hides untested behaviour.
 
 ---
 

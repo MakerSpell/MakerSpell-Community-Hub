@@ -7,7 +7,7 @@
     "en",
     "tr"
   ],
-  "lastUpdated": "2026-11-18T17:45:00.000Z",
+  "lastUpdated": "2026-12-01T14:35:00.000Z",
   "locales": {
     "en": {
       "categories": [
@@ -210,6 +210,19 @@
                 "extrude",
                 "measure",
                 "wall-thickness"
+              ]
+            },
+            {
+              "id": "app-native-cad-workspace",
+              "title": "Native CAD Workspace (GPU Renderer)",
+              "path": "docs/en/app-guide/native-cad-workspace.md",
+              "summary": "WebView-free native GPU CAD window, automatic fallback, multicolor 3MF export, and troubleshooting.",
+              "tags": [
+                "cad",
+                "native",
+                "gpu",
+                "3mf",
+                "desktop"
               ]
             }
           ]
@@ -521,16 +534,31 @@
               "id": "guides-editor-debug-test-hub",
               "title": "The Editor Debug Test Hub (Debug Builds)",
               "path": "docs/en/guides/editor-debug-test-hub.md",
-              "summary": "Running the 43-case manual test checklist in debug builds, reading the progress header, and copying a markdown report.",
+              "summary": "Running the 53-case debug-build test checklist: 22 cases covered by one automated suite command, 31 verified by hand, plus reading the progress header and copying a markdown report.",
               "tags": [
                 "guide",
                 "editor",
                 "testing",
-                "debug"
+                "debug",
+                "automation"
               ],
               "screenshots": [
                 "assets/screenshots/web/viewer-debug-test-hub.png"
               ]
+            },
+            {
+              "id": "guides-launch-readiness-checklist",
+              "title": "Launch Readiness Checklist (Developer Tools)",
+              "path": "docs/en/guides/launch-readiness-checklist.md",
+              "summary": "Pre-launch sign-off checklist inside Developer Tools: running the 8 automated verification gates on desktop, checking 6 manual release gates, persisting reviewer comments, and exporting Markdown reports.",
+              "tags": [
+                "guide",
+                "launch",
+                "testing",
+                "debug",
+                "safety"
+              ],
+              "screenshots": []
             },
             {
               "id": "guides-editor-keyboard-shortcuts",
@@ -958,6 +986,19 @@
                 "olcum",
                 "et-kalinligi"
               ]
+            },
+            {
+              "id": "app-native-cad-workspace",
+              "title": "Yerel CAD Çalışma Alanı (GPU İşleyici)",
+              "path": "docs/tr/app-guide/native-cad-workspace.md",
+              "summary": "WebView'suz yerel GPU CAD penceresi, otomatik geri dönüş, çok renkli 3MF dışa aktarımı ve sorun giderme.",
+              "tags": [
+                "cad",
+                "native",
+                "gpu",
+                "3mf",
+                "masaustu"
+              ]
             }
           ]
         },
@@ -1267,16 +1308,31 @@
               "id": "guides-editor-debug-test-hub",
               "title": "Editör Hata Ayıklama Test Merkezi (Debug Sürümleri)",
               "path": "docs/tr/guides/editor-debug-test-hub.md",
-              "summary": "Debug sürümlerinde 43 vakalık manuel test listesini yürütme, ilerleme başlığını okuma ve markdown raporunu kopyalama.",
+              "summary": "Debug sürümlerinde 53 vakalık test listesini yürütme: 22 vaka tek otomatik suite komutuyla kapsanır, 31 vaka elle doğrulanır; ayrıca ilerleme başlığını okuma ve markdown raporunu kopyalama.",
               "tags": [
                 "guide",
                 "editor",
                 "testing",
-                "debug"
+                "debug",
+                "automation"
               ],
               "screenshots": [
                 "assets/screenshots/web/viewer-debug-test-hub.png"
               ]
+            },
+            {
+              "id": "guides-launch-readiness-checklist",
+              "title": "Lansmana Hazırlık Kontrol Listesi (Geliştirici Araçları)",
+              "path": "docs/tr/guides/launch-readiness-checklist.md",
+              "summary": "Geliştirici Araçları içindeki lansman onay listesi: masaüstünde 8 otomatik doğrulama kapısını çalıştırma, 6 manuel güvenlik/ödeme kontrolünü işaretleme, yorum kaydetme ve Markdown raporu kopyalama.",
+              "tags": [
+                "guide",
+                "launch",
+                "testing",
+                "debug",
+                "safety"
+              ],
+              "screenshots": []
             },
             {
               "id": "guides-editor-keyboard-shortcuts",

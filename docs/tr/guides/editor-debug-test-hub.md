@@ -23,17 +23,19 @@ Menü girişi ve klavye kısayolu yoktur; tek giriş yolu araç çubuğundaki d�
 
 ## 2. İçinde Neler Var?
 
-Merkezde yedi grupta düzenlenmiş **43 manuel test vakası** bulunur:
+Merkezde yedi grupta düzenlenmiş **53 test vakası** bulunur. Bunların **22 tanesi otomatiktir**: tek bir komut hepsini çalıştırıp gerçek geçti/kaldı sonucu verir; böylece elle test etmeniz gereken yalnızca **31 manuel** vaka kalır.
 
-| Grup | Vaka |
-| --- | --- |
-| **Dönüştürme (Transform)** | 6 |
-| **Görünüm (View)** | 10 |
-| **Sahne (Scene)** | 7 |
-| **Boyama (Paint)** | 3 |
-| **Mesh** | 8 |
-| **Dosya / Dışa aktarma** | 6 |
-| **Yazıcı** | 3 |
+| Grup | Vaka | Otomatik |
+| --- | --- | --- |
+| **Dönüştürme (Transform)** | 6 | 0 |
+| **Görünüm (View)** | 10 | 9 |
+| **Sahne (Scene)** | 11 | 4 |
+| **Boyama (Paint)** | 5 | 2 |
+| **Mesh** | 12 | 3 |
+| **Dosya / Dışa aktarma** | 6 | 3 |
+| **Yazıcı** | 3 | 1 |
+
+Otomatik vakalar da listede görünür; neyin kapsandığını ve neden kapsandığını görebilmeniz için. Özellikle yeniden kontrol etmiyorsanız durumlarını değiştirmeyin.
 
 Her vakada aynı bilgiler yer alır:
 
@@ -42,6 +44,20 @@ Her vakada aynı bilgiler yer alır:
 - **İlgili kısayollar** — klavye veya araç çubuğu karşılığı; böylece iki yolu da test edebilirsiniz.
 - **Durum etiketleri** — **Test edilmedi**, **Geçti**, **Kaldı**, **Engellendi**.
 - **İçgüdü notu** — resmî alanların yakalayamadığı her şey için serbest metin alanı.
+
+### Otomatik kapsam
+
+Her vaka kaydı ayrıca **nasıl doğrulandığını** bilir. Bir geliştirici otomatik setin tamamını tek seferde çalıştırabilir; her otomatik vaka gerçekten koşturulur ve kendi geçti/kaldı sonucunu süresiyle birlikte bildirir. Koşu şuna benzer bir satırla biter:
+
+> `Summary: 22 pass, 0 fail, 31 manual (total 53)`
+
+Bunun testçi olarak anlamı şudur:
+
+- **Otomatik vakalar** bu derlemede zaten çalıştırılmıştır. Sonuçları güvenilirdir çünkü gerçek bir koşudan gelir, birinin kutu işaretlemesinden değil.
+- **Manuel vakalar** kalanlardır — gözle bakılması gereken davranışlar (boyanmış yüzeyin doğru görünmesi, dönüştürme tutamacının doğru hissettirmesi, yazıcının yanıt vermesi). Asıl zamanınızı bunlara ayırın.
+- Bir otomatik vaka kaldıysa bu gerçek bir hatadır: elle yeniden sınıflandırmayın, bildirin.
+
+Otomatik set bilinçli olarak muhafazakârdır: bir vaka ancak onun için kararlı bir kontrol varsa otomatiğe alınır. Kanıtlanmamış her şey manuel kalır; böylece yeşil bir özet test edilmemiş davranışı asla gizlemez.
 
 ---
 

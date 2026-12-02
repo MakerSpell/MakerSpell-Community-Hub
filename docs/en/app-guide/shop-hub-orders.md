@@ -1,6 +1,14 @@
 # Shop Hub & E-Commerce Production Orders
 
-Designed for print-on-demand sellers and 3D printing service providers managing orders from Trendyol, Shopify, or custom online stores.
+Designed for print-on-demand sellers and 3D printing service providers managing orders from **Trendyol, N11, Hepsiburada, Çiçeksepeti, Pazarama, İdefix, Amazon, WooCommerce, Shopify, BigCommerce, eBay, PrestaShop, ikas, and Gumroad**.
+
+### Supported Store Connections
+- **Trendyol, N11, Hepsiburada & İdefix:** Connect directly with your Seller Office API key and secret for automatic product publishing and order syncing.
+- **Çiçeksepeti & Pazarama:** Connect directly using your seller API key or Client ID/Secret credentials to pull active orders.
+- **WooCommerce & BigCommerce:** Connect directly using your store URL and seller API credentials to pull active orders.
+- **Shopify:** Connect using your store's custom Dev Dashboard app credentials to publish products and sync orders.
+- **eBay & Amazon:** Connect via secure OAuth sign-in to publish listings and view incoming orders.
+- **PrestaShop, ikas & Gumroad (BETA):** Connect with your own store API key or client credentials — no central app required — to track orders and returns alongside your other stores.
 
 ---
 
@@ -32,4 +40,15 @@ Use the **"Print Shipping Label / Packing Slip"** action on any order detail car
   - *Verified 3D Seller Badge:* Corporate badge featuring your dynamic store name.
   - *Custom Store Logo:* Upload any PNG/JPG file from your device to display your custom brand.
 - **Layout & Fold Standards:** Seamless support for A5 two-fold thermal formats or A6 four-fold quarter-page layouts that tuck neatly into transparent courier pouches, complete with packing slips and buyer unboxing guidance.
+
+---
+
+## 4. Questions & Returns Inbox
+
+Manage customer questions and return requests from a single place.
+
+- **How to open it:** Tap the **Questions & Returns** card on the Shop Hub screen, or press the inbox icon in the top bar of the Orders screen.
+- **Customer Questions:** Answer questions from your Trendyol, Çiçeksepeti, Hepsiburada, N11, Pazarama, and İdefix stores directly inside the app. Keep in mind that Trendyol requires answers to be at least 10 characters long.
+- **Returns & Claims Tracking:** Follow return requests from Trendyol, Çiçeksepeti, Hepsiburada, N11, Pazarama, İdefix, WooCommerce, Shopify, BigCommerce, and eBay in one list. Approve returns from Trendyol, Çiçeksepeti, and Hepsiburada with a single tap.
+- **Automatic Notifications:** The app periodically checks for new questions and open return requests on your device and alerts you with in-app notifications. The same alert is never shown twice. Your API keys never leave your device.
 
