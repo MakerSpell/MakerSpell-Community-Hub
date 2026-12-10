@@ -7,7 +7,7 @@
     "en",
     "tr"
   ],
-  "lastUpdated": "2026-12-01T14:35:00.000Z",
+  "lastUpdated": "2026-12-10T12:19:08.230Z",
   "locales": {
     "en": {
       "categories": [
@@ -223,6 +223,22 @@
                 "gpu",
                 "3mf",
                 "desktop"
+              ]
+            },
+            {
+              "id": "app-rust-viewport",
+              "title": "The Rust Viewport: What Changed",
+              "path": "docs/en/app-guide/rust-viewport.md",
+              "summary": "How the native editor behaves, which platforms it covers, and what happens when it cannot start.",
+              "screenshots": [],
+              "tags": [
+                "app",
+                "editor",
+                "viewport",
+                "rust",
+                "android",
+                "windows",
+                "fallback"
               ]
             }
           ]
@@ -998,6 +1014,22 @@
                 "gpu",
                 "3mf",
                 "masaustu"
+              ]
+            },
+            {
+              "id": "app-rust-viewport",
+              "title": "Rust Görüntüleyici: Neler Değişti",
+              "path": "docs/tr/app-guide/rust-viewport.md",
+              "summary": "Yerel editörün davranışı, kapsadığı platformlar ve başlatılamadığında ne olduğu.",
+              "screenshots": [],
+              "tags": [
+                "app",
+                "editor",
+                "viewport",
+                "rust",
+                "android",
+                "windows",
+                "fallback"
               ]
             }
           ]
