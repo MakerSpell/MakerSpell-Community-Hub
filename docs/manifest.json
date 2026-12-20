@@ -7,7 +7,7 @@
     "en",
     "tr"
   ],
-  "lastUpdated": "2026-12-20T21:30:00.000Z",
+  "lastUpdated": "2026-12-20T22:49:04.906Z",
   "locales": {
     "en": {
       "categories": [
@@ -294,6 +294,21 @@
                 "plane-cut",
                 "import",
                 "export"
+              ]
+            },
+            {
+              "id": "app-hybrid-ms3mf-projects",
+              "title": "Hybrid .ms3mf Projects: CAD and Slice Settings in One File",
+              "path": "docs/en/app-guide/hybrid-ms3mf-projects.md",
+              "summary": "Save and reopen a project that keeps the CAD design, the exact geometry and the slice settings together with the printable mesh.",
+              "tags": [
+                "app",
+                "cad",
+                "project",
+                "ms3mf",
+                "import",
+                "export",
+                "slicer"
               ]
             }
           ]
@@ -1155,6 +1170,21 @@
                 "plane-cut",
                 "import",
                 "export"
+              ]
+            },
+            {
+              "id": "app-hybrid-ms3mf-projects",
+              "title": "Hibrit .ms3mf Projeleri: CAD ve Dilimleme Ayarları Tek Dosyada",
+              "path": "docs/tr/app-guide/hybrid-ms3mf-projects.md",
+              "summary": "CAD tasarımını, tam geometriyi ve dilimleme ayarlarını yazdırılabilir meshe birlikte saklayan projeyi kaydedin ve yeniden açın.",
+              "tags": [
+                "app",
+                "cad",
+                "project",
+                "ms3mf",
+                "import",
+                "export",
+                "slicer"
               ]
             }
           ]
