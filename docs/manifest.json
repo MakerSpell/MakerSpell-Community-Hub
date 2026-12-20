@@ -7,7 +7,7 @@
     "en",
     "tr"
   ],
-  "lastUpdated": "2026-12-10T12:19:08.230Z",
+  "lastUpdated": "2026-12-20T21:30:00.000Z",
   "locales": {
     "en": {
       "categories": [
@@ -129,6 +129,31 @@
               ]
             },
             {
+              "id": "app-mesh-editor-tools",
+              "title": "Mesh Editing Tools",
+              "path": "docs/en/app-guide/mesh-editor-tools.md",
+              "summary": "Simplify, emboss text, hollow with a drain hole, repair, drop to bed, merge, hide objects and per-object settings.",
+              "tags": [
+                "mesh",
+                "simplify",
+                "emboss",
+                "hollow",
+                "repair"
+              ]
+            },
+            {
+              "id": "app-multi-plate-and-profile-doctor",
+              "title": "Multiple Plates & Profile Doctor",
+              "path": "docs/en/app-guide/multi-plate-and-profile-doctor.md",
+              "summary": "Prepare several build plates with their own settings and check a profile for safety and printability with one click.",
+              "tags": [
+                "plates",
+                "profile",
+                "safety",
+                "diagnostics"
+              ]
+            },
+            {
               "id": "app-slicing-preferences",
               "title": "Slicing Settings & Slicer Preferences",
               "path": "docs/en/app-guide/slicing-and-preferences.md",
@@ -239,6 +264,36 @@
                 "android",
                 "windows",
                 "fallback"
+              ]
+            },
+            {
+              "id": "app-preflight-safety-gate",
+              "title": "Pre-Flight Diagnostics, Physical Safety Gate & Multi-Material Purge",
+              "path": "docs/en/app-guide/preflight-and-safety-gate.md",
+              "summary": "How to read the Pre-Flight risk score, apply safe fixes, clear a blocked physical safety gate, and understand multi-material purge savings.",
+              "tags": [
+                "app",
+                "preflight",
+                "safety",
+                "diagnostics",
+                "purge",
+                "multicolor",
+                "gcode"
+              ]
+            },
+            {
+              "id": "app-step-import-and-boolean-csg",
+              "title": "STEP Import, Boolean Operations & Connector Plane Cutting",
+              "path": "docs/en/app-guide/step-import-and-boolean-csg.md",
+              "summary": "Open STEP/STP files directly, combine or carve bodies with union, cut and intersect, and split a too-tall model with pin or dowel alignment connectors.",
+              "tags": [
+                "app",
+                "cad",
+                "step",
+                "boolean",
+                "plane-cut",
+                "import",
+                "export"
               ]
             }
           ]
@@ -795,6 +850,21 @@
               "screenshots": [
                 "assets/screenshots/web/viewer-auto-orient-options.png"
               ]
+            },
+            {
+              "id": "guide-calibration-tools",
+              "title": "Built-in Calibration Tools: Six Prints That Tune Your Printer",
+              "path": "docs/en/guides/calibration-tools.md",
+              "summary": "Open the Calibration window from the editor context menu and interpret all six calibration prints: temperature tower, flow rate, pressure advance, retraction, max volumetric speed, and tolerance.",
+              "tags": [
+                "guide",
+                "calibration",
+                "temperature",
+                "flow",
+                "retraction",
+                "tolerance",
+                "quality"
+              ]
             }
           ]
         }
@@ -920,6 +990,31 @@
               ]
             },
             {
+              "id": "app-mesh-editor-tools",
+              "title": "Mesh Düzenleme Araçları",
+              "path": "docs/tr/app-guide/mesh-editor-tools.md",
+              "summary": "Sadeleştirme, yazı kabartma, tahliye delikli içini boşaltma, onarım, tablaya oturtma, birleştirme, nesne gizleme ve nesne bazlı ayarlar.",
+              "tags": [
+                "mesh",
+                "simplify",
+                "emboss",
+                "hollow",
+                "repair"
+              ]
+            },
+            {
+              "id": "app-multi-plate-and-profile-doctor",
+              "title": "Çoklu Tabla & Profil Doktoru",
+              "path": "docs/tr/app-guide/multi-plate-and-profile-doctor.md",
+              "summary": "Kendi ayarlarıyla birden çok baskı tablası hazırlayın ve bir profili güvenlik ve yazdırılabilirlik açısından tek tıkla denetleyin.",
+              "tags": [
+                "plates",
+                "profile",
+                "safety",
+                "diagnostics"
+              ]
+            },
+            {
               "id": "app-slicing-preferences",
               "title": "Dilimleme Ayarları & Tercihler Kılavuzu",
               "path": "docs/tr/app-guide/slicing-and-preferences.md",
@@ -1030,6 +1125,36 @@
                 "android",
                 "windows",
                 "fallback"
+              ]
+            },
+            {
+              "id": "app-preflight-safety-gate",
+              "title": "Uçuş Öncesi Tanılama, Fiziksel Güvenlik Kapısı ve Çoklu-Malzeme Purge",
+              "path": "docs/tr/app-guide/preflight-and-safety-gate.md",
+              "summary": "Uçuş Öncesi risk puanını okuma, güvenli düzeltmeleri uygulama, durdurulan fiziksel güvenlik kapısını çözme ve çoklu-malzeme purge tasarrufunu anlama.",
+              "tags": [
+                "app",
+                "preflight",
+                "safety",
+                "diagnostics",
+                "purge",
+                "multicolor",
+                "gcode"
+              ]
+            },
+            {
+              "id": "app-step-import-and-boolean-csg",
+              "title": "STEP İçe Aktarma, Boolean İşlemleri ve Konnektörlü Düzlem Kesme",
+              "path": "docs/tr/app-guide/step-import-and-boolean-csg.md",
+              "summary": "STEP/STP dosyalarını doğrudan açın, birleştirme, kesme ve kesişimle gövdeleri birleştirin ya da oyun, çok yüksek bir modeli pin veya dowel hizalama konnektörleriyle ikiye bölün.",
+              "tags": [
+                "app",
+                "cad",
+                "step",
+                "boolean",
+                "plane-cut",
+                "import",
+                "export"
               ]
             }
           ]
@@ -1584,6 +1709,21 @@
               ],
               "screenshots": [
                 "assets/screenshots/web/viewer-auto-orient-options.png"
+              ]
+            },
+            {
+              "id": "guide-calibration-tools",
+              "title": "Dahili Kalibrasyon Araçları: Yazıcınızı Ayar Eden Altı Baskı",
+              "path": "docs/tr/guides/calibration-tools.md",
+              "summary": "Editör sağ-tık menüsünden Kalibrasyon penceresini açın ve altı kalibrasyon baskısının tamamını yorumlayın: sıcaklık kulesi, akış oranı, basınç ilerlemesi, geri çekme, maksimum hacimsel hız ve tolerans.",
+              "tags": [
+                "guide",
+                "calibration",
+                "temperature",
+                "flow",
+                "retraction",
+                "tolerance",
+                "quality"
               ]
             }
           ]

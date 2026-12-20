@@ -26,3 +26,35 @@ On a typical desktop the native editor renders a frame in well under a tenth of 
 
 - Support and seam painting performed in the new editor is not yet carried into the sliced file. Until that lands, paint supports/seams in the slicer you slice with, or expect them to be regenerated from settings.
 - A few arrangement options (auto-rotate while arranging, whole-plate auto-orient modes) are not yet available natively and are reported as unsupported instead of being silently ignored.
+
+---
+
+## Opening files directly in the viewport
+
+### Open a .gcode file without a model
+
+You can inspect a sliced file on its own, with no 3D model loaded:
+
+1. Choose **Open** and select a `.gcode` file (or drag it onto the window).
+2. The viewport clears the scene and draws the toolpaths straight from the file.
+3. Use the layer slider, the single-layer toggle, and the move scrubber to walk through the print.
+4. Switch to the **G-code** tab to read commands next to their line numbers.
+
+This is the fastest way to check a file you downloaded or received from someone else before you send it to a printer.
+
+> **Security tip:** A G-code file is a list of machine commands, not just a picture. Only preview and print files from sources you trust, and read the Pre-Flight and Safety Gate cards before sending.
+
+### Load an .obj file
+
+1. Choose **Open** and pick a `.obj` file.
+2. The mesh is loaded as a new object on the plate, and it can be moved, scaled, rotated, and sliced like any other model.
+
+OBJ files carry geometry and often no colour information, so materials are assigned from your own palette after loading.
+
+### Export a real binary STL
+
+1. Select the object (or objects) you want to export.
+2. Right-click and choose **Export as one STL** (single merged file) or **Export as STLs** (one file per object).
+3. Pick a destination and confirm.
+
+The exported file is a genuine binary STL that other slicers, CAD tools and online services open without complaint. Unit and orientation stay exactly as they are on the plate, so what you see is what you export.

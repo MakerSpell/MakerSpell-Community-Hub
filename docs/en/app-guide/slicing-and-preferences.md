@@ -29,3 +29,29 @@ For steep overhangs exceeding 45°:
 - **Tree Supports:** Organic branches that wrap around models, minimize contact scarring, and snap off cleanly.
 - **Normal Supports:** Vertical rectilinear scaffolding for wide horizontal overhangs.
 - **Build Plate Only:** Prevents supports from standing directly on delicate model details.
+
+---
+
+## 4. Role-Based G-code Preview Legend
+
+After slicing, the G-code preview colours every toolpath by its **role**. Next to each role you see how much filament it used and how much time it took, so you can tell instantly where your material is going.
+
+| Role | What it is | Why the number matters |
+| --- | --- | --- |
+| **Outer wall** | The visible outside surface. | The biggest driver of surface finish and print time. |
+| **Inner wall** | Walls just inside the outer one. | Adds strength; a very high share means thick perimeters. |
+| **Sparse infill** | Low-density internal lattice. | Usually cheap; raise the density only where strength is needed. |
+| **Solid infill** | Fully dense layers near top and bottom surfaces. | Can quietly dominate filament use on flat models. |
+| **Bridge** | Lines printed across open air. | Short spans print clean; long spans sag and need support. |
+| **Support** | Removable scaffolding under overhangs. | Pure waste after the print ends — reduce angle or use tree supports. |
+| **Travel** | Non-printing moves between features. | Long travel times hint at stringing and wasted seconds. |
+
+**How to use it:**
+
+1. Slice your model.
+2. Open the G-code preview and read the role table.
+3. If **Support** is unexpectedly large, lower the support angle or switch to tree supports.
+4. If **Travel** is large, use "Order by layer" or reduce the number of islands on the plate.
+5. If **Solid infill** is high, reduce the top/bottom shell layers before lowering overall infill density.
+
+> **Tip:** The same print can be checked for risk before you send it. See [Pre-Flight diagnostics & safety gate](preflight-and-safety-gate.md) for the risk score, the physical safety gate, and the multi-material purge summary.

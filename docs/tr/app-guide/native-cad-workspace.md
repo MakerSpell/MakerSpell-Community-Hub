@@ -43,6 +43,65 @@ açabilirsiniz; aynı anda yalnızca bir yerel CAD penceresi açık olabilir.
 Dışa aktarılan dosya atadığınız renkleri korur; dilimleyiciler ekranda
 gördüğünüz sonucun aynısını gösterir.
 
+## CAD modelini doğrudan dilimleyiciye gönderme
+
+Az önce modellediğiniz parçayı dilimlemek için artık dosyayı dışa aktarıp yeniden
+aktarmanız gerekmiyor:
+
+1. Modelinizi **CAD Modu**'nda bitirin.
+2. **Dilimleyiciye Gönder**'e basın.
+3. MakerSpell parçanızı bellekte dilimleyiciye devreder ve dilimlemeye hazır
+   şekilde dilimleyici sekmesine geri döner.
+
+Parçanız bir dışa aktarımla aynı 3MF hattından geçer; renkler ve gövde yapısı
+korunur. Dilimleyiciye ulaşılamazsa uygulama klasik yola düşer ve sessizce
+başarısız olmak yerine bunu kendi dilinizde bildirir.
+
+## Dosya içe ve dışa aktarma
+
+CAD çalışma alanı, uygulamanın geri kalanıyla aynı dosya dillerini iki yönde de
+konuşur:
+
+- **STEP içe aktar:** bir `.step` veya `.stp` dosyası açın; donmuş bir ağ değil,
+  düzenlenebilir CAD geometrisi olarak gelir. Sonrasında tüm araç setiyle
+  modellemeye devam edebilirsiniz.
+- **STEP dışa aktar:** parçanızı başka bir CAD programına taşımak veya bir
+  üreticiye göndermek istediğinizde STEP olarak kaydedin. Eğriler kesin kalır.
+- **STL dışa aktar:** parçanızı MakerSpell dahil her dilimleyici için
+  basılabilir bir ağ olarak kaydedin.
+- **3MF dışa aktar:** renkleri ve gövde yapısını bir arada koruyan proje
+  biçimini kaydedin.
+
+Her dışa aktarım, ekranda gördüğünüz birim ve yönelimi kullanır; yani dosya
+modelinizle birebir eşleşir.
+
+## Şekillendirme araçları: yuvarlatma, dairesel kesim ve boolean
+
+Gövde oluşturma ve dönüştürmenin ötesinde CAD çalışma alanı, bir parçayı
+mekanik tasarımın gerektirdiği gibi bitirebilir:
+
+- **Yuvarlatma (fillet):** yumuşatmak istediğiniz kenarları seçin ve bir yarıçap
+  verin. Keskin köşeler pürüzsüz geçişlere dönüşür; bu hem gerilim
+  yoğunlaşmasını kaldırır hem de çok daha temiz basılır. Çok detaylı modellerde
+  ağır yuvarlatma işi çalışma alanının en zorlu işlemidir, bu yüzden bitmesi
+  için bir an tanıyın.
+- **Dairesel kesim:** bir gövdeden tam geçen yuvarlak bir delik, cep veya
+  havşa açın. Önce profil çizmeden vida delikleri ve mil boşlukları
+  oluşturmanın hızlı yolu budur.
+- **Boolean birleştir, kes ve kesişim:** iki gövdeyi tek gövdede birleştirin,
+  birini diğerinden oyun veya yalnızca paylaştıkları hacmi tutun. Bir arada
+  olması gereken parçalar için birleştirmeyi, delik ve kanallar için kesmeyi,
+  bir modeli sınırlayıcı şekle kırpmak için kesişimi kullanın.
+
+Boolean ve kesimler tek bir yeni gövde üretir. Sonuç beklediğiniz gibi
+değilse geri alın ve tekrar denemeden önce iki gövdenin gerçekten üs üste
+bindiğini kontrol edin.
+
+Resimsiz adım adım anlatım, çok yüksek bir modeli hizalama pimiyle ikiye
+bölme dahil, için [STEP içe aktarma, Boolean işlemleri ve konnektörlü düzlem
+kesme](step-import-and-boolean-csg.md) sayfasına bakın.
+
+
 ## Sorun giderme
 
 | Belirti | Anlamı | Ne yapmalı |
@@ -50,6 +109,7 @@ gördüğünüz sonucun aynısını gösterir.
 | CAD Modu uygulama içi çalışma alanını açıyor | Yerel kütüphane bulunamadı | Uygulamayı yeniden kurun veya yerel CAD bileşeninin derlemenize dahil edildiğini doğrulayın |
 | Yerel pencere görünmüyor | Zaten bir pencere açık | Var olan CAD penceresini kapatıp yeniden deneyin |
 | Pencere hemen kapanıyor | Ekran kartı sürücüsü yüzey oluşturamadı | GPU sürücünüzü güncelleyip yeniden deneyin |
+| **Dilimleyiciye Gönder** hata veriyor | Parça devredilemedi | Modelinizde en az bir gövde olduğunu doğrulayıp yeniden deneyin; mesaj hangi adımın başarısız olduğunu söyler |
 
 ## İpuçları
 

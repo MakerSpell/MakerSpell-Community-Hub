@@ -20,10 +20,47 @@ MakerSpell üzerinden dilimlediğiniz (veya dışarıdan aktardığınız) 3D mo
 
 ---
 
-## 2. Safe-Mode Koruması Nedir?
+## 2. Donanım Güvenliği: Doğrulanmış Yazıcılar ve Yalnızca Yükle
 
-Eğer seçtiğiniz yazıcı henüz laboratuvarımız tarafından tam test edilmemiş bir model ise (örneğin Bambu Lab LAN modu veya özel Klipper kurulumları), sistem sizi korumak için **Safe-Mode** moduna geçer:
+MakerSpell, bir baskıyı yalnızca ekibimizin fiziksel olarak test ettiği donanımda kendiliğinden başlatır. Diğer tüm yazıcılar tasarım gereği korunur.
 
-- **"Yükle ve Yazdır"** butonu devre dışı bırakılır.
+**Doğrudan baskı başlatma için doğrulanmış modeller:**
+
+| Marka | Doğrulanmış modeller |
+| --- | --- |
+| Creality | **K1, K1C, K1 Max, K1 SE** |
+| Creality | **Hi, Hi Combo** |
+| Snapmaker | **U1** |
+
+Kendiniz kurduğunuz topluluk tarafından doğrulanmış yazıcı profilleri de aynı şekilde değerlendirilir: profil doğrulanmışsa **"Yükle ve Yazdır"** kullanılabilir.
+
+**Diğer tüm yazıcılarda** — Bambu Lab, Anycubic, Voron, Elegoo, Creality Ender-3 ve CR-10 ile Snapmaker A250 veya Artisan dahil — uygulama koruma amacıyla **Yalnızca Yükle (Upload Only)** modunu zorunlu tutar:
+
+- **"Yükle ve Yazdır"** butonu kilitlenir.
 - Yalnızca **"Yalnızca Yükle"** butonu aktif olur.
-- Dosya güvenle yazıcınıza aktarılır. Baskıyı başlatmak için yazıcınızın yanına gidip tablanın temiz olduğunu gözünüzle kontrol ettikten sonra ekrandan "Başlat" butonuna basmanız gerekir. Bu kural, olası kaza ve yangın risklerini önlemek için geliştirilmiştir.
+- Dilimlenmiş dosya güvenle yazıcıya aktarılır. Yazıcının yanına gidin, baskı yüzeyini gözünüzle kontrol edin, tutunmayı denetleyin ve işi yazıcının kendi ekranından başlatın.
+
+> **Neden?** Test etmediğimiz bir makinede baskıyı uzaktan başlatmak, nozulun tablaya çarpmasına, daha kötüsü gözetimsiz aşırı ısınmaya yol açabilir. Yazıcı ekranında bir ekstra dokunuş, bu güvenliğe değer.
+
+---
+
+## 2.1 66 Marka Genelinde Evrensel Makrolar
+
+MakerSpell **66 marka** için yazıcı profilleri içerir ve her biri, yazılımının gerçekten konuştuğu dille tanımlanır:
+
+- **Klipper** yazıcılar Klipper tarzı başlangıç, bitiş ve duraklatma makroları alır.
+- **Marlin** yazıcılar Marlin tarzı komut dizileri alır.
+- **RepRapFirmware** yazıcılar kendi lehçelerini alır.
+
+Bu sayede aynı dilimlenmiş dosya, ister Klipper bir K1'e, ister Marlin bir Ender-3'e, ister RepRapFirmware bir Duet kartına gitsin doğru davranır. Yazıcınız listede yoksa yazılım ailenize ve kart ölçünüze en yakın profili seçin ya da yazıcı ayarlarından kendi profilinizi oluşturun.
+
+---
+
+## 3. G-code Önizleme & Takımyolu İnceleme
+
+Dilimleme tamamlandığında (veya doğrudan bir `.gcode` dosyası açtığınızda), birleşik **G-code Preview** kartı tam baskı dökümünü ve etkileşimli oynatma kontrollerini sunar:
+
+- **Özet Metrikler ve Görünüm Anahtarları:** Tahmini baskı süresi, toplam filament ağırlığı, uzunluğu ve maliyetini tek bakışta görün. **Print Platform** (baskı tablası), **Nozzle** (nozul ucu), **Shells** (yarı saydam dış kabuk) veya **Lite Mode** (sadeleştirilmiş görünüm) anahtarlarını açıp kapatın; **Collapse** ile kartı daraltarak sahne alanı kazanın.
+- **Color Show (10 Renk Şeması) ve Görünürlük Filtreleri:** **Feature Type** (çizim özelliği), **Filament**, **Speed** (hız), **Flow** (akış), **Layer Height**, **Line Width**, **Layer Time**, **Layer Time (Log)**, **Fan Speed** ve **Temperature** (sıcaklık) modları arasında geçiş yapın. Rol ve filament tablolarındaki onay kutuları ile **Travel**, **Retraction**, **Unretraction**, **Wipe**, **Z Hop** ve **Seams** hareket filtrelerini kullanarak istediğiniz takımyolu türünü gizleyin veya gösterin; metrik modlarında alt renk skalasından minimum/maksimum değerleri takip edin.
+- **G-code Satır İnceleyici:** Paneldeki **G-code** sekmesine geçerek komutları satır numaralarıyla inceleyin, aktif adımın satırını takip edin veya belirli bir satıra doğrudan atlayın.
+- **Katman Kaydırıcısı, Tek Katman ve Adım Kaydırıcısı:** Sağ kenardaki dikey kaydırıcı ile istediğiniz katmana gidin, **Single layer** seçeneğiyle yalnızca aktif katmanı izole edin ve alt kısımdaki yatay adım kaydırıcısı ile aktif katmandaki nozul hareketlerini adım adım oynatın.

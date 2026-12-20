@@ -26,3 +26,35 @@ Tipik bir masaüstünde yerel editör, bir kareyi onda bir saniyeden çok daha k
 
 - Yeni editörde yapılan destek ve dikiş boyaması henüz dilimlenmiş dosyaya taşınmıyor. Bu gelene kadar destek/dikişleri dilimlediğiniz yazıcıda boyayın ya da ayarlarınızda yeniden üretilmelerini bekleyin.
 - Birkaç düzenleme seçeneği (düzenlerken otomatik döndürme, tüm tablaya otomatik yönlendirme modları) henüz yerelde kullanılamıyor ve sessizce yok sayılmak yerine desteklenmiyor olarak bildiriliyor.
+
+---
+
+## Dosyaları doğrudan görüntüleyicide açma
+
+### Model olmadan .gcode dosyası açma
+
+Dilimlenmiş bir dosyayı, hiçbir 3B model yüklemeden tek başına inceleyebilirsiniz:
+
+1. **Aç**'ı seçin ve bir `.gcode` dosyası seçin (veya pencereye sürükleyin).
+2. Görüntüleyici sahneyi temizler ve takımyollarını doğrudan dosyadan çizer.
+3. Katman kaydırıcısı, tek katman anahtarı ve adım kaydırıcısıyla baskının içinde gezinin.
+4. Komutları satır numaralarının yanında okumak için **G-code** sekmesine geçin.
+
+Bu, indirdiğiniz veya birinden aldığınız bir dosyayı yazıcıya göndermeden önce kontrol etmenin en hızlı yoludur.
+
+> **Güvenlik ipucu:** G-code dosyası bir resim değil, makine komutları listesidir. Yalnızca güvendiğiniz kaynaklardan gelen dosyaları önizleyip basın ve göndermeden önce Uçuş Öncesi ile Güvenlik Kapısı kartlarını okuyun.
+
+### .obj dosyası yükleme
+
+1. **Aç**'ı seçin ve bir `.obj` dosyası seçin.
+2. Ağ, tablaya yeni bir nesne olarak yüklenir; diğer modeller gibi taşınabilir, ölçeklenebilir, döndürülebilir ve dilimlenebilir.
+
+OBJ dosyaları geometri taşır, çoğu zaman renk bilgisi taşımaz; bu nedenle yüklemeden sonra malzemeler kendi paletinizden atanır.
+
+### Gerçek binary STL dışa aktarma
+
+1. Dışa aktarmak istediğiniz nesneyi (veya nesneleri) seçin.
+2. Sağ tıklayın ve **Export as one STL** (tek birleşik dosya) veya **Export as STLs** (her nesne için bir dosya) seçin.
+3. Bir hedef konum seçin ve onaylayın.
+
+Dışa aktarılan dosya, diğer dilimleyicilerin, CAD araçlarının ve çevrimiçi servislerin sorunsuz açtığı gerçek bir binary STL'dir. Birim ve yönelim tabladaki hâliyle kalır; yani ne görüyorsanız onu dışa aktarırsınız.
