@@ -5,16 +5,18 @@ yerel bir GPU işleyicisi üzerinde çalışabilir. Yerel işleyici modeli doğr
 ekran kartıyla çizer; böylece büyük çok gövdeli montajlar akıcı kalır ve
 tarayıcı tabanlı çalışma alanına göre çok daha az bellek kullanır.
 
-Bu kılavuz ekranda gördüğünüz CAD Stüdyosu'nda size yol gösterir: şerit,
-özellik ağacı, bağlam denetçisi, kamera kapsülü ve tarihçe zaman çizelgesi,
-ayrıca boş sahnede karşınıza çıkan hızlı başlangıç şeridi.
+Bu kılavuz ekranda gördüğünüz CAD Stüdyosu'nda size yol gösterir: profesyonel
+şerit, akıllı bağlam çubuğu, tam boy tarayıcı, bağlam denetçisi, kamera kapsülü
+ve tarihçe zaman çizelgesi.
 
 ## Neler kazanırsınız
 
 - Doğrudan GPU çizimi (tarayıcı motoru yok, sekme başına bellek yükü yok).
 - Çok renkli 3MF ve STL modeller özgün renk ve malzemeleriyle açılır.
-- Şerit, özellik ağacı, bağlam denetçisi, yüzen kamera kapsülü ve tarihçe
-  zaman çizelgesinden oluşan katmanlı bir CAD Stüdyosu düzeni.
+- Şerit, tarayıcı paneli, bağlam denetçisi, yüzen kamera kapsülü, akıllı bağlam
+  çubuğu ve tarihçe zaman çizelgesinden oluşan katmanlı bir CAD Stüdyosu düzeni.
+- Her şerit aracında büyük, renkli ve yüksek kontrastlı MakerSpell vektör
+  ikonları; böylece bir komutu bir bakışta tanırsınız.
 - Dışa aktardığınız dosyalar renk atamalarını korur.
 
 ## Yerel işleyici ne zaman başlar
@@ -42,49 +44,119 @@ açabilirsiniz; aynı anda yalnızca bir yerel CAD penceresi açık olabilir.
 
 ## CAD Stüdyosu çalışma alanı
 
-Çalışma alanı beş yüzeyden oluşur. Her biri 3B sahnenin üzerinde yarı saydam,
-cam görünümlü bir panelle yüzer; böylece modeliniz gri bir bloğun altında
-kalmaz.
+Çalışma alanı, yarı saydam cam görünümlü panellerle 3B sahnenin etrafında
+kurulur; böylece modeliniz gri bir bloğun altında kalmaz. Kullanacağınız
+yüzeyler şunlardır:
 
-### 1. Üstte iki katmanlı şerit
+1. Üstte Pro-CAD şeridi.
+2. Kamera kapsülünün üzerinde akıllı bağlam çubuğu.
+3. Solda tam boy tarayıcı paneli.
+4. Sağda bağlam denetçisi.
+5. Altta yüzen kamera ve görünüm kapsülü.
+6. Alt kenar boyunca tarihçe zaman çizelgesi.
+7. İhtiyaç duyduğunuzda klavye kısayolları penceresi.
 
-Şerit komuta merkezidir ve iki katmandan oluşur:
+### 1. Pro-CAD şeridi (Model ve Eskiz sekmeleri)
 
-- **Marka ve eylem satırı** MakerSpell CAD başlığını, **Dilimleyiciye Dön**
-  düğmesini, dışa aktarma menüsünü, **Geri Al** ve **İleri Al**'ı, motor durum
-  rozetini ve eskiz sırasında serbestlik derecesi rozetini taşır.
-- **Sekme ve araç satırı** çalışma alanı sekmelerini (**Model**, **Eskiz**,
-  **İncele**) ve altlarındaki gruplanmış araç düğmelerini gösterir: örneğin
-  **Oluştur** ve **Değiştir** gruplarında Eskiz, İncele ve Ölç eylemleri.
+Şerit komuta merkezidir ve sola hizalı bir araç şeridi olarak düzenlenir: her
+araç etiketli bir grubun içinde durur, gruplar ince dikey ayırıcılarla ayrılır ve
+her düğme büyük, renkli, yüksek kontrastlı bir MakerSpell vektör ikonu taşır.
 
-Kısa bir tur:
+Üst satır MakerSpell CAD başlığını, **Dilimleyiciye Dön** düğmesini, dışa
+aktarma menüsünü, **Geri Al** ve **İleri Al**'ı, motor durum rozetini ve eskiz
+sırasında serbestlik derecesi rozetini taşır.
 
-| Öğe | Size ne söyler |
+#### Model sekmesi
+
+Model sekmesi fikirlerin katıya dönüştüğü yerdir. Grupları soldan sağa:
+
+| Grup | Araçlar |
 | --- | --- |
-| **Motor rozeti** | Çalışma alanını hangi CAD motorunun yönettiğini ve meşgul mü hazır mı olduğunu. |
-| **Serbestlik derecesi** | Eskiz oturumu sırasında görünür. Eskizinizin kaç yöne hâlâ hareket edebildiğini sayar; tamamen kısıtlanmış eskiz sıfır gösterir. |
-| **Geri Al / İleri Al** | Komut geçmişinizde ileri geri adım atar. Aynı eylemler klavyede Ctrl+Z ve Ctrl+Y'dir. |
-| **Sekmeler** | Model katı araçlar için, Eskiz çizim ve kısıtlar için, İncele raporlar ve ölçüm için. |
+| **Eskiz** | Yeni Eskiz |
+| **Oluştur** | Ekstrüzyon, Döndür, Delik |
+| **Değiştir** | Yuvarlatma, Pah, Kabuk, Bas-Çek |
+| **Düzenle** | Taşı / Kopyala, Desen, Ayna |
+| **Yapılandır** | Parametreler, Konfigürasyon Tablosu |
+| **Kur** | Düzlem, Eksen, Nokta |
+| **Dışa Aktar** | Ekle, CAD Dışa Aktar |
 
-Aktif araçlar vurgu alt çizgisiyle parlar. Etiketini ve kısayolunu görmek için
-herhangi bir düğmenin üzerine gelin.
+#### Eskiz sekmesi
 
-### 2. Solda daraltılabilir Özellik Ağacı
+Eskiz sekmesi bir eskiz oturumu aktifken kullanılabilir ve sekmenin kendisi
+yeşil vurgu alır; böylece katı şekillendirdiğiniz değil çizim yaptığınız her an
+bilinir.
 
-Özellik ağacı belgenizde ne olduğunu yukarıdan aşağıya listeler:
+| Grup | Araçlar |
+| --- | --- |
+| **Oluştur** | Çizgi, Dikdörtgen, Daire, Yay, X-Çizgisi |
+| **Değiştir** | Seç, Kırp, Böl, Ötele, Yuvarlatma |
+| **Desen** | Ayna, Dairesel, Dikdörtgensel |
+| **Kısıtla** | Ölçülendir, ardından iki satırlı kısıt matrisi: birinci satırda Yatay/Dikey, Paralel, Dik, Çakışık ve Teğet; ikinci satırda Eşit, Sabitle, Eş merkezli, Orta nokta ve Simetri |
+| **Referans** | Yansıt, İncele |
+| **Şeridin sağ ucuna sabit** | **Eskizi Bitir** (yeşil) ve **İptal** |
 
-- **Orijin** ve temel düzlemler; her birinin kendi göz simgesi vardır.
-- **Eskizler**, o anda tuttukları profil sayısıyla birlikte.
-- **Gövdeler**, katı başına bir satır; her satırda görünürlük gözü ve silme
-  eylemi bulunur.
-- **Özellikler**, şimdiye kadar uygulanan modelleme adımlarının sayısı.
+**İptal ne yapar:** Eskizi İptal yalnızca mevcut eskiz oturumunda çizdiğiniz
+adımları temizler. Daha önce onayladığınız geometri aynen kalır; önceki bir
+eskizi asla geri almaz.
+
+#### Eskiz bağlam kartı
+
+Eskiz çizerken çalışma alanının sağındaki kompakt kart çizim seçeneklerini elinizin
+altında tutar:
+
+- **Çizgi tipi:** Normal, Yardımcı (Construction) veya Merkez çizgisi.
+- **Göster:** Kısıtlar, Ölçüler, Noktalar, Yakalama ve Yardımcı mod (X ile
+  işaretli) onay kutuları.
+- **Eylemler:** Eskizi İptal, Eskizi Bitir, Odaklan ve Dilimle.
+
+#### Dilimleyici araç çubukları çekilir
+
+Yüzen plaka araç çubukları CAD'e değil dilimleyiciye aittir. CAD moduna
+girdiğiniz anda kendiliğinden gizlenir ve tuvalin tamamını modele bırakır.
+Dilimleyiciye döndüğünüzde bıraktığınız gibi geri gelirler.
+
+### 2. Akıllı bağlam çubuğu
+
+Akıllı bağlam çubuğu kamera kapsülünün hemen üzerinde yüzer ve sahnede neyi
+seçtiğinize göre değişir. Bir sonraki adımda ihtiyaç duyacağınız komuta ulaşmanın
+en hızlı yolu budur:
+
+| Seçili olan | Sunulan kısayollar |
+| --- | --- |
+| Boş tuval | Yeni Eskiz, Kutu, Silindir, STEP İçe Aktar |
+| Aktif eskiz (seçim yok) | Çizgi, Dikdörtgen, Daire, Kırp, Odaklan, Eskizi Bitir |
+| Eskizde 1 öğe | Ölçülendir, Yatay/Dikey, Kırp, Ötele, Sil |
+| Eskizde 2 öğe | Paralel, Dik, Çakışık, Eşit, Teğet, Kırp, Ötele, Sil |
+| Kapalı profil | Ekstrüzyon, Döndür, Eskizi Düzenle, Sil |
+| 3B yüz | Yeni Eskiz, Ekstrüzyon / Bas-Çek, Öteleme Düzlemi, Kabuk |
+| 3B kenar | Yuvarlatma, Pah, Ölç |
+| Tek gövde | Taşı / Kopyala, Desen, Ayna, Kabuk, Dilimleyiciye Gönder |
+| Birden fazla gövde | Birleştir, Kes, Kesiştir, Taşı / Kopyala |
+
+Seçiminizi izlediği için şeritte araç aramanız nadiren gerekir: yumuşatmak
+istediğiniz kenarı seçin, Yuvarlatma zaten sizi bekliyor olsun.
+
+### 3. Tam boy tarayıcı paneli
+
+Masaüstünde tarayıcı, köşede küçük bir kutu olmak yerine üst şerit ile alt zaman
+çizelgesi arasındaki yüksekliği doldurur. Yine dar bir sol paneldir ve modele daha
+fazla yer açmak istediğinizde küçük bir **Tarayıcı** kapsülüne daraltabilirsiniz.
+
+- **Üstte canlı arama:** bir eskiz, gövde veya özellik adı yazın; ağaç siz
+  yazdıkça süzülür. Temizleme düğmesine tek tık her şeyi geri getirir.
+- **Belge Ayarları (mm):** belgenin birimleri, her zaman ilk satır.
+- **Adlandırılmış Görünümler (genişletilebilir):** Üst, Ön, Sağ ve İzometrik.
+  Birine tıklayın, kamera doğrudan o görünüme döner.
+- **Orijin:** XY, XZ ve YZ temel düzlemleri.
+- **Eskizler:** her eskiz ve altında kapalı profilleri.
+- **Gövdeler:** katı başına bir satır; görünürlük denetimi ve silme eylemi.
+- **Özellikler:** modelleme adımları; tarihçe zaman çizelgesini yansıtır.
 
 Bir satıra tıklayarak seçin ve sahnede vurgulayın; göz simgesine tıklayarak
-gizleyin veya gösterin. Panel başlığındaki daraltma okuna basarak ağacı tek bir
-**Tarayıcı** kapsülüne küçültüp sahneye daha fazla yer açabilirsiniz. Panel,
-çalışma alanı açık kaldığı sürece durumunu hatırlar.
+gizleyin veya gösterin. Panel, çalışma alanı açık kaldığı sürece durumunu
+hatırlar.
 
-### 3. Sağda Bağlam Denetçisi
+### 4. Sağda bağlam denetçisi
 
 Bir araç başlattığınızda seçenekleri modelin üzerini kapatmak yerine sağdaki
 denetçide görünür. Araca göre şunlarla karşılaşırsınız:
@@ -99,7 +171,7 @@ denetçide görünür. Araca göre şunlarla karşılaşırsınız:
 Denetçi açıkken de modeli döndürmeye ve yakınlaştırmaya devam edebilirsiniz;
 yani onaylamadan önce sonucu her zaman kontrol edebilirsiniz.
 
-### 4. Altta yüzen Kamera ve Görünüm kapsülü
+### 5. Yüzen kamera ve görünüm kapsülü
 
 Kapsül size tek tıkla gezinme sunar:
 
@@ -112,7 +184,7 @@ Kapsül size tek tıkla gezinme sunar:
 
 Aktif görünüm ve stil vurgulanır; neye baktığınızı her zaman bilirsiniz.
 
-### 5. Altta Tarihçe Zaman Çizelgesi
+### 6. Tarihçe zaman çizelgesi
 
 Uyguladığınız her modelleme adımı zaman çizelgesinde bir çipe dönüşür, sırasıyla:
 eskiz, ekstrüzyon, kesme, yuvarlatma, düzlem vb. Çipler durumlarına göre renk
@@ -130,27 +202,13 @@ Geri sarma, hiçbir şeyi silmeden modeli tam o andaki hâliyle gösterir. Sonra
 çipe sağ tıklayın. Parlayan bir işaret, geri sarma imlecinin şu an nerede
 durduğunu gösterir.
 
----
+### 7. Klavye kısayolları penceresi
 
-## Boş sahnede hızlı başlangıç
-
-Sahne boşken CAD moduna ilk girdiğinizde kamera kapsülünün üzerinde bir **Hızlı
-başlangıç** şeridi belirir. Dört tek tık başlangıç noktası sunar:
-
-| Düğme | Ne yapar |
-| --- | --- |
-| **Kutu** | Varsayılan boyutla bir kutu temeli başlatır. |
-| **Silindir** | Bir silindir temeli başlatır. |
-| **Eskiz** | Profil çizebilmeniz için eskiz düzlemi seçicisini açar. |
-| **STEP İçe Aktar** | Dosya seçiciyi açar ve bir STEP modelini düzenlenebilir geometri olarak getirir. |
-
-Şerit tam olarak "ilk ne yapmalıyım?" anını ortadan kaldırmak için oradadır: birini
-seçin, normal araç akışı devralır.
-
-İlk gövde, eskiz, özellik veya katman seçimi oluşur oluşmaz kendiliğinden
-gizlenir ve şeridi ya da zaman çizelgesini asla kapatmaz. Temiz bir sahne
-istiyorsanız şeridin sağındaki **×**'e basın; şerit o oturumun geri kalanında
-kapalı kalır ve uygulamayı bir dahaki açışınızda yeniden görünür.
+CAD Stüdyosu'nda herhangi bir yerde `?` tuşuna basın veya şeritteki kısayol
+düğmesini kullanın; sahnenin üzerinde yarı saydam bir kısayol rehberi belirir.
+Kayıtlar **Model**, **Eskiz**, **Kamera** ve **Tarihçe** olarak gruplanır; böylece
+çalışma alanından ayrılmadan ve akışınızı bozmadan bir sonraki adımın tuşuna
+bakabilirsiniz. Kapatın ve kaldığınız yerden devam edin.
 
 ---
 
@@ -279,7 +337,10 @@ başlamasını asla beklemeyin.
 | CAD Modu uygulama içi çalışma alanını açıyor | Yerel kütüphane bulunamadı | Uygulamayı yeniden kurun veya yerel CAD bileşeninin derlemenize dahil edildiğini doğrulayın |
 | Yerel pencere görünmüyor | Zaten bir pencere açık | Var olan CAD penceresini kapatıp yeniden deneyin |
 | Pencere hemen kapanıyor | Ekran kartı sürücüsü yüzey oluşturamadı | GPU sürücünüzü güncelleyip yeniden deneyin |
-| Hızlı başlangıç şeridi görünmüyor | Sahne boş değil veya şeridi kapatmışsınız | Gövdeleri ve eskizleri temizleyin ya da uygulamayı yeniden açın |
+| Eskiz sekmesi yok | Aktif bir eskiz oturumu yok | **Yeni Eskiz** ile bir tane başlatın; sekme çizim sırasında görünür ve **Eskizi Bitir** ile kapanır |
+| Akıllı bağlam çubuğu beklenmedik araçlar sunuyor | Geçerli seçim yapmak istediğiniz işle uyuşmuyor | Seçimi temizlemek için boş alana tıklayın, sonra üzerinde çalışmak istediğiniz eskiz öğesini, profili, yüzü, kenarı veya gövdeyi seçin |
+| Dilimleyicinin plaka araç çubukları kayboldu | CAD modundasınız | CAD açıkken bilerek gizlenirler; dilimleyiciye döndüğünüzde geri gelirler |
+| Kısayollar penceresi açılmıyor | CAD penceresinde klavye odağı yok | CAD penceresine bir kez tıklayın, sonra `?` tuşuna yeniden basın |
 | Bir panel kayboldu | Daraltılmış olabilir | Panel başlığındaki oku veya soldaki Tarayıcı kapsülünü kullanın |
 | **Dilimleyiciye Gönder** hata veriyor | Parça devredilemedi | Modelinizde en az bir gövde olduğunu doğrulayıp yeniden deneyin; mesaj hangi adımın başarısız olduğunu söyler |
 | Proje ayarları geri gelmedi | Dosya düz 3MF olarak kaydedilmiş | Hibrit proje olarak yeniden dışa aktarın ve `.ms3mf` dosyasını açın |
@@ -288,8 +349,12 @@ başlamasını asla beklemeyin.
 
 - Büyük modeller için yerel pencereyi kullanın; milyonlarca üçgeni çok daha az
   bellekle işler.
-- Modeli döndürürken özellik ağacını daraltın; küçük ekranlarda fazladan alan
-  çok şey değiştirir.
+- Modeli döndürürken tarayıcıyı daraltın; küçük ekranlarda fazladan alan çok şey
+  değiştirir.
+- Kaydırmak yerine tarayıcı aramasına bir ad yazın: eskizleri, gövdeleri ve
+  özellikleri anında süzer.
+- Bir kısayolu her unuttuğunuzda `?` tuşuna basın; rehber Model, Eskiz, Kamera ve
+  Tarihçe'yi tek yerde kapsar.
 - Eskiz çizerken serbestlik derecesi rozetini izleyin: sıfır, profilinizin
   tamamen tanımlı olduğu ve sonradan düzenlediğinizde kaymayacağı anlamına gelir.
 - Gövdeleri tek tek gizlemek yerine önceki bir durumu incelemek için geri

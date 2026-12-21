@@ -5,16 +5,19 @@ instead of the embedded browser. The native renderer draws the model with the
 graphics card directly, so large multi-body assemblies stay smooth and use far
 less memory than the browser-based workspace.
 
-This guide walks you through the CAD Studio you see on screen: the ribbon, the
-feature tree, the context inspector, the camera capsule and the history
-timeline, plus the quick-start strip that greets you on an empty scene.
+This guide walks you through the CAD Studio you see on screen: the professional
+ribbon, the smart context bar, the full-height browser, the context inspector,
+the camera capsule and the history timeline.
 
 ## What you get
 
 - Direct GPU drawing (no browser engine, no per-tab memory overhead).
 - Multicolor 3MF and STL models open with their original colors and materials.
-- A layered CAD Studio layout with a ribbon, a feature tree, a context
-  inspector, a floating camera capsule and a history timeline.
+- A layered CAD Studio layout with a ribbon, a browser dock, a context
+  inspector, a floating camera capsule, a smart context bar and a history
+  timeline.
+- Large, colorful, high-contrast MakerSpell vector icons on every ribbon tool,
+  so a command is easy to recognize at a glance.
 - Files you export keep their color assignments.
 
 ## When the native renderer starts
@@ -42,55 +45,126 @@ like; only one native CAD window can be open at a time.
 
 ## The CAD Studio workspace
 
-The workspace is built from five surfaces. Each one floats over the 3D scene
-with a translucent, glass-like panel, so your model is never buried under a grey
-block.
+The workspace is built around a 3D scene with translucent, glass-like panels, so
+your model is never buried under a grey block. These are the surfaces you will
+use:
 
-### 1. The two-tier ribbon at the top
+1. The Pro-CAD ribbon at the top.
+2. The smart context bar above the camera capsule.
+3. The full-height browser dock on the left.
+4. The context inspector on the right.
+5. The floating camera and view capsule at the bottom.
+6. The history timeline along the bottom edge.
+7. The keyboard shortcuts window, on demand.
 
-The ribbon is the command centre and it has two layers:
+### 1. The Pro-CAD ribbon (Model and Sketch tabs)
 
-- **The brand and action row** holds the MakerSpell CAD title, the **Back to
-  Slicer** button, the export menu, **Undo** and **Redo**, the engine status
-  pill and, while you are sketching, the degrees-of-freedom badge.
-- **The tab and tool row** holds the workspace tabs (**Model**, **Sketch** and
-  **Inspect**) and the grouped tool buttons underneath them, such as **Create**
-  and **Modify** groups with Sketch, Inspect and Measure actions.
+The ribbon is the command centre, and it is laid out as a left-aligned tool
+strip: every tool sits inside a labelled group, groups are separated by thin
+vertical dividers, and each button carries a large, colorful, high-contrast
+MakerSpell vector icon.
 
-A quick tour of the row:
+The top row keeps the MakerSpell CAD title, **Back to Slicer**, the export menu,
+**Undo** and **Redo**, the engine status pill and, while you are sketching, the
+degrees-of-freedom badge.
 
-| Element | What it tells you |
+#### The Model tab
+
+The Model tab is where ideas become solids. Its groups, from left to right:
+
+| Group | Tools |
 | --- | --- |
-| **Engine pill** | Which CAD engine is currently driving the workspace and whether it is busy or ready. |
-| **Degrees of freedom** | Appears during a sketch session. It counts the directions your sketch can still move; a fully constrained sketch shows zero. |
-| **Undo / Redo** | Steps through your command history. The same actions are on the keyboard as Ctrl+Z and Ctrl+Y. |
-| **Tabs** | Model for solid tools, Sketch for drawing and constraints, Inspect for reports and measurement. |
+| **Sketch** | New Sketch |
+| **Create** | Extrude, Revolve, Hole |
+| **Modify** | Fillet, Chamfer, Shell, Press Pull |
+| **Arrange** | Move / Copy, Pattern, Mirror |
+| **Configure** | Params, Config Table |
+| **Construct** | Plane, Axis, Point |
+| **Export** | Insert, Export CAD |
 
-Active tools glow with an accent underline. Hover any button to see its label
-and shortcut.
+#### The Sketch tab
 
-### 2. The collapsible Feature Tree on the left
+The Sketch tab is available while a sketch session is active, and the tab gets a
+green highlight so you always know you are drawing rather than shaping a solid.
 
-The feature tree lists what your document contains, from top to bottom:
+| Group | Tools |
+| --- | --- |
+| **Create** | Line, Rectangle, Circle, Arc, X-Line |
+| **Modify** | Select, Trim, Break, Offset, Fillet |
+| **Pattern** | Mirror, Circular, Rectangular |
+| **Constrain** | Dimension, then a two-row constraint matrix: Horizontal/Vertical, Parallel, Perpendicular, Coincident and Tangent in the first row; Equal, Fix, Concentric, Midpoint and Symmetry in the second |
+| **Reference** | Project, Inspect |
+| **Fixed at the right end of the ribbon** | **Finish Sketch** (green) and **Cancel** |
 
-- **Origin** and the base planes, each with its own eye icon.
-- **Sketches**, with the number of profiles they currently hold.
-- **Bodies**, one row per solid, each with a visibility eye and a delete action.
-- **Features**, the count of modelling steps applied so far.
+**What Cancel does:** Cancel Sketch only clears the steps you drew in the
+current sketch session. Geometry you confirmed earlier stays exactly as it was;
+it never rolls a previous sketch back.
+
+#### The sketch context card
+
+While you sketch, a compact card on the right side of the workspace keeps the
+drawing options within reach:
+
+- **Line type:** Normal, Construction or Centerline.
+- **Show:** check boxes for Constraints, Dimensions, Points, Snap and
+  Construction mode (marked with an X).
+- **Actions:** Cancel Sketch, Finish Sketch, Look At and Slice.
+
+#### Slicer toolbars step aside
+
+The floating plate toolbars belong to the slicer, not to CAD. As soon as you
+enter CAD mode they hide automatically and give the whole canvas to the model.
+Return to the slicer and they come back exactly as you left them.
+
+### 2. The smart context bar
+
+The smart context bar floats just above the camera capsule and changes with what
+you select in the scene. It is the fastest way to reach the command you are
+about to need:
+
+| What is selected | Shortcuts offered |
+| --- | --- |
+| Empty canvas | New Sketch, Box, Cylinder, Import STEP |
+| Active sketch, nothing selected | Line, Rectangle, Circle, Trim, Look At, Finish Sketch |
+| One sketch item | Dimension, Horizontal/Vertical, Trim, Offset, Delete |
+| Two sketch items | Parallel, Perpendicular, Coincident, Equal, Tangent, Trim, Offset, Delete |
+| A closed profile | Extrude, Revolve, Edit Sketch, Delete |
+| A 3D face | New Sketch, Extrude / Press Pull, Offset Plane, Shell |
+| A 3D edge | Fillet, Chamfer, Measure |
+| One body | Move / Copy, Pattern, Mirror, Shell, Send to Slicer |
+| Several bodies | Union, Cut, Intersect, Move / Copy |
+
+Because it follows your selection, you rarely have to hunt through the ribbon:
+select the edge you want to soften and Fillet is already waiting for you.
+
+### 3. The full-height browser dock
+
+On desktop, the browser fills the height between the top ribbon and the bottom
+timeline instead of sitting in a corner. It is still a narrow left panel, and you
+can collapse it to a small **Browser** capsule whenever you want more room for
+the model.
+
+- **Live search at the top:** type a sketch, body or feature name and the tree
+  filters as you type. One click on the clear button brings everything back.
+- **Document Settings (mm):** the document units, always the first row.
+- **Named Views (expandable):** Top, Front, Right and Isometric. Click one and
+  the camera turns straight to that view.
+- **Origin:** the XY, XZ and YZ base planes.
+- **Sketches:** each sketch, with its closed profiles listed underneath.
+- **Bodies:** one row per solid, with visibility control and a delete action.
+- **Features:** the modelling steps, mirroring the history timeline.
 
 Click a row to select it and highlight it in the scene; click the eye to hide or
-show it. Press the collapse arrow in the panel header to shrink the tree to a
-single **Browser** pill and give the scene more room. The panel remembers its
-state while the workspace stays open.
+show it. The dock remembers its state while the workspace stays open.
 
-### 3. The Context Inspector on the right
+### 4. The context inspector on the right
 
 When you start a tool, its options appear in the inspector on the right instead
 of covering the model. Depending on the tool you will see:
 
 - A plane picker, sketch text options, hole and offset-plane settings, parameter
   tables or modify options.
-- Colour-coded cards: cutting and destructive operations are marked red, normal
+- Color-coded cards: cutting and destructive operations are marked red, normal
   operations use the brand accent.
 - A **Confirm / Cancel** action bar at the bottom of every card. Confirm (green)
   applies the operation; Cancel (red) closes it and leaves your model untouched.
@@ -98,7 +172,7 @@ of covering the model. Depending on the tool you will see:
 You can keep rotating and zooming the model while the inspector is open, so you
 can always check the result before you confirm.
 
-### 4. The floating Camera & View capsule at the bottom
+### 5. The floating camera and view capsule
 
 The capsule gives you one-click navigation:
 
@@ -112,10 +186,10 @@ The capsule gives you one-click navigation:
 The active view and style are highlighted, so you always know what you are
 looking at.
 
-### 5. The History Timeline at the bottom
+### 6. The history timeline
 
 Every modelling step becomes a chip on the timeline, in the order you applied
-it: sketch, extrude, cut, fillet, plane and so on. Chips are colour-coded by
+it: sketch, extrude, cut, fillet, plane and so on. Chips are color-coded by
 state: active, rolled back, suppressed or cut.
 
 Use the rollback arrows at the left of the bar to step through the history:
@@ -127,32 +201,16 @@ Use the rollback arrows at the left of the bar to step through the history:
 
 Rolling back shows the model exactly as it was at that moment without deleting
 anything. Move forward again to bring the later features back, or right-click a
-chip to suppress a single step. A glowing marker shows where the rollback
-cursor currently sits.
+chip to suppress a single step. A glowing marker shows where the rollback cursor
+currently sits.
 
----
+### 7. The keyboard shortcuts window
 
-## Quick start on an empty scene
-
-The first time you enter CAD mode with nothing in the scene, a **Quick start**
-strip appears above the camera capsule. It offers four one-click starting
-points:
-
-| Button | What it does |
-| --- | --- |
-| **Box** | Starts a box primitive with the default size. |
-| **Cylinder** | Starts a cylinder primitive. |
-| **Sketch** | Opens the sketch plane picker so you can draw a profile. |
-| **Import STEP** | Opens a file picker and brings a STEP model in as editable geometry. |
-
-The strip is there to remove the "what do I do first?" moment: pick one, and the
-normal tool flow takes over.
-
-It hides itself automatically as soon as the first body, sketch, feature or
-layer selection exists, and it never covers the ribbon or the timeline. Press
-the **×** on the right of the strip if you prefer a clean scene; the strip stays
-dismissed for the rest of that session and appears again the next time you open
-the app.
+Press `?` anywhere in the CAD Studio, or use the shortcut button on the ribbon,
+and a translucent shortcut reference appears over the scene. Entries are grouped
+into **Model**, **Sketch**, **Camera** and **History**, so you can look up the key
+for your next step without leaving the workspace or breaking your flow. Close it
+and carry on exactly where you left off.
 
 ---
 
@@ -283,7 +341,10 @@ printing on its own.
 | CAD Mode opens the in-app workspace | The native library was not found | Reinstall the app, or check that the native CAD component was included in your build |
 | The native window does not appear | A window is already open | Close the existing CAD window and try again |
 | The window closes immediately | The graphics driver could not create a surface | Update your GPU driver and retry |
-| The quick-start strip does not appear | The scene is not empty, or you dismissed it | Clear the bodies and sketches, or reopen the app to bring it back |
+| The Sketch tab is missing | No sketch session is active | Start one with **New Sketch**; the tab appears while you draw and closes with **Finish Sketch** |
+| The smart context bar offers unexpected tools | The current selection does not match what you want to do | Click empty space to clear the selection, then select the sketch item, profile, face, edge or body you want to work on |
+| The slicer plate toolbars disappeared | You are in CAD mode | They hide on purpose while CAD is open and return when you go back to the slicer |
+| The shortcuts window does not open | The CAD window does not have keyboard focus | Click once on the CAD window, then press `?` again |
 | A panel is missing | It was collapsed | Press the panel header arrow, or the Browser pill on the left |
 | **Send to Slicer** reports an error | The part could not be handed over | Check that your model has at least one body, then retry; the message says which step failed |
 | Project settings did not come back | The file was saved as a plain 3MF | Re-export as a hybrid project and reopen the `.ms3mf` file |
@@ -292,8 +353,12 @@ printing on its own.
 
 - Use the native window for large models; it handles millions of triangles with
   much lower memory use.
-- Collapse the feature tree while you rotate the model; the extra space makes a
-  big difference on smaller screens.
+- Collapse the browser while you rotate the model; the extra space makes a big
+  difference on smaller screens.
+- Type a name into the browser search instead of scrolling: it filters sketches,
+  bodies and features instantly.
+- Press `?` whenever you forget a shortcut; the reference covers Model, Sketch,
+  Camera and History in one place.
 - Watch the degrees-of-freedom badge while sketching: zero means your profile is
   fully defined and will not move when you edit it later.
 - Use rollback to inspect an earlier state instead of hiding bodies one by one.
