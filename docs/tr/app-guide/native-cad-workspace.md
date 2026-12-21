@@ -140,18 +140,34 @@ istediğiniz kenarı seçin, Yuvarlatma zaten sizi bekliyor olsun.
 
 CAD modunda, eskiz aktif değilken doğrudan model üzerinde çalışabilirsiniz:
 
+- **Önce üzerine gelin:** fareyi bir yüzün veya kenarın üzerine getirin; tıklamadan
+  önce aydınlanır: yüzlerde yarı saydam mavi bir örtü, kenarlarda kalın parlak bir
+  dış çizgi ve imleç işaretçi şekline döner. Henüz hiçbir şey seçili değildir;
+  önizleme yalnızca tıklamanın neyi seçeceğini gösterir.
+- **Kenar yakalama yakınlaştırmayı izler:** modele yakınken hassas seçim
+  yaparsınız, uzaktayken de kenarlar kolay hedeflenir; her küçük kenar için
+  yakınlaştırmanız gerekmez.
 - **Bir yüze tıklayın** ve yüz seçilir. Çubuk yüz kısayollarına geçer; **Yeni
   Eskiz** önce düzlem seçtirmeden doğrudan o yüz üzerinde eskiz başlatır.
 - **Bir kenara tıklayın** ve kenar seçilir. Çubuk kenar kısayollarına geçer;
   **Yuvarlatma**, **Pah** ve **Ölç** seçtiğiniz kenarlar üzerinde doğrudan açılır.
 - **Tıklarken Shift tuşunu basılı tutun** ki seçime daha fazla yüz veya kenar
   eklensin. İlk tıklama seçimi başlatır; her Shift+tıklama onu genişletir.
-- **Seçimi temizleyin:** boş alana tıklayın, `Esc` tuşuna basın, bir eskiz
-  başlatın veya CAD modundan çıkın.
+- **Seçmek için tıklayın, döndürmek için sürükleyin:** kısa bir tıklama imlecin
+  altındaki yüzü veya kenarı seçer; model üzerinde sürüklemek kamerayı döndürür ve
+  asla yanlışlıkla seçim yapmaz.
+- **Vurguları temizleyin:** fare sahneden çıktığında kaybolurlar; ayrıca boş alana
+  tıklayarak, `Esc` tuşuna basarak, bir eskiz başlatarak veya CAD modundan çıkarak
+  da temizleyebilirsiniz.
 
 Seçili yüzler ve kenarlar sahnede vurgulanır; bir komutu çalıştırmadan önce
 seçiminizi kontrol edebilirsiniz. Birden fazla kenarı kabul eden araçlar, örneğin
 Yuvarlatma, seçili tüm kenarları birlikte kullanır.
+
+Kapalı profiller eskizin içinde de aynı şekilde çalışır: Seç aracı aktifken kapalı
+bir şeklin içine geldiğinizde alan hafifçe vurgulanır. Tıkladığınızda tüm profil
+güçlü yeşil vurguyla seçilir; **Ekstrüzyon** ardından doğrudan bu seçili alana
+uygulanır.
 
 ### 3. Tam boy tarayıcı paneli
 
@@ -359,6 +375,9 @@ başlamasını asla beklemeyin.
 | Yüze tıklayınca hiçbir şey seçilmiyor | Tıklama boş alana veya ızgaraya denk geldi | Gölgeli yüzeye nişan alın; seçilir seçilmez yüz vurgulanır |
 | Shift+tıklama seçimi genişletmek yerine değiştiriyor | Shift tıklamadan önce bırakılmış | Başka bir yüz veya kenar eklemek için tıklama sırasında Shift'i basılı tutun |
 | Yüz ve kenar kısayolları görünmüyor | Bir eskiz oturumu aktif | Eskizi bitirin veya iptal edin; 3B seçim kısayolları CAD modunda yalnızca eskiz aktif değilken görünür |
+| Seçim yapmaya çalışırken model dönüyor | Tıklamak yerine sürüklemişsiniz | İmleci sabit tutup bir kez tıklayın; kısa tıklama seçer, sürükleme kamerayı döndürür |
+| Üzerine gelme önizlemesi görünmüyor | İmleç boş alanda veya bir eskiz aktif | CAD modunda imleci bir yüzün ya da kenarın üzerine getirin; eskiz içinde Seç aracıyla kapalı bir alanın üzerine gelin |
+| Ekstrüzyon istediğim alanı yok sayıyor | Kapalı bir profil seçilmemiş | Seç aracı aktifken kapalı şeklin içine yeşile dönene kadar tıklayın, sonra Ekstrüzyon'u çalıştırın |
 | Dilimleyicinin plaka araç çubukları kayboldu | CAD modundasınız | CAD açıkken bilerek gizlenirler; dilimleyiciye döndüğünüzde geri gelirler |
 | Kısayollar penceresi açılmıyor | CAD penceresinde klavye odağı yok | CAD penceresine bir kez tıklayın, sonra `?` tuşuna yeniden basın |
 | Bir panel kayboldu | Daraltılmış olabilir | Panel başlığındaki oku veya soldaki Tarayıcı kapsülünü kullanın |
@@ -380,6 +399,10 @@ başlamasını asla beklemeyin.
 - Birden fazla kenarı Shift ile toplayın, sonra Yuvarlatma'yı hepsi için bir kez
   çalıştırın.
 - Seçimi bırakmak ve nötr kısayol setine dönmek için `Esc` tuşuna basın.
+- Tıklamadan önce ön-vurguyu izleyin: mavi yüz örtüsü veya kalın kenar çizgisi tam
+  olarak neyin seçileceğini gösterir.
+- Eskizde kapalı bir alanı seçip Ekstrüzyon'u tek adımda çalıştırın; profili
+  yeniden çizmeniz gerekmez.
 - Eskiz çizerken serbestlik derecesi rozetini izleyin: sıfır, profilinizin
   tamamen tanımlı olduğu ve sonradan düzenlediğinizde kaymayacağı anlamına gelir.
 - Gövdeleri tek tek gizlemek yerine önceki bir durumu incelemek için geri
