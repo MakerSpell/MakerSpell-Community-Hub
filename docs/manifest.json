@@ -7,7 +7,7 @@
     "en",
     "tr"
   ],
-  "lastUpdated": "2026-12-20T22:49:04.906Z",
+  "lastUpdated": "2026-12-21T14:05:00.000Z",
   "locales": {
     "en": {
       "categories": [
@@ -248,6 +248,19 @@
                 "gpu",
                 "3mf",
                 "desktop"
+              ]
+            },
+            {
+              "id": "app-pro-slicer-features",
+              "title": "Pro Slicer Features: Surface, Quality & Adhesion",
+              "path": "docs/en/app-guide/pro-slicer-features.md",
+              "summary": "Fuzzy skin, spiral vase mode, support ironing, bridging, gap fill, draft shield, raft and pressure advance in one panel.",
+              "tags": [
+                "slicing",
+                "surface",
+                "bridging",
+                "adhesion",
+                "calibration"
               ]
             },
             {
@@ -1124,6 +1137,19 @@
                 "gpu",
                 "3mf",
                 "masaustu"
+              ]
+            },
+            {
+              "id": "app-pro-slicer-features",
+              "title": "Pro Dilimleme Özellikleri: Yüzey, Kalite & Yapışma",
+              "path": "docs/tr/app-guide/pro-slicer-features.md",
+              "summary": "Bulanık yüzey, spiral vazo modu, destek ütüleme, köprü, boşluk dolgusu, hava perdesi, raft ve basınç avansı tek panelde.",
+              "tags": [
+                "dilimleme",
+                "yuzey",
+                "kopru",
+                "yapisma",
+                "kalibrasyon"
               ]
             },
             {
