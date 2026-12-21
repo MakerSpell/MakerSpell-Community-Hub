@@ -171,6 +171,38 @@ hovering inside a closed shape highlights the area lightly. Click it and the
 whole profile is selected with a strong green highlight; **Extrude** then
 applies directly to that selected area.
 
+#### Automatic surface and hole recognition
+
+When you switch from the slicer or the editor into CAD mode, MakerSpell looks at
+the model automatically. On STL and 3MF imports this analysis turns a plain mesh
+into recognizable surfaces, cylindrical holes and clean edges, so you can edit
+it much more like a solid.
+
+A small readiness badge tells you what was found:
+
+| Badge | What it means for you |
+| --- | --- |
+| **Prismatic** | Flat, machine-like geometry. Almost everything is recognized, so faces, holes and edges are the easiest to edit. |
+| **Hybrid** | A mix of flat and curved surfaces. Most of the model can be edited as surfaces, while curved regions stay as they are. |
+| **Organic** | A sculpt-like shape. It stays safely in standard mesh editing; nothing is forced and no detail is lost. |
+
+Once surfaces are recognized you can:
+
+- **Select a whole face at once:** clicking anywhere on a smooth surface selects
+  the merged face, not one tiny triangle.
+- **Read a hole's size:** select the inside of a cylindrical hole and its
+  diameter appears as `Ø` followed by the value in millimetres.
+- **Resize Hole:** set a new diameter to fit a screw, a shaft or a heat-set
+  insert.
+- **New Sketch on Face:** start a sketch directly on the recognized face.
+- **Offset / Push-Pull:** thicken or move a face in a single step.
+- **Fillet / Chamfer:** round or bevel the recognized edges.
+
+Automatic solid-surface analysis switches on by itself as desktop engine updates
+roll out. If it is not available for a model, nothing breaks: standard face,
+edge and body selection keeps working exactly as before, and you can still edit
+the model with the classic tools.
+
 ### 3. The full-height browser dock
 
 On desktop, the browser fills the height between the top ribbon and the bottom
@@ -314,8 +346,8 @@ both directions:
 - **Import STEP:** open a `.step` or `.stp` file and it arrives as editable CAD
   geometry, not just a frozen mesh. You can keep modelling it with the full
   toolset afterwards.
-- **Export STEP:** save your part as STEP when you want to move it to another
-  CAD program or send it to a manufacturer. Curves stay exact.
+- **Export STEP:** coming in a future update. STEP keeps curves exact when you
+  move a part to another CAD program or send it to a manufacturer.
 - **Export STL:** save your part as a printable mesh for any slicer, including
   MakerSpell itself.
 - **Export 3MF:** save the project form, which keeps colours and body structure
@@ -383,6 +415,9 @@ printing on its own.
 | The model rotates when I try to select | You dragged instead of clicking | Keep the pointer still and click once; a short click selects, a drag orbits the camera |
 | The hover preview does not appear | The pointer is over empty space, or a sketch is active | Move the pointer onto a face or edge in CAD mode; inside a sketch, use the Select tool over a closed area |
 | Extrude ignores the area I meant | No closed profile was selected | With Select active, click inside the closed shape until it turns green, then run Extrude |
+| The readiness badge shows Organic | The model looks sculpted rather than mechanical | That is expected; it stays in standard mesh editing and you can keep selecting faces and edges manually |
+| Hole diameter is not shown | The hole was not recognized as cylindrical, or analysis is unavailable for this model | Click the inner wall of the hole directly; standard selection still works |
+| Resize Hole is missing | No cylindrical hole is selected | Select the inside of the hole until its diameter appears, then use Resize Hole |
 | The slicer plate toolbars disappeared | You are in CAD mode | They hide on purpose while CAD is open and return when you go back to the slicer |
 | The shortcuts window does not open | The CAD window does not have keyboard focus | Click once on the CAD window, then press `?` again |
 | A panel is missing | It was collapsed | Press the panel header arrow, or the Browser pill on the left |
@@ -407,6 +442,10 @@ printing on its own.
   edge outline shows exactly what will be selected.
 - In a sketch, select a closed area and run Extrude in one go instead of drawing
   the profile again.
+- The readiness badge is a quick hint: Prismatic models are usually the easiest
+  to edit as solids.
+- Click once on a smooth area to get the whole merged face; you do not need to
+  collect triangles one by one.
 - Watch the degrees-of-freedom badge while sketching: zero means your profile is
   fully defined and will not move when you edit it later.
 - Use rollback to inspect an earlier state instead of hiding bodies one by one.

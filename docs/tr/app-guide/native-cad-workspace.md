@@ -169,6 +169,38 @@ bir şeklin içine geldiğinizde alan hafifçe vurgulanır. Tıkladığınızda 
 güçlü yeşil vurguyla seçilir; **Ekstrüzyon** ardından doğrudan bu seçili alana
 uygulanır.
 
+#### Otomatik yüzey ve delik tanıma
+
+Dilimleyiciden veya düzenleyiciden CAD moduna geçtiğinizde MakerSpell modeli
+otomatik olarak inceler. STL ve 3MF içe aktarımlarında bu analiz düz bir ağı
+tanınabilir yüzeylere, silindirik deliklere ve temiz kenarlara dönüştürür; böylece
+modeli çok daha katı benzeri bir şekilde düzenleyebilirsiniz.
+
+Küçük bir hazırlık rozeti ne bulunduğunu söyler:
+
+| Rozet | Sizin için anlamı |
+| --- | --- |
+| **Prizmatik** | Düz, makine benzeri geometri. Neredeyse her şey tanınır; yüzler, delikler ve kenarlar en kolay düzenlenir. |
+| **Hibrit** | Düz ve eğri yüzeylerin karışımı. Modelin çoğu yüzey olarak düzenlenebilir; eğri bölgeler olduğu gibi kalır. |
+| **Organik** | Heykel benzeri bir şekil. Güvenle standart ağ düzenlemesinde kalır; hiçbir şey zorlanmaz ve detay kaybolmaz. |
+
+Yüzeyler tanındıktan sonra şunları yapabilirsiniz:
+
+- **Tüm yüzü tek seferde seçin:** pürüzsüz bir yüzeyin herhangi bir yerine
+  tıklamak, tek bir küçük üçgen yerine birleşik yüzü seçer.
+- **Deliğin ölçüsünü okuyun:** silindirik bir deliğin içini seçin; çapı `Ø` ve
+  ardından milimetre cinsinden değer olarak görünür.
+- **Deliği Yeniden Boyutlandır:** vida, mil veya ısı ile gömülen insert için yeni
+  bir çap girin.
+- **Yüzeyde Yeni Eskiz:** eskizi doğrudan tanınan yüzey üzerinde başlatın.
+- **Öteleme / Bas-Çek:** bir yüzeyi tek adımda kalınlaştırın veya taşıyın.
+- **Yuvarlatma / Pah:** tanınan kenarları yuvarlatın veya pahlayın.
+
+Otomatik katı yüzey analizi, masaüstü motor güncellemeleri yaygınlaştıkça kendi
+kendine açılır. Bir model için mevcut değilse hiçbir şey bozulmaz: standart yüz,
+kenar ve gövde seçimi eskisi gibi çalışır ve modeli klasik araçlarla düzenlemeye
+devam edebilirsiniz.
+
 ### 3. Tam boy tarayıcı paneli
 
 Masaüstünde tarayıcı, köşede küçük bir kutu olmak yerine üst şerit ile alt zaman
@@ -310,8 +342,8 @@ konuşur:
 - **STEP içe aktar:** bir `.step` veya `.stp` dosyası açın; donmuş bir ağ değil,
   düzenlenebilir CAD geometrisi olarak gelir. Sonrasında tüm araç setiyle
   modellemeye devam edebilirsiniz.
-- **STEP dışa aktar:** parçanızı başka bir CAD programına taşımak veya bir
-  üreticiye göndermek istediğinizde STEP olarak kaydedin. Eğriler kesin kalır.
+- **STEP dışa aktar:** gelecek bir güncellemede gelecek. Bir parçayı başka bir CAD
+  programına taşırken veya üreticiye gönderirken STEP eğrileri kesin tutar.
 - **STL dışa aktar:** parçanızı MakerSpell dahil her dilimleyici için
   basılabilir bir ağ olarak kaydedin.
 - **3MF dışa aktar:** renkleri ve gövde yapısını bir arada koruyan proje
@@ -378,6 +410,9 @@ başlamasını asla beklemeyin.
 | Seçim yapmaya çalışırken model dönüyor | Tıklamak yerine sürüklemişsiniz | İmleci sabit tutup bir kez tıklayın; kısa tıklama seçer, sürükleme kamerayı döndürür |
 | Üzerine gelme önizlemesi görünmüyor | İmleç boş alanda veya bir eskiz aktif | CAD modunda imleci bir yüzün ya da kenarın üzerine getirin; eskiz içinde Seç aracıyla kapalı bir alanın üzerine gelin |
 | Ekstrüzyon istediğim alanı yok sayıyor | Kapalı bir profil seçilmemiş | Seç aracı aktifken kapalı şeklin içine yeşile dönene kadar tıklayın, sonra Ekstrüzyon'u çalıştırın |
+| Hazırlık rozeti Organik gösteriyor | Model mekanik değil heykel benzeri görünüyor | Bu beklenen bir durumdur; model standart ağ düzenlemesinde kalır ve yüzleri, kenarları elle seçmeye devam edebilirsiniz |
+| Delik çapı görünmüyor | Delik silindirik olarak tanınmadı veya bu model için analiz kullanılamıyor | Doğrudan deliğin iç duvarına tıklayın; standart seçim çalışmaya devam eder |
+| Deliği Yeniden Boyutlandır yok | Silindirik bir delik seçili değil | Çapı görünene kadar deliğin içini seçin, sonra Deliği Yeniden Boyutlandır'ı kullanın |
 | Dilimleyicinin plaka araç çubukları kayboldu | CAD modundasınız | CAD açıkken bilerek gizlenirler; dilimleyiciye döndüğünüzde geri gelirler |
 | Kısayollar penceresi açılmıyor | CAD penceresinde klavye odağı yok | CAD penceresine bir kez tıklayın, sonra `?` tuşuna yeniden basın |
 | Bir panel kayboldu | Daraltılmış olabilir | Panel başlığındaki oku veya soldaki Tarayıcı kapsülünü kullanın |
@@ -403,6 +438,10 @@ başlamasını asla beklemeyin.
   olarak neyin seçileceğini gösterir.
 - Eskizde kapalı bir alanı seçip Ekstrüzyon'u tek adımda çalıştırın; profili
   yeniden çizmeniz gerekmez.
+- Hazırlık rozeti hızlı bir ipucudur: Prizmatik modeller genellikle katı olarak
+  düzenlemesi en kolay olanlardır.
+- Pürüzsüz bir alana bir kez tıklayınca birleşik yüzün tamamı gelir; üçgenleri tek
+  tek toplamanız gerekmez.
 - Eskiz çizerken serbestlik derecesi rozetini izleyin: sıfır, profilinizin
   tamamen tanımlı olduğu ve sonradan düzenlediğinizde kaymayacağı anlamına gelir.
 - Gövdeleri tek tek gizlemek yerine önceki bir durumu incelemek için geri
