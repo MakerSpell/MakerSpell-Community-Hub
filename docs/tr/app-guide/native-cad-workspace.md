@@ -136,6 +136,23 @@ en hızlı yolu budur:
 Seçiminizi izlediği için şeritte araç aramanız nadiren gerekir: yumuşatmak
 istediğiniz kenarı seçin, Yuvarlatma zaten sizi bekliyor olsun.
 
+#### 3B yüz ve kenarları doğrudan seçme
+
+CAD modunda, eskiz aktif değilken doğrudan model üzerinde çalışabilirsiniz:
+
+- **Bir yüze tıklayın** ve yüz seçilir. Çubuk yüz kısayollarına geçer; **Yeni
+  Eskiz** önce düzlem seçtirmeden doğrudan o yüz üzerinde eskiz başlatır.
+- **Bir kenara tıklayın** ve kenar seçilir. Çubuk kenar kısayollarına geçer;
+  **Yuvarlatma**, **Pah** ve **Ölç** seçtiğiniz kenarlar üzerinde doğrudan açılır.
+- **Tıklarken Shift tuşunu basılı tutun** ki seçime daha fazla yüz veya kenar
+  eklensin. İlk tıklama seçimi başlatır; her Shift+tıklama onu genişletir.
+- **Seçimi temizleyin:** boş alana tıklayın, `Esc` tuşuna basın, bir eskiz
+  başlatın veya CAD modundan çıkın.
+
+Seçili yüzler ve kenarlar sahnede vurgulanır; bir komutu çalıştırmadan önce
+seçiminizi kontrol edebilirsiniz. Birden fazla kenarı kabul eden araçlar, örneğin
+Yuvarlatma, seçili tüm kenarları birlikte kullanır.
+
 ### 3. Tam boy tarayıcı paneli
 
 Masaüstünde tarayıcı, köşede küçük bir kutu olmak yerine üst şerit ile alt zaman
@@ -339,6 +356,9 @@ başlamasını asla beklemeyin.
 | Pencere hemen kapanıyor | Ekran kartı sürücüsü yüzey oluşturamadı | GPU sürücünüzü güncelleyip yeniden deneyin |
 | Eskiz sekmesi yok | Aktif bir eskiz oturumu yok | **Yeni Eskiz** ile bir tane başlatın; sekme çizim sırasında görünür ve **Eskizi Bitir** ile kapanır |
 | Akıllı bağlam çubuğu beklenmedik araçlar sunuyor | Geçerli seçim yapmak istediğiniz işle uyuşmuyor | Seçimi temizlemek için boş alana tıklayın, sonra üzerinde çalışmak istediğiniz eskiz öğesini, profili, yüzü, kenarı veya gövdeyi seçin |
+| Yüze tıklayınca hiçbir şey seçilmiyor | Tıklama boş alana veya ızgaraya denk geldi | Gölgeli yüzeye nişan alın; seçilir seçilmez yüz vurgulanır |
+| Shift+tıklama seçimi genişletmek yerine değiştiriyor | Shift tıklamadan önce bırakılmış | Başka bir yüz veya kenar eklemek için tıklama sırasında Shift'i basılı tutun |
+| Yüz ve kenar kısayolları görünmüyor | Bir eskiz oturumu aktif | Eskizi bitirin veya iptal edin; 3B seçim kısayolları CAD modunda yalnızca eskiz aktif değilken görünür |
 | Dilimleyicinin plaka araç çubukları kayboldu | CAD modundasınız | CAD açıkken bilerek gizlenirler; dilimleyiciye döndüğünüzde geri gelirler |
 | Kısayollar penceresi açılmıyor | CAD penceresinde klavye odağı yok | CAD penceresine bir kez tıklayın, sonra `?` tuşuna yeniden basın |
 | Bir panel kayboldu | Daraltılmış olabilir | Panel başlığındaki oku veya soldaki Tarayıcı kapsülünü kullanın |
@@ -355,6 +375,11 @@ başlamasını asla beklemeyin.
   özellikleri anında süzer.
 - Bir kısayolu her unuttuğunuzda `?` tuşuna basın; rehber Model, Eskiz, Kamera ve
   Tarihçe'yi tek yerde kapsar.
+- Yeni Eskiz'e basmadan önce bir yüz seçin: eskiz o yüzün üzerine kurulur ve
+  düzlem seçicisini atlar.
+- Birden fazla kenarı Shift ile toplayın, sonra Yuvarlatma'yı hepsi için bir kez
+  çalıştırın.
+- Seçimi bırakmak ve nötr kısayol setine dönmek için `Esc` tuşuna basın.
 - Eskiz çizerken serbestlik derecesi rozetini izleyin: sıfır, profilinizin
   tamamen tanımlı olduğu ve sonradan düzenlediğinizde kaymayacağı anlamına gelir.
 - Gövdeleri tek tek gizlemek yerine önceki bir durumu incelemek için geri

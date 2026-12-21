@@ -137,6 +137,24 @@ about to need:
 Because it follows your selection, you rarely have to hunt through the ribbon:
 select the edge you want to soften and Fillet is already waiting for you.
 
+#### Picking faces and edges directly in 3D
+
+In CAD mode, while no sketch is active, you can work straight from the model:
+
+- **Click a face** to select it. The bar switches to the face shortcuts, and
+  **New Sketch** starts a sketch directly on that face instead of asking you to
+  choose a plane first.
+- **Click an edge** to select it. The bar switches to the edge shortcuts, and
+  **Fillet**, **Chamfer** and **Measure** open directly on the edges you picked.
+- **Hold Shift while clicking** to add more faces or edges to the selection. The
+  first click starts the selection; every Shift+click extends it.
+- **Clear the selection** by clicking empty space, pressing `Esc`, starting a
+  sketch or leaving CAD mode.
+
+Selected faces and edges are highlighted in the scene, so you can check the
+selection before you run a command. Tools that accept several edges, such as
+Fillet, use every selected edge at once.
+
 ### 3. The full-height browser dock
 
 On desktop, the browser fills the height between the top ribbon and the bottom
@@ -343,6 +361,9 @@ printing on its own.
 | The window closes immediately | The graphics driver could not create a surface | Update your GPU driver and retry |
 | The Sketch tab is missing | No sketch session is active | Start one with **New Sketch**; the tab appears while you draw and closes with **Finish Sketch** |
 | The smart context bar offers unexpected tools | The current selection does not match what you want to do | Click empty space to clear the selection, then select the sketch item, profile, face, edge or body you want to work on |
+| Clicking a face selects nothing | The click landed on empty space or on the grid | Aim at the shaded surface; the face highlights as soon as it is selected |
+| Shift+click replaces the selection | Shift was released before the click | Keep Shift held while you click to add another face or edge |
+| Face and edge shortcuts do not appear | A sketch session is active | Finish or cancel the sketch; the 3D selection shortcuts appear in CAD mode only while no sketch is active |
 | The slicer plate toolbars disappeared | You are in CAD mode | They hide on purpose while CAD is open and return when you go back to the slicer |
 | The shortcuts window does not open | The CAD window does not have keyboard focus | Click once on the CAD window, then press `?` again |
 | A panel is missing | It was collapsed | Press the panel header arrow, or the Browser pill on the left |
@@ -359,6 +380,10 @@ printing on its own.
   bodies and features instantly.
 - Press `?` whenever you forget a shortcut; the reference covers Model, Sketch,
   Camera and History in one place.
+- Select a face before pressing New Sketch: the sketch lands on that face and
+  skips the plane picker.
+- Hold Shift to collect several edges, then run Fillet once for all of them.
+- Press `Esc` to drop a selection and return to the neutral set of shortcuts.
 - Watch the degrees-of-freedom badge while sketching: zero means your profile is
   fully defined and will not move when you edit it later.
 - Use rollback to inspect an earlier state instead of hiding bodies one by one.
