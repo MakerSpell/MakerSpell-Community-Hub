@@ -201,6 +201,37 @@ kendine açılır. Bir model için mevcut değilse hiçbir şey bozulmaz: standa
 kenar ve gövde seçimi eskisi gibi çalışır ve modeli klasik araçlarla düzenlemeye
 devam edebilirsiniz.
 
+#### STEP dosyası dışa aktarma
+
+Bir parça tanındıktan sonra onu diğer CAD yazılımlarıyla analitik STEP (AP214)
+katısı olarak paylaşabilirsiniz:
+
+1. İstediğiniz parçanın sahnede ve seçili olduğundan emin olun.
+2. Akıllı bağlam çubuğunda **STEP Dışa Aktar**'a tıklayın.
+3. Bir konum ve ad seçin. MakerSpell bir `.step` dosyası kaydeder.
+
+Dosyaya neler girer:
+
+- Düz yüzler ile silindirik delikler veya yüzeyler gerçek analitik yüzlere
+  dönüşür; böylece karşı program üçgen bulutu değil gerçek bir katı alır.
+- Serbest biçimli, konik ve toroidal yüzeyler analitik STEP yüzlerine
+  dönüştürülmez; ağ biçimlerini korurlar.
+- Açık veya su geçirmez olmayan kabuklar yine de dışa aktarılabilir, ancak
+  sonucun kapalı bir katı olduğu garantisi olmadan.
+
+Bir parça dışa aktarılamadığında MakerSpell nedenini açıklar ve yanıltıcı bir
+dosya kaydetmez:
+
+| Gördüğünüz | Anlamı | Ne yapmalı |
+| --- | --- | --- |
+| "Organik veya kavisli ağ: analitik STEP AP214 katısı olarak dışa aktarılamaz. Bunun yerine STL veya 3MF aktarın." | Model organik bir heykel veya kavisli bir ağdır. | STL veya 3MF aktarın; ikisi de şekli ağ olarak korur. |
+| "Bu CAD motoru sürümünde STEP dışa aktarma kullanılamıyor." | Masaüstü motorunuz eski ve ağdan STEP'e dönüştürme henüz yok. | Uygulamayı güncelleyin veya şimdilik STL ya da 3MF aktarın. |
+| Hiç ağ yüklü değil bildirimi | Sahnede dışa aktarılacak bir şey yok. | Önce bir model açın veya oluşturun; dosya kaydedilmez. |
+
+> **Güvenlik notu:** bir `.step` dosyası dışa aktarmak yalnızca bilgisayarınıza
+> yerel bir CAD değişim dosyası yazar. Asla bir baskı başlatmaz ve bu kılavuzun
+> ilerleyen kısmında anlatılan güvenli yazıcı akışını değiştirmez.
+
 ### 3. Tam boy tarayıcı paneli
 
 Masaüstünde tarayıcı, köşede küçük bir kutu olmak yerine üst şerit ile alt zaman
@@ -342,8 +373,9 @@ konuşur:
 - **STEP içe aktar:** bir `.step` veya `.stp` dosyası açın; donmuş bir ağ değil,
   düzenlenebilir CAD geometrisi olarak gelir. Sonrasında tüm araç setiyle
   modellemeye devam edebilirsiniz.
-- **STEP dışa aktar:** gelecek bir güncellemede gelecek. Bir parçayı başka bir CAD
-  programına taşırken veya üreticiye gönderirken STEP eğrileri kesin tutar.
+- **STEP dışa aktar:** tanınan bir parçayı başka bir CAD programı veya üretici
+  için analitik STEP katısı olarak kaydedin. Yukarıdaki STEP dışa aktarma alt
+  bölümü nelerin dönüştürüldüğünü ve organik modellerde ne olduğunu anlatır.
 - **STL dışa aktar:** parçanızı MakerSpell dahil her dilimleyici için
   basılabilir bir ağ olarak kaydedin.
 - **3MF dışa aktar:** renkleri ve gövde yapısını bir arada koruyan proje
@@ -413,6 +445,8 @@ başlamasını asla beklemeyin.
 | Hazırlık rozeti Organik gösteriyor | Model mekanik değil heykel benzeri görünüyor | Bu beklenen bir durumdur; model standart ağ düzenlemesinde kalır ve yüzleri, kenarları elle seçmeye devam edebilirsiniz |
 | Delik çapı görünmüyor | Delik silindirik olarak tanınmadı veya bu model için analiz kullanılamıyor | Doğrudan deliğin iç duvarına tıklayın; standart seçim çalışmaya devam eder |
 | Deliği Yeniden Boyutlandır yok | Silindirik bir delik seçili değil | Çapı görünene kadar deliğin içini seçin, sonra Deliği Yeniden Boyutlandır'ı kullanın |
+| STEP Dışa Aktar sunulmuyor | Bir parça seçili değil veya CAD motoru sürümü bunu içermiyor | Bir gövde seçip yeniden deneyin; mesaj motor sürümünün desteklemediğini söylüyorsa uygulamayı güncelleyin |
+| STEP Dışa Aktar organik veya kavisli ağ uyarısı veriyor | Model bir heykel veya kavisli ağ | Bunun yerine STL veya 3MF aktarın; STEP analitik yüzler gerektirir |
 | Dilimleyicinin plaka araç çubukları kayboldu | CAD modundasınız | CAD açıkken bilerek gizlenirler; dilimleyiciye döndüğünüzde geri gelirler |
 | Kısayollar penceresi açılmıyor | CAD penceresinde klavye odağı yok | CAD penceresine bir kez tıklayın, sonra `?` tuşuna yeniden basın |
 | Bir panel kayboldu | Daraltılmış olabilir | Panel başlığındaki oku veya soldaki Tarayıcı kapsülünü kullanın |
@@ -442,6 +476,11 @@ başlamasını asla beklemeyin.
   düzenlemesi en kolay olanlardır.
 - Pürüzsüz bir alana bir kez tıklayınca birleşik yüzün tamamı gelir; üçgenleri tek
   tek toplamanız gerekmez.
+- Düz yüzler ve silindirik delikler için STEP Dışa Aktar'ı kullanın: karşı
+  programda kesin analitik yüzeyler olarak gelirler.
+- Organik şekiller için STL veya 3MF aktarın; STEP katısı onları yanlış temsil
+  eder.
+- STEP dosyası dışa aktarmak yerel bir dosya işlemidir: asla baskı başlatmaz.
 - Eskiz çizerken serbestlik derecesi rozetini izleyin: sıfır, profilinizin
   tamamen tanımlı olduğu ve sonradan düzenlediğinizde kaymayacağı anlamına gelir.
 - Gövdeleri tek tek gizlemek yerine önceki bir durumu incelemek için geri

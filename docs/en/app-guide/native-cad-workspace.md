@@ -203,6 +203,37 @@ roll out. If it is not available for a model, nothing breaks: standard face,
 edge and body selection keeps working exactly as before, and you can still edit
 the model with the classic tools.
 
+#### Exporting a STEP file
+
+When a part has been recognized, you can share it with other CAD software as an
+analytic STEP (AP214) solid:
+
+1. Make sure the part you want is in the scene and selected.
+2. In the smart context bar, click **Export STEP**.
+3. Pick a location and a name. MakerSpell saves a `.step` file.
+
+What goes into the file:
+
+- Flat faces and cylindrical holes or surfaces become exact analytic faces, so
+  the receiving program gets a real solid instead of a triangle cloud.
+- Free-form, conical and toroidal surfaces are not converted into analytic STEP
+  faces; they keep their mesh shape.
+- Open or non-watertight shells may still export, but without a guarantee that
+  the result is a closed solid.
+
+When a part cannot be exported, MakerSpell explains why and does not save a
+misleading file:
+
+| What you see | What it means | What to do |
+| --- | --- | --- |
+| "Organic or curved mesh: it cannot be exported as an analytic STEP AP214 solid. Export STL or 3MF instead." | The model is an organic sculpt or a curved mesh. | Export STL or 3MF; both keep the shape as a mesh. |
+| "STEP export is not available in this CAD engine build." | Your desktop engine is older and does not include mesh-to-STEP conversion yet. | Update the app, or export STL or 3MF for now. |
+| A notice that no mesh is loaded | There is nothing in the scene to export. | Open or create a model first; no file is saved. |
+
+> **Safety note:** exporting a `.step` file only writes a local CAD exchange file
+> to your computer. It never starts a print and never changes the safe printer
+> workflow described later in this guide.
+
 ### 3. The full-height browser dock
 
 On desktop, the browser fills the height between the top ribbon and the bottom
@@ -346,8 +377,9 @@ both directions:
 - **Import STEP:** open a `.step` or `.stp` file and it arrives as editable CAD
   geometry, not just a frozen mesh. You can keep modelling it with the full
   toolset afterwards.
-- **Export STEP:** coming in a future update. STEP keeps curves exact when you
-  move a part to another CAD program or send it to a manufacturer.
+- **Export STEP:** save a recognized part as an analytic STEP solid for another
+  CAD program or a manufacturer. The STEP export subsection above explains what
+  is converted and what happens with organic models.
 - **Export STL:** save your part as a printable mesh for any slicer, including
   MakerSpell itself.
 - **Export 3MF:** save the project form, which keeps colours and body structure
@@ -418,6 +450,8 @@ printing on its own.
 | The readiness badge shows Organic | The model looks sculpted rather than mechanical | That is expected; it stays in standard mesh editing and you can keep selecting faces and edges manually |
 | Hole diameter is not shown | The hole was not recognized as cylindrical, or analysis is unavailable for this model | Click the inner wall of the hole directly; standard selection still works |
 | Resize Hole is missing | No cylindrical hole is selected | Select the inside of the hole until its diameter appears, then use Resize Hole |
+| Export STEP is not offered | No part is selected, or the CAD engine build does not include it | Select a body and retry; if the message says the engine build does not support it, update the app |
+| Export STEP warns about an organic or curved mesh | The model is a sculpt or a curved mesh | Export STL or 3MF instead; STEP needs analytic faces |
 | The slicer plate toolbars disappeared | You are in CAD mode | They hide on purpose while CAD is open and return when you go back to the slicer |
 | The shortcuts window does not open | The CAD window does not have keyboard focus | Click once on the CAD window, then press `?` again |
 | A panel is missing | It was collapsed | Press the panel header arrow, or the Browser pill on the left |
@@ -446,6 +480,10 @@ printing on its own.
   to edit as solids.
 - Click once on a smooth area to get the whole merged face; you do not need to
   collect triangles one by one.
+- Export STEP for flat faces and cylindrical holes: they arrive in the other
+  program as exact analytic surfaces.
+- For organic shapes, export STL or 3MF; a STEP solid would misrepresent them.
+- Exporting a STEP file is a local file operation: it never starts a print.
 - Watch the degrees-of-freedom badge while sketching: zero means your profile is
   fully defined and will not move when you edit it later.
 - Use rollback to inspect an earlier state instead of hiding bodies one by one.
