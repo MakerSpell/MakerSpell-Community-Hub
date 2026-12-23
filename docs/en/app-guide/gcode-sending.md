@@ -22,7 +22,7 @@ Sending sliced 3D models to your hardware in MakerSpell is fast, wireless, and p
 
 ## 2. Hardware Safety: Verified Printers vs. Upload Only
 
-MakerSpell only starts a print by itself on hardware that our team has physically tested. Every other printer is protected by design.
+MakerSpell only starts a print by itself, and only allows direct motion or heater controls, on hardware that our team has physically verified: **Creality K1 series**, **Creality Hi Combo**, and **Snapmaker U1**. Every other printer is protected by design.
 
 **Verified for direct print start:**
 
@@ -32,13 +32,16 @@ MakerSpell only starts a print by itself on hardware that our team has physicall
 | Creality | **Hi, Hi Combo** |
 | Snapmaker | **U1** |
 
-Community-verified printer profiles you install yourself are treated the same way: if a profile has been verified, **Upload & Print** is available.
+These physically verified models are the **only** ones that allow automatic print start and direct motion or heater controls. Printer profiles installed from the community do not unlock these controls.
 
 **On every other printer** — including Bambu Lab, Anycubic, Voron, Elegoo, Creality Ender-3 and CR-10, and Snapmaker A250 or Artisan — the app deliberately forces **Upload Only**:
 
 - The **"Upload & Print"** button is locked.
 - Only **"Upload Only"** is enabled.
-- The sliced file is stored safely on the machine. Walk over to the printer, inspect the build surface, check adhesion, and start the job from the printer's own screen.
+- Direct motion and heater controls are not available.
+- The sliced file is transferred safely to the printer's storage. Walk over to the printer, inspect the build surface, check adhesion, and start the job physically from the printer's own screen.
+
+For local network connections, MakerSpell enforces strict LAN security verification before a printer is accepted, so only trusted devices on your own network can receive jobs.
 
 > **Why?** Starting a print remotely on a machine we have not tested could crash the nozzle into the bed, or worse, overheat unattended. One extra tap on the printer's screen is a small price for that safety.
 

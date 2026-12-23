@@ -59,6 +59,19 @@ Sahne ağacı, plakadaki her nesneyi bir göz simgesiyle listeler.
 
 Nesne bazlı ayarlar her zaman genel baskı ayarlarından önce gelir, ancak asla otomatik yazıcı başlatmayı etkinleştiremez: donanım güvenlik koruması etkin kalır. Farklı bir dosya açtığınızda sıfırlanır.
 
+## Kesme aracı ve canlı önizleme
+
+**Kes** aracını kullandığınızda yarı saydam camgöbeği bir kesme düzlemi, **Z yüksekliği** kaydırıcısıyla birlikte canlı olarak hareket eder. Kesimi uygulamadan önce model üzerindeki tam ayrılma konumunu görürsünüz; böylece iki parçanın nereden ayrılacağını tahmin etmeniz gerekmez.
+
+## Yüzeye oturtma
+
+**Yüzeye oturt** aracı, düz aday yüzeyleri temiz ve yuvarlatılmış ana hatlarla vurgular. Modeli hızlı ve güvenle doğru yöne çevirmek için taban plakasına oturacak yüzeyi bu vurgulanan adaylar arasından seçin.
+
+## G-code Preview'da dikişler ve pencere başlığı
+
+- **G-code Preview** içinde baskı dikişleri, ekstrüzyon yolu boyunca belirgin 3D beyaz boncuklar olarak gösterilir; her katmanın nerede başladığını kolayca bulabilir ve dikiş ayarlarınızı tek bakışta inceleyebilirsiniz.
+- Windows'ta başlık çubuğu, o anda açık olan modelin dosya adını gösterir; böylece hangi dosya üzerinde çalıştığınızı her zaman bilirsiniz.
+
 ## İpuçları
 
 - Her seferinde tek bir araç uygulayın ve bir sonrakine geçmeden sonucu görünümde kontrol edin.

@@ -22,7 +22,7 @@ MakerSpell üzerinden dilimlediğiniz (veya dışarıdan aktardığınız) 3D mo
 
 ## 2. Donanım Güvenliği: Doğrulanmış Yazıcılar ve Yalnızca Yükle
 
-MakerSpell, bir baskıyı yalnızca ekibimizin fiziksel olarak test ettiği donanımda kendiliğinden başlatır. Diğer tüm yazıcılar tasarım gereği korunur.
+MakerSpell, bir baskıyı yalnızca ekibimizin fiziksel olarak doğruladığı donanımda kendiliğinden başlatır ve yalnızca bu donanımda doğrudan hareket veya ısıtıcı kontrollerine izin verir: **Creality K1 serisi**, **Creality Hi Combo** ve **Snapmaker U1**. Diğer tüm yazıcılar tasarım gereği korunur.
 
 **Doğrudan baskı başlatma için doğrulanmış modeller:**
 
@@ -32,13 +32,16 @@ MakerSpell, bir baskıyı yalnızca ekibimizin fiziksel olarak test ettiği dona
 | Creality | **Hi, Hi Combo** |
 | Snapmaker | **U1** |
 
-Kendiniz kurduğunuz topluluk tarafından doğrulanmış yazıcı profilleri de aynı şekilde değerlendirilir: profil doğrulanmışsa **"Yükle ve Yazdır"** kullanılabilir.
+Otomatik baskı başlatmaya ve doğrudan hareket veya ısıtıcı kontrollerine yalnızca bu fiziksel olarak doğrulanmış modeller izin verir. Topluluktan kurduğunuz yazıcı profilleri bu kontrolleri açmaz.
 
 **Diğer tüm yazıcılarda** — Bambu Lab, Anycubic, Voron, Elegoo, Creality Ender-3 ve CR-10 ile Snapmaker A250 veya Artisan dahil — uygulama koruma amacıyla **Yalnızca Yükle (Upload Only)** modunu zorunlu tutar:
 
 - **"Yükle ve Yazdır"** butonu kilitlenir.
 - Yalnızca **"Yalnızca Yükle"** butonu aktif olur.
-- Dilimlenmiş dosya güvenle yazıcıya aktarılır. Yazıcının yanına gidin, baskı yüzeyini gözünüzle kontrol edin, tutunmayı denetleyin ve işi yazıcının kendi ekranından başlatın.
+- Doğrudan hareket ve ısıtıcı kontrolleri kullanılamaz.
+- Dilimlenmiş dosya güvenle yazıcının depolama alanına aktarılır. Yazıcının yanına gidin, baskı yüzeyini gözünüzle kontrol edin, tutunmayı denetleyin ve işi fiziksel olarak yazıcının kendi ekranından başlatın.
+
+Yerel ağ bağlantılarında MakerSpell, bir yazıcıyı kabul etmeden önce katı LAN güvenlik doğrulaması uygular; böylece yalnızca kendi ağınızdaki güvenilir cihazlar iş alabilir.
 
 > **Neden?** Test etmediğimiz bir makinede baskıyı uzaktan başlatmak, nozulun tablaya çarpmasına, daha kötüsü gözetimsiz aşırı ısınmaya yol açabilir. Yazıcı ekranında bir ekstra dokunuş, bu güvenliğe değer.
 

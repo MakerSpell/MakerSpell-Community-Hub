@@ -28,3 +28,15 @@ Uygulamanın kontrol panosunda ve G-code gönderme ekranında yazıcınızın ka
 Eğer CFS veya AMS ünitesi kullanmıyor, doğrudan yazıcının arkasındaki makara tutucudan baskı alıyorsanız:
 - Sistem tek yuvalı "Harici Makara" moduna geçer.
 - Herhangi bir yuva seçimi yapmanıza gerek kalmadan tek renkli baskınızı güvenle başlatabilirsiniz.
+
+---
+
+## 4. Çok Renkli `.3mf` Projelerinde Otomatik Renk Algılama
+
+Çok renkli bir `.3mf` projesi açtığınızda MakerSpell, projede kayıtlı filament renklerini otomatik olarak okur; renkleri elle atamanız gerekmez:
+
+- **Çok nesneli atamalar:** her nesne kendi filament rengini korur; birkaç renkli parçadan oluşan modeller doğru biçimde tanınır.
+- **Renk grupları:** aynı renk grubunu paylaşan nesneler aynı filamenti kullanıyor olarak değerlendirilir.
+- **Boyalı bölgeler:** doğrudan model yüzeyine boyanan renkler, tasarımın parçası olarak korunur.
+
+Dilimleme sırasında her renk ayrı bir ekstrüder değişimine dönüştürülür; yazıcı kafası, modelin rengi değiştiği her yerde uygun filamente geçer. Dilimleme sonrasında 3D G-code Preview ilk karede doğrudan **Filament** renk modunda açılır; böylece işi göndermeden önce her rengin doğru filamente atandığını kolayca kontrol edebilirsiniz.

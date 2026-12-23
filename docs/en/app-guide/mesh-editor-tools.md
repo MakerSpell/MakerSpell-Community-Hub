@@ -94,6 +94,19 @@ Per-object settings always win over the global print settings but can never
 enable automatic printer start: the hardware safety guard stays active. They
 are cleared when you open a different file.
 
+## Cut tool and live preview
+
+When you use the **Cut** tool, a translucent cyan cutting plane moves live with the **Z-height** slider. You can see the exact split position on the model before you apply the cut, so there is no guesswork about where the two halves will be separated.
+
+## Lay on face
+
+The **Lay on face** tool highlights flat candidate faces with clean rounded outlines. Pick the face you want to rest on the build plate from these highlighted candidates to rotate the model into the correct orientation quickly and confidently.
+
+## Seams and window title in G-code Preview
+
+- In the **G-code Preview**, print seams are shown as crisp 3D white beads along the extrusion path, so you can find where each layer starts and inspect your seam settings at a glance.
+- On Windows, the title bar displays the filename of the model currently open, so you can always tell which file you are working on.
+
 ## Tips
 
 - Apply one tool at a time and check the result in the view before the next one.
