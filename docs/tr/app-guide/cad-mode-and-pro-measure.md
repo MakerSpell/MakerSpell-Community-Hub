@@ -38,3 +38,32 @@ MakerSpell'in 3B Hazırlık alanı, hem Windows hem de mobil cihazlarda hızlı,
 ## Yolunuzu bulma: üst çubuk ve yan ray
 
 CAD Modu normal çalışma alanınızın içinde durur. Üstteki bölümlü çalışma alanı çubuğu **Dilimleyici** ile **CAD Modu** arasında geçiş yapar ve yanda koyu dikey bir ray CAD araçlarını tutar. Bir araca dokunmak seçeneklerini rayın yanındaki bir açılır panelde açar ve açılır paneller her zaman tamamen ekranda kalır. Adım adım anlatım için [Entegre CAD Modu: Üst Çalışma Alanı Çubuğu ve Yan Araç Rayı](integrated-cad-workspace-bar.md) sayfasına bakın.
+
+## 3B Görüntüleyici Araçları: Ölçüm ve Yerinde Aynalama
+
+Günlük kullanımda iki araç doğrudan 3B görüntüleyicide durur; böylece tabla
+üzerinden ayrılmadan bir parçayı kontrol edebilir ve çevirebilirsiniz.
+
+### Ölçüm (her zaman üstte)
+
+1. Görüntüleyici araç çubuğundan **Ölçüm**'ü açın.
+2. Model üzerinde ilk noktaya tıklayın. Bir uç işareti anında görünür.
+3. İmleci model üzerinde gezdirin. Canlı bir önizleme — ilk noktadan gelen çizgi, uç işaretleri ve mesafe rozeti — sizinle birlikte ilerler; böylece kesin noktayı onaylamadan önce hizalayabilirsiniz.
+4. Ölçümü sabitlemek için ikinci noktaya tıklayın. Mesafe milimetre cinsinden gösterilir.
+5. Kaldırmak için **Temizle**'ye tıklayın ya da değiştirmek için başka bir noktaya tıklayın. **Ölçüm**'ü kapatmak çizgiyi ve işaretleri temizler.
+
+Ölçüm çizgisi, işaretler ve mesafe rozeti modelin üzerinde her zaman üstte duran bir katmanda çizilir; böylece bir ölçüyü kontrol etmek için döndürüp yakınlaştırırken asla parçanın arkasında kaybolmaz. Duvar, kenar, delik ve köşelerde çalışır.
+
+### Yerinde Aynalama (X / Y / Z)
+
+Aynalama, seçili modeli baskı tablasında hareket ettirmeden çevirir:
+
+1. Tabladaki modeli seçin.
+2. Model üzerine sağ tıklayıp **Aynala**'yı açın ya da CAD rayındaki **Aynala** aracını kullanın ve bir eksen seçin:
+   - **X** — Sol ↔ Sağ
+   - **Y** — Ön ↔ Arka
+   - **Z** — Üst ↔ Alt
+3. Model o eksende tam kendi yerinde yansıtılır. Yana kaymaz veya tablada yeni bir konuma sıçramaz; böylece yerleşiminiz ayarladığınız gibi kalır.
+4. Önceki yönelime dönmek için aynı eksende tekrar aynalayın.
+
+> **İpucu:** sol/sağ bir braket çifti için X aynalama kullanın; bir parçayı diğer yüzü tablaya gelecek şekilde çevirmek istediğinizde Z aynalama kullanın. Parça yerinde kaldığı için her iki yönelimi de yeniden ortalamadan karşılaştırabilirsiniz.

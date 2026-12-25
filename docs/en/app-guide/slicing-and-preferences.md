@@ -32,7 +32,44 @@ For steep overhangs exceeding 45°:
 
 ---
 
-## 4. Role-Based G-code Preview Legend
+## 4. Desktop Docked Print Settings (Live Apply)
+
+On desktop, the Print Settings panel opens side-docked next to the model instead
+of as a pop-up sheet. In this docked layout **every change applies live** — there
+is no Apply button to press:
+
+- Change a value such as layer height, wall count, infill, support or a
+  temperature, and the result takes effect straight away in the viewport and the
+  weight/slice preview.
+- Switching a preset, printer profile or filament, or pressing Reset, is also
+  applied immediately, so the next **Slice** always uses exactly what you see.
+- The panel header hides the Apply button on purpose in docked mode. The modal
+  sheet on small screens still uses an explicit **Apply** button.
+
+> **Tip:** because docked edits apply in real time, you can tweak a setting and
+> keep watching the model and filament estimate change beside it. Press Reset to
+> return a setting to its default.
+
+## 5. Inline Visual Help Hints: The `(?)` Button
+
+Every parameter label carries a small circular **`(?)`** help icon right beside
+it — for example `Layer height (?)`. It explains the setting without changing
+anything:
+
+- **On desktop:** hover over the `(?)` to open a help card with a short
+  explanation and, where available, a clean diagram of the setting.
+- **Click or tap:** opens the same card as a dialog, handy for touch screens or
+  when you want to read it comfortably.
+- **Many topics covered:** diagrams are available for layer height, line width,
+  seam position, wall loops, top/bottom shells, infill, supports, speed,
+  acceleration, brim, fuzzy skin, spiral vase mode and more.
+- **Close it** with the X, by clicking outside, or by moving the pointer away
+  from the hover card.
+
+The hint only guides you — your values stay exactly as you set them until you
+change them yourself.
+
+## 6. Role-Based G-code Preview Legend
 
 After slicing, the G-code preview colours every toolpath by its **role**. Next to each role you see how much filament it used and how much time it took, so you can tell instantly where your material is going.
 

@@ -37,7 +37,7 @@ Aynı kumanda masası cihazınıza göre yeniden düzenlenir. Karşılaştırmak
 ## 1. Sol Kolon: Canlı İzleme ve Görüntü
 
 - **Canlı Kamera Yayını:**
-  Yazıcınızın dahili kamerası varsa akış otomatik başlar. Gecikmesiz video üzerinden ilk katman yapışmasını ve baskı sürecini izleyebilirsiniz.
+  Otomatik kamera keşfi yazıcınızın kamerasını saniyeler içinde bulur (Creality, Snapmaker, Klipper/Moonraker/Crowsnest, Elegoo, FlashForge, QIDI, Anycubic, OctoPrint ve Bambu) ve ardından gecikmesiz canlı önizleme gösterir; böylece atölyenizde yürümeden ilk katmanın yapışmasını izleyebilirsiniz. Aşağıdaki 3. bölüme bakın.
 - **Aktif İş Durumu:**
   Hangi dosyanın basıldığı, katman sayısı (Örn: *120 / 450*), kalan süre ve ilerleme yüzdesi canlı olarak takip edilir.
 - **Çok Renkli Filament Yuvaları:**
@@ -60,3 +60,28 @@ Aynı kumanda masası cihazınıza göre yeniden düzenlenir. Karşılaştırmak
   - *Güvenlik Notu:* Yazıcı baskı yaparken eksen hareket butonları kazaları önlemek için otomatik kilitlenir.
 - **Yerel Dosya Listesi & Baskı Geçmişi:**
   - Yazıcının hafızasındaki eski dosyaları görebilir, silebilir veya geçmiş baskıların süre raporlarını inceleyebilirsiniz.
+
+---
+
+## 3. Evrensel Yazıcı Kamerası Otomatik Keşfi ve Tekrar Dene
+
+Bir kamera adresi yazmanıza gerek yok. Bir yazıcının denetim panosunu açtığınız anda MakerSpell kamerasını otomatik olarak arar ve aramanın nasıl gittiğini gösterir:
+
+- **Yazıcı aileleri genelinde çalışır:** Creality K1 / K2 / Hi serisi, Snapmaker U1, Klipper / Moonraker / Crowsnest, Elegoo, FlashForge, QIDI, Anycubic, OctoPrint ve Bambu Lab yazıcıları. Farklı kamera biçimleri (yayın, anlık görüntü ve web kameraları) sizin için sırayla denenir.
+- **Canlı ilerleme:** ararken kamera kartı *"Yazıcı kamerasına bağlanmaya çalışıyoruz. Yöntemler deneniyor: 1/3."* yazar; böylece aramanın etkin olduğunu görürsünüz.
+- **Çalışan kamerayı hatırlar:** bir kamera bağlandığında MakerSpell onu hatırlar. Uygulamayı bir sonraki açışınızda ya da yeniden başlattığınızda aynı kamera, baştan yeni bir arama başlatmadan yeniden bağlanır. Baskı sırasında kısa bir ağ aksaması hatırlanan kamerayı silmez; yalnızca art arda gelen hatalar yeni bir arama başlatır.
+- **Tek tıkla Tekrar Dene:** yazıcı geçici olarak bağlantısını keserse ya da kamera yüklenemezse, kamera kartında ve hata katmanında bir **Tekrar Dene** düğmesi görünür. Ekrandan ayrılmadan yeni bir arama başlatmak için basın.
+- **El ile yedek:** ararken **Durdur ve el ile gir**'i seçin ya da sonrasında **Kamera adresini gir**'i kullanın. Bir HTTP/HTTPS adresi girin (örneğin `http://192.168.1.50:8080/?action=stream`) ve **Adresi dene**'ye basın.
+- **Hâlâ bir sorun mu var?** Kamera bilgilerini MakerSpell ekibine göndermek için **Sorun bildir**'i kullanın.
+
+> **Bilmeniz gereken:** kamera keşfi yalnızca bir video akışı arar. Asla bir baskı başlatmaz ve Güvenli Mod kurallarını değiştirmez.
+
+### Kamera sorun giderme
+
+| Belirti | Anlamı | Ne yapmalı |
+| --- | --- | --- |
+| Kamera kartı bir süre "Yöntemler deneniyor: 1/3" gösteriyor | MakerSpell bu yazıcı için bilinen kamera yöntemlerini deniyor | Aramanın bitmesini bekleyin; genellikle birkaç saniye sürer |
+| "Kamera yüklenemedi." | Yazıcı kamerası yanıt verdi ama akış başarısız oldu | **Tekrar Dene**'ye basın; yazıcı kapalıysa açıp yeniden deneyin |
+| "Bilinen kamera yöntemlerinin hiçbiri çalışmadı." | Bu yazıcıyla otomatik bir yöntem eşleşmedi | Yazıcı uyanınca **Tekrar Dene**'ye basın ya da **Kamera adresini gir**'i seçin |
+| Kamera önceden çalışıyordu, şimdi yok | Yazıcının bağlantısı kesildi ya da kamera adresi değişti | Yazıcıyı uyandırın, ardından yeniden aramak için **Tekrar Dene**'ye basın |
+| Farklı bir kamera adresi kullanmak istiyorum | Özel bir kamera adresiniz var | **Kamera adresini gir**'i seçin, adresi yazın ve **Adresi dene**'ye basın |

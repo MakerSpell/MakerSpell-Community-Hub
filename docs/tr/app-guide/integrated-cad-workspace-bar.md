@@ -31,15 +31,48 @@ Bu kılavuz yolunuzu bulmanızda size yardımcı olur: üst çubuk, yan ray ve a
 
 ## Koyu dikey ray
 
-CAD Modu içinde, ekranın bir yanında koyu dikey bir ray uzanır. Her CAD aracının ray üzerinde kendi düğmesi vardır:
+CAD Modu içinde, ekranın bir yanında koyu dikey bir ray uzanır. Araçları altı grupta toplanır; böylece her komutun kısa ve taranabilir bir listede bir evi olur:
 
-- **Araç düğmeleri:** bir düğmeye dokunarak o aracın panelini açın. Etkin araç vurgulu kalır; böylece neyin açık olduğunu her zaman bilirsiniz.
-- **Etiketler ve ipuçları:** masaüstünde bir ipucu için imleci düğmenin üzerinde bekletin ve adını görün. Dokunmatik ekranlarda paneli açmak için düğmeye bir kez dokunun.
-- **Aynı anda tek panel:** başka bir araç açmak geçerli açılır paneli kapatır; böylece ray panelleri üst üste yığmaz.
+| Grup | Açılır panelin içindeki araçlar |
+| --- | --- |
+| **Eskiz** | Çizgi, Daire, Dikdörtgen |
+| **Oluştur** | Ekstrüde Et, Döndür, Loft |
+| **Değiştir** | Yuvarlat, Pah Kır, Kabuk, Bas-Çek, Boole, Gövde Böl |
+| **Düzenle** | Taşı, Kopyala, Aynala |
+| **Yapılandır** | Öteleme Düzlemi, Eksen, Nokta |
+| **İncele ve Dönüştür** | Ölç, Kesit, Dilimleyiciye Gönder |
 
-Ray bilerek dar kalır. Kenarda yalnızca ince bir şerit kaplar; böylece ekranın çoğu modelinize aittir.
+Ray nasıl çalışır:
+
+- **Grup düğmeleri:** bir grup düğmesine dokunun; rayın yanında basamaklı açılır paneli açılır. Etkin grup vurgulu kalır, böylece nerede olduğunuzu her zaman bilirsiniz.
+- **Açılır panel satırları:** panel o gruptaki her aracı ikonu ve adıyla listeler. Bir araca dokunarak başlatın; seçenekleri model görünür kalırken yan panelde açılır.
+- **Etiketler ve ipuçları:** masaüstünde bir düğmenin üzerinde imleci bekletin, adını ve kısayolunu görün. Dokunmatik ekranlarda açılır paneli açmak için düğmeye bir kez dokunun.
+- **Aynı anda tek grup:** başka bir grup açmak geçerli açılır paneli kapatır; böylece ray panelleri üst üste yığmaz.
+- **Daha fazlası için kaydırın:** pencere kısaysa kalan gruplara ulaşmak için rayı kaydırın.
+
+Ray bilerek dar kalır. Kenarda yalnızca ince bir şerit kaplar; böylece ekranın çoğu modelinize aittir. Açılır panelin dışına dokunmak ya da `Esc` tuşu onu kapatır ve tam model görünümüne dönersiniz.
 
 Eskiz ve modelleme araçlarının kendisi için [CAD Modu ve Profesyonel Ölçüm Rehberi](cad-mode-and-pro-measure.md) sayfasına; tam masaüstü CAD çalışma alanı için [Yerel CAD Çalışma Alanı](native-cad-workspace.md) sayfasına bakın.
+
+## Yüzen alt mod eylem hapları
+
+Modelin hemen üzerinde kompakt, yüzen bir hap ana alt modları bir dokunuşa uzakta tutar. Üzerinde **Model · Eskiz · Yüzey · Sac Metal · Plastik** yazar ve etkin alt mod vurgulanır.
+
+- **Model** ve **Eskiz** şeridi de o sekmeyle hizalar, böylece gördüğünüz araçlar seçtiğiniz modla eşleşir.
+- **Eskiz**'i seçmek hemen sizin için bir eskiz oturumu başlatır.
+- **Yüzey**, **Sac Metal** ve **Plastik** ray ve açılır panelleri o tür işe odaklı tutar.
+- Hap görüntüleyicinin üzerinde yüzmeye devam eder; böylece araç panelinizi kapatmadan ya da modeldeki yerinizi kaybetmeden alt modlar arasında geçebilirsiniz.
+
+## Alt Geçmiş şeridi
+
+Uyguladığınız her modelleme adımı, alt **Geçmiş** şeridinde bir çip olarak uygulanma sırasına göre görünür — eskiz, ekstrüde, kesme, yuvarlatma, düzlem ve benzeri. Şerit zaman çizelgenizdir:
+
+- **Adım okları:** şeridin solundaki geri ve ileri okları geçmişte tek özellik geri ve ileri adım atar.
+- **Özellik çipleri:** her çip bir adımı adlandırır. Çipler duruma göre renk kodludur (etkin, geri sarılmış veya bastırılmış) ve bir çipe dokunmak o adımı inceleyebilmeniz ya da düzenleyebilmeniz için açar.
+- **Geri sarma, asla silme:** geri adım atmak, hiçbir şeyi kaldırmadan modeli tam o andaki hâliyle gösterir. Sonraki özellikleri geri getirmek için ileri adım atın.
+- **Model özeti:** sağdaki küçük durum hapı geçerli sonucu (katı sayısı ve çalışma toleransı) bir bakışta özetler.
+
+Geçmiş şeridi alt kenar boyunca ince kalır; böylece adımlar arasında gezinirken ekranın çoğu modelde kalır.
 
 ## Ekranda kalan açılır paneller
 
@@ -90,6 +123,9 @@ Diğer tüm yazıcılarda MakerSpell **Yalnızca Yükle** güvenli modunda kalı
 | Bir araç açınca önceki panelim kapandı | Aynı anda yalnızca bir açılır panel açık olur; bu tasarımdandır | Geçerli aracı bitirin ya da kapatın, sonra sıradakini açın |
 | Görünüm değiştirince model sıçradı | Görünüm ray ve panel için yer açtı | Bu beklenen bir durumdur; modeliniz ve ayarlarınız değişmedi, geri yakınlaştırabilirsiniz |
 | Dilimleyiciye döndükten sonra yerimi kaybettim | Çalışma alanı projeyi değil görünümü değiştirdi | Modeliniz ve tabla yerleşiminiz hâlâ orada; yalnızca araçlar değişti |
+| Bir alt moda dokununca şerit değişti | **Model** ve **Eskiz** şerit sekmesini de değiştirir | Bu beklenen bir durumdur: hap şeridi alt modla hizalı tutar |
+| Geçmiş'te geri adım attım ve sonraki adım kayboldu | Model silinmedi, yalnızca zamanda geri sarıldı | Sonraki özellikleri geri getirmek için ileri okunu (ya da ileri adımı) kullanın |
+| Bir Geçmiş çipi son eylemim değil | Çipler adımları uygulanma sırasına göre listeler | Eski ya da yeni adımları görmek için şeridi sola veya sağa kaydırın |
 
 ## İpuçları
 
@@ -97,3 +133,5 @@ Diğer tüm yazıcılarda MakerSpell **Yalnızca Yükle** güvenli modunda kalı
 - Aynı anda tek aracı açık tutun ve sıradakini açmadan önce onaylayın; ray panelleri sizin için temizce değiştirir.
 - Açılır panel açıkken sonucu daha iyi bir açıdan yargılamak için modeli döndürün.
 - Küçük ekranlarda yalnızca modele bakmanız gerektiğinde açılır paneli kapatın; ray sıradaki araç için hazır kalır.
+- Şeritte araç aramadan Model ile Eskiz arasında geçmek için yüzen hapı kullanın.
+- Parçanın tüm hikâyesini görmek için Geçmiş şeridini kaydırın; adım okları sonraki işinizi kaybetmeden herhangi bir anı incelemenizi sağlar.

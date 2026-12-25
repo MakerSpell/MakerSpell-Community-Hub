@@ -32,7 +32,28 @@ Modelde havada asılı kalan (overhang) açılı yüzeyler varsa:
 
 ---
 
-## 4. Rol Bazlı G-code Önizleme Lejantı
+## 4. Masaüstü Kenetli Baskı Ayarları (Canlı Uygulama)
+
+Masaüstünde Baskı Ayarları paneli açılır bir sayfa yerine modelin yanında yana kenetlenmiş olarak açılır. Bu kenetli düzende **her değişiklik anında uygulanır** — basılacak bir Uygula düğmesi yoktur:
+
+- Katman yüksekliği, duvar sayısı, dolgu, destek veya sıcaklık gibi bir değeri değiştirin; sonuç görüntüleyicide ve ağırlık/dilimleme önizlemesinde anında etkili olur.
+- Bir ön ayar, yazıcı profili veya filament değiştirmek ya da Sıfırla'ya basmak da hemen uygulanır; böylece bir sonraki **Dilimle** tam olarak gördüğünüzü kullanır.
+- Panel başlığı kenetli modda Uygula düğmesini bilerek gizler. Küçük ekranlardaki açılır sayfa açık bir **Uygula** düğmesi kullanmaya devam eder.
+
+> **İpucu:** kenetli düzenlemeler gerçek zamanlı uygulandığı için bir ayarı değiştirip modelin ve filament tahmininin yanında değişmesini izlemeye devam edebilirsiniz. Bir ayarı varsayılanına döndürmek için Sıfırla'ya basın.
+
+## 5. Satır İçi Görsel Yardım İpuçları: `(?)` Düğmesi
+
+Her parametre etiketinin hemen yanında küçük, yuvarlak bir **`(?)`** yardım simgesi bulunur — örneğin `Katman yüksekliği (?)`. Hiçbir şeyi değiştirmeden ayarı açıklar:
+
+- **Masaüstünde:** kısa bir açıklama ve varsa ayarın temiz bir şemasıyla yardım kartını açmak için `(?)` üzerine gelin.
+- **Tıklatın ya da dokunun:** aynı kartı bir iletişim kutusu olarak açar; dokunmatik ekranlarda ya da rahatça okumak istediğinizde kullanışlıdır.
+- **Birçok konu kapsanır:** katman yüksekliği, çizgi genişliği, dikiş konumu, duvar turları, üst/alt kabuklar, dolgu, destekler, hız, ivme, kenarlık, bulanık yüzey, spiral vazo modu ve daha fazlası için şemalar vardır.
+- **Kapatın:** X ile, dışarıya tıklayarak ya da imleci üzerine gelme kartından uzaklaştırarak kapatın.
+
+İpucu yalnızca yol gösterir — siz kendiniz değiştirene kadar değerleriniz ayarladığınız gibi kalır.
+
+## 6. Rol Bazlı G-code Önizleme Lejantı
 
 Dilimlemeden sonra G-code önizlemesi her takımyolunu **rolüne** göre renklendirir. Her rolün yanında ne kadar filament harcadığını ve ne kadar sürdüğünü görürsünüz; böylece malzemenizin nereye gittiğini anında anlarsınız.
 

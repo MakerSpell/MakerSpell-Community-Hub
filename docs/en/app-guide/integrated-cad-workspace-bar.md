@@ -44,23 +44,75 @@ The segmented bar at the top of the workspace is your home switch:
 
 ## The dark vertical rail
 
-Inside CAD Mode, a dark vertical rail runs down one side of the screen. Every
-CAD tool has its own button on the rail:
+Inside CAD Mode, a dark vertical rail runs down one side of the screen. Its
+tools are collected into six groups, so every command has a home on a short,
+scannable list:
 
-- **Tool buttons:** tap a button to open that tool's panel. The active tool
-  stays highlighted, so you always know what is open.
+| Group | Tools inside the flyout |
+| --- | --- |
+| **Sketch** | Line, Circle, Rectangle |
+| **Create** | Extrude, Revolve, Loft |
+| **Modify** | Fillet, Chamfer, Shell, Press Pull, Boolean, Split Body |
+| **Arrange** | Move, Copy, Mirror |
+| **Construct** | Offset Plane, Axis, Point |
+| **Inspect & Convert** | Measure, Section, Send to Slicer |
+
+How the rail works:
+
+- **Group buttons:** tap a group button to open its cascading flyout beside the
+  rail. The active group stays highlighted, so you always know where you are.
+- **Flyout rows:** the flyout lists each tool in that group with its icon and
+  name. Tap a tool to start it; its options open in the side panel while the
+  model stays in view.
 - **Labels and hints:** on desktop, rest the pointer on a button to see its
-  name. On touch screens, tap the button once to open its panel.
-- **One panel at a time:** opening another tool closes the current flyout, so
+  name and shortcut. On touch screens, tap the button once to open its flyout.
+- **One group at a time:** opening another group closes the current flyout, so
   the rail never piles panels on top of each other.
+- **Scroll for more:** if the window is short, scroll the rail to reach the
+  remaining groups.
 
 The rail stays slim on purpose. It takes only a narrow strip at the edge, so
-most of the screen belongs to your model.
+most of the screen belongs to your model. A tap outside the flyout, or `Esc`,
+closes it and returns you to the full model view.
 
 See [CAD Mode & Pro Measurement Guide](cad-mode-and-pro-measure.md) for the
 sketching and modelling tools themselves, and
 [Native CAD Workspace](native-cad-workspace.md) for the full desktop CAD
 workspace.
+
+## Floating sub-mode action pills
+
+Just above the model, a compact floating pill keeps the main sub-modes one tap
+away. It reads **Model · Sketch · Surface · Sheet Metal · Plastic**, and the
+active sub-mode is highlighted.
+
+- **Model** and **Sketch** also line up the ribbon with that tab, so the tools
+  you see match the mode you picked.
+- Choosing **Sketch** begins a sketch session for you right away.
+- **Surface**, **Sheet Metal** and **Plastic** keep the rail and flyouts focused
+  on that kind of work.
+- The pill stays floating over the viewport, so you can switch sub-modes without
+  closing your tool panel or losing your place on the model.
+
+## The bottom History strip
+
+Every modelling step you apply appears as a chip along the bottom **History**
+strip, in the order it happened — sketch, extrude, cut, fillet, plane and so
+on. The strip is your timeline:
+
+- **Step arrows:** the undo and redo arrows at the left of the strip step back
+  and forward through the history, one feature at a time.
+- **Feature chips:** each chip names a step. Chips are colour-coded by state
+  (active, rolled back or suppressed), and tapping a chip opens that step so
+  you can look at or edit it.
+- **Rollback, never delete:** stepping back shows the model exactly as it was
+  at that moment without removing anything. Step forward again to bring the
+  later features back.
+- **Model summary:** a small status pill on the right summarises the current
+  result (solid count and working tolerance) at a glance.
+
+The History strip stays slim along the bottom edge, so the model keeps most of
+the screen while you move between steps.
 
 ## Flyout panels that stay on screen
 
@@ -129,6 +181,9 @@ how printers are found and confirmed before you send a file.
 | Opening a tool closed my previous panel | Only one flyout is open at a time, by design | Finish or close the current tool, then open the next one |
 | The model jumped when I switched views | The view made room for the rail and panel | This is expected; your model and settings are unchanged, and you can zoom back in |
 | I lost my place after returning to the Slicer | The workspace switched views, not projects | Your model and plate layout are still there; only the tools changed |
+| The ribbon changed when I tapped a sub-mode | **Model** and **Sketch** also switch the ribbon tab | That is expected: the pill keeps the ribbon aligned with the sub-mode |
+| I stepped back in History and a later step vanished | The model is rolled back in time, not deleted | Use the redo arrow (or step forward) to bring the later features back |
+| A History chip is not my latest action | Chips list steps in the order they were applied | Scroll the strip left or right to see older or newer steps |
 
 ## Tips
 
@@ -140,3 +195,7 @@ how printers are found and confirmed before you send a file.
   angle before confirming.
 - On small screens, close the flyout when you only need to look at the model;
   the rail stays available for the next tool.
+- Use the floating pill to jump between Model and Sketch without hunting for the
+  ribbon.
+- Scroll the History strip to see the whole story of the part; the step arrows
+  let you inspect any moment without losing later work.

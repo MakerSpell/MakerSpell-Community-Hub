@@ -87,7 +87,7 @@
               "id": "app-printer-controls",
               "title": "Device Control Panel (Camera, Temps, Axes)",
               "path": "docs/en/app-guide/printer-controls.md",
-              "summary": "Two-column dashboard for thermal targets, fans, camera, and XYZ motion.",
+              "summary": "Two-column dashboard for thermal targets, fans, XYZ motion, and universal printer camera auto-discovery with one-click Retry across Creality, Snapmaker, Klipper/Moonraker, Elegoo, FlashForge, QIDI, Anycubic, OctoPrint and Bambu printers.",
               "screenshots": [
                 "assets/screenshots/app/app-printer-controls-desktop.png",
                 "assets/screenshots/app/app-printer-controls-tablet.png",
@@ -99,7 +99,9 @@
                 "fan",
                 "axes",
                 "camera",
-                "motion"
+                "motion",
+                "auto-discovery",
+                "retry"
               ]
             },
             {
@@ -157,12 +159,14 @@
               "id": "app-slicing-preferences",
               "title": "Slicing Settings & Slicer Preferences",
               "path": "docs/en/app-guide/slicing-and-preferences.md",
-              "summary": "Integrated OrcaSlicer profiles, infill density, and tree supports.",
+              "summary": "Integrated OrcaSlicer profiles, infill density, tree supports, desktop docked Print Settings with live apply, and inline (?) visual help hints.",
               "tags": [
                 "slicing",
                 "orcaslicer",
                 "infill",
-                "supports"
+                "supports",
+                "live-apply",
+                "visual-help"
               ]
             },
             {
@@ -228,13 +232,14 @@
               "id": "app-cad-mode-and-pro-measure",
               "title": "CAD Mode & Pro Measurement Guide",
               "path": "docs/en/app-guide/cad-mode-and-pro-measure.md",
-              "summary": "2D sketching, extrude/cut/revolve, direct modeling, pattern, tolerance, and CAD measurement tools.",
+              "summary": "2D sketching, extrude/cut/revolve, direct modeling, pattern, tolerance, always-on-top 3D Measure with live hover preview, and In-Place Mirror on X/Y/Z.",
               "tags": [
                 "cad",
                 "sketch",
                 "extrude",
                 "measure",
-                "wall-thickness"
+                "wall-thickness",
+                "mirror"
               ]
             },
             {
@@ -343,14 +348,16 @@
               "id": "app-integrated-cad-workspace-bar",
               "title": "Integrated CAD Mode: Top Workspace Bar and Side Tool Rail",
               "path": "docs/en/app-guide/integrated-cad-workspace-bar.md",
-              "summary": "Switch between Slicer and CAD Mode from the top segmented bar, use the dark vertical tool rail, and open flyout panels that always stay on screen.",
+              "summary": "Switch between Slicer and CAD Mode from the top segmented bar, use the dark vertical tool rail with Sketch, Extrude, Revolve, Fillet/Chamfer and Boolean tools, floating sub-mode pills, and the bottom History strip.",
               "tags": [
                 "app",
                 "cad",
                 "workspace",
                 "tool-rail",
                 "flyout",
-                "slicer"
+                "slicer",
+                "sub-mode",
+                "history"
               ]
             },
             {
@@ -1019,7 +1026,7 @@
               "id": "app-printer-controls",
               "title": "Cihaz Denetim Panosu (Kamera, Sıcaklık, Eksenler)",
               "path": "docs/tr/app-guide/printer-controls.md",
-              "summary": "Nozul ve tabla sıcaklıklarını ayarlama, fan hızları, kamera izleme ve eksen hareketi.",
+              "summary": "Nozul ve tabla sıcaklıkları, fan hızları, eksen hareketi ve Creality, Snapmaker, Klipper/Moonraker, Elegoo, FlashForge, QIDI, Anycubic, OctoPrint ve Bambu yazıcılarda tek tıkla Tekrar Dene'li evrensel kamera otomatik keşfi.",
               "screenshots": [
                 "assets/screenshots/app/app-printer-controls-desktop.png",
                 "assets/screenshots/app/app-printer-controls-tablet.png",
@@ -1031,7 +1038,9 @@
                 "fan",
                 "axes",
                 "camera",
-                "motion"
+                "motion",
+                "otomatik-kesif",
+                "tekrar-dene"
               ]
             },
             {
@@ -1089,12 +1098,14 @@
               "id": "app-slicing-preferences",
               "title": "Dilimleme Ayarları & Tercihler Kılavuzu",
               "path": "docs/tr/app-guide/slicing-and-preferences.md",
-              "summary": "OrcaSlicer profil ayarları, dolgu desenleri ve ağaç destek yapılandırması.",
+              "summary": "OrcaSlicer profil ayarları, dolgu desenleri, ağaç destekleri, canlı uygulamalı masaüstü kenetli Baskı Ayarları ve satır içi (?) görsel yardım ipuçları.",
               "tags": [
                 "slicing",
                 "orcaslicer",
                 "infill",
-                "supports"
+                "supports",
+                "canli-uygulama",
+                "gorsel-yardim"
               ]
             },
             {
@@ -1160,13 +1171,14 @@
               "id": "app-cad-mode-and-pro-measure",
               "title": "CAD Modu ve Profesyonel Ölçüm Rehberi",
               "path": "docs/tr/app-guide/cad-mode-and-pro-measure.md",
-              "summary": "2B çizim, ekstrüzyon/kesme/döndürme, doğrudan modelleme, çoğaltma, tolerans ve CAD ölçüm araçları.",
+              "summary": "2B çizim, ekstrüzyon/kesme/döndürme, doğrudan modelleme, çoğaltma, tolerans, canlı önizlemeli her zaman üstte 3B Ölçüm ve X/Y/Z Yerinde Aynalama.",
               "tags": [
                 "cad",
                 "sketch",
                 "extrude",
                 "olcum",
-                "et-kalinligi"
+                "et-kalinligi",
+                "aynalama"
               ]
             },
             {
@@ -1274,14 +1286,16 @@
               "id": "app-integrated-cad-workspace-bar",
               "title": "Entegre CAD Modu: Üst Çalışma Alanı Çubuğu ve Yan Araç Rayı",
               "path": "docs/tr/app-guide/integrated-cad-workspace-bar.md",
-              "summary": "Üst bölümlü çubuktan Dilimleyici ile CAD Modu arasında geçiş yapın, koyu dikey araç rayını kullanın ve her zaman ekranda kalan açılır panelleri açın.",
+              "summary": "Üst bölümlü çubuktan Dilimleyici ile CAD Modu arasında geçiş yapın; Eskiz, Ekstrüde Et, Döndür, Yuvarlat/Pah Kır ve Boole araçlı koyu dikey rayı, yüzen alt mod haplarını ve alt Geçmiş şeridini kullanın.",
               "tags": [
                 "app",
                 "cad",
                 "calisma-alani",
                 "arac-rayi",
                 "acilip-panel",
-                "dilimleyici"
+                "dilimleyici",
+                "alt-mod",
+                "gecmis"
               ]
             },
             {

@@ -43,3 +43,43 @@ vertical rail at the side holds the CAD tools. Tapping a tool opens its
 options in a flyout panel beside the rail, and flyouts always stay fully on
 screen. For the step-by-step tour, see
 [Integrated CAD Mode: Top Workspace Bar and Side Tool Rail](integrated-cad-workspace-bar.md).
+
+## 3D Viewport Tools: Measure & In-Place Mirror
+
+Two everyday tools sit right in the 3D viewport, so you can check and flip a
+part without leaving the plate.
+
+### Measure (always on top)
+
+1. Turn on **Measure** from the viewport toolbar.
+2. Click the first point on the model. An endpoint marker appears immediately.
+3. Move the pointer across the model. A live preview — a line from the first
+   point, endpoint markers and a distance badge — follows your pointer as you
+   go, so you can line up the exact spot before you commit.
+4. Click the second point to lock the measurement. The distance is shown in
+   millimetres.
+5. Click **Clear** to remove it, or click another point to replace it. Turning
+   **Measure** off clears the line and markers.
+
+The measurement line, markers and distance badge are drawn on an always-on-top
+layer above the model, so they never disappear behind the part while you rotate
+or zoom to check a dimension. This works on walls, edges, holes and corners.
+
+### In-Place Mirror (X / Y / Z)
+
+Mirror flips the selected model without moving it on the build plate:
+
+1. Select the model on the plate.
+2. Right-click it and open **Mirror**, or use the **Mirror** tool in the CAD
+   rail, and pick an axis:
+   - **X** — Left ↔ Right
+   - **Y** — Front ↔ Back
+   - **Z** — Top ↔ Bottom
+3. The model is reflected across that axis in its exact spot. It does not slide
+   sideways or jump to a new position on the plate, so your layout stays as you
+   set it.
+4. Mirror the same axis again to restore the previous orientation.
+
+> **Tip:** use an X mirror for a left/right pair of brackets, or a Z mirror
+> when you need to flip a part so the other face sits on the plate. Because the
+> part stays in place, you can compare both orientations without re-centering.

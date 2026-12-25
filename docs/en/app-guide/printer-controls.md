@@ -37,7 +37,7 @@ The same control cockpit rearranges itself for your device. Pick a form factor t
 ## 1. Left Column: Telemetry & Visual Monitoring
 
 - **Live Camera Stream:**
-  Low-latency video preview from onboard cameras (CrealityOS MJPEG / WebRTC / Moonraker). Inspect the critical first layer without walking across your workshop.
+  Automatic camera discovery finds your printer's camera in seconds (Creality, Snapmaker, Klipper/Moonraker/Crowsnest, Elegoo, FlashForge, QIDI, Anycubic, OctoPrint and Bambu), then shows a low-latency live preview so you can inspect the critical first layer without walking across your workshop. See section 3 below.
 - **Active Job Card:**
   Displays current layer (`120 / 450`), remaining print time, progress bar, and model thumbnail.
 - **Filament Slot Matrix:**
@@ -60,3 +60,45 @@ The same control cockpit rearranges itself for your device. Pick a form factor t
   - *Safety Lock:* Motion controls are automatically disabled while printing to avoid toolhead collisions.
 - **Local Storage Browser:**
   - View stored G-code files on the printer eMMC/SD card, delete old prints, or start reprints.
+
+---
+
+## 3. Universal Printer Camera Auto-Discovery & Retry
+
+You do not need to type a camera address. As soon as you open a printer's
+control panel, MakerSpell looks for its camera automatically and shows how the
+search is going:
+
+- **Works across printer families:** Creality K1 / K2 / Hi series, Snapmaker U1,
+  Klipper / Moonraker / Crowsnest, Elegoo, FlashForge, QIDI, Anycubic, OctoPrint
+  and Bambu Lab printers. Different camera formats (streams, snapshots and web
+  cameras) are tried for you in turn.
+- **Live progress:** while it works, the camera card says *"We're trying to
+  connect to the printer camera. Testing method X of Y."* so you can see the
+  search is active.
+- **Remembers the working camera:** once a camera connects, MakerSpell remembers
+  it. Next time you open the app or restart it, the same camera reconnects
+  without starting a fresh search from scratch. A brief network hiccup during a
+  print does not erase the remembered camera; only repeated failures trigger a
+  new search.
+- **One-click Retry:** if the printer temporarily disconnects or the camera
+  cannot be loaded, a **Retry** button appears in the camera card and error
+  overlay. Press it to start a fresh search without leaving the screen.
+- **Manual fallback:** choose **Stop and enter manually** while searching, or
+  **Enter camera address** afterward. Enter an HTTP/HTTPS address (for example
+  `http://192.168.1.50:8080/?action=stream`) and press **Test address**.
+- **Something still wrong?** Use **Report problem** to send the camera details
+  to the MakerSpell team.
+
+> **Good to know:** camera discovery only looks for a video feed. It never
+> starts a print and does not change Safe-Mode rules.
+
+### Camera troubleshooting
+
+| Symptom | What it means | What to do |
+| --- | --- | --- |
+| Camera card says "Testing method X of Y" for a while | MakerSpell is trying the known camera methods for this printer | Wait for the search to finish; it usually takes a few seconds |
+| "Camera could not be loaded." | The printer camera answered but the feed failed | Press **Retry**; if the printer was off, switch it on and retry |
+| "None of the known camera methods worked." | No automatic method matched this printer | Press **Retry** once the printer is awake, or choose **Enter camera address** |
+| Camera worked before, now it is missing | The printer was disconnected or its camera address changed | Wake the printer, then press **Retry** to search again |
+| Want to use a different camera address | You have a custom camera URL | Choose **Enter camera address**, type the address and press **Test address** |
