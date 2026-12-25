@@ -47,6 +47,18 @@ The same discovered printer fleet adapts to the screen you are holding. Pick a f
 
 ---
 
+### Watching the scan happen
+
+Pressing **Scan / Refresh** shows live scan-stage progress: MakerSpell
+listens on your network, checks each device that answers, and confirms
+printers one by one, so found printers appear in the list as the stages
+complete instead of only at the end. See
+[Fast Local Network Printer Discovery](fast-network-discovery.md) for how to
+read each stage and what discovery means for verified and community
+printers.
+
+---
+
 ## 2. Adding a Printer Manually via IP
 
 If your router blocks multicast traffic (mDNS) or your printer is on a different subnet:

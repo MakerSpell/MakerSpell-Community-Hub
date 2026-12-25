@@ -308,6 +308,10 @@ bakabilirsiniz. Kapatın ve kaldığınız yerden devam edin.
 
 ---
 
+## Entegre CAD Modu: üst çubuk, yan ray ve ekranda kalan açılır paneller
+
+CAD Modu normal çalışma alanınızın içinde de yaşar. Üstteki bölümlü çalışma alanı çubuğu tek dokunuşla **Dilimleyici** ile **CAD Modu** arasında geçiş yapar ve CAD Modu içinde koyu dikey bir ray araçlarınızı yanda tutar. Her araç rayın yanında bir açılır panelde açılır ve açılır paneller küçük pencerelerde ve telefonlarda bile her zaman tamamen ekranın içinde kalır. Adım adım anlatım için [Entegre CAD Modu: Üst Çalışma Alanı Çubuğu ve Yan Araç Rayı](integrated-cad-workspace-bar.md) sayfasına bakın.
+
 ## Renkli modellerle çalışma
 
 1. Görüntüleyiciye bir 3MF veya STL dosyası aktarın.

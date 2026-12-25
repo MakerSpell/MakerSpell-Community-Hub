@@ -7,7 +7,7 @@
     "en",
     "tr"
   ],
-  "lastUpdated": "2026-12-22T01:45:00.000Z",
+  "lastUpdated": "2026-12-25T00:00:00.000Z",
   "locales": {
     "en": {
       "categories": [
@@ -322,6 +322,49 @@
                 "import",
                 "export",
                 "slicer"
+              ]
+            },
+            {
+              "id": "app-smart-tool-dock",
+              "title": "Pro Slicer Smart Tool Dock: Floating and Docked Tool Panels",
+              "path": "docs/en/app-guide/smart-tool-dock.md",
+              "summary": "Tool inspector panels that float beside your model or dock to the screen edge, so the model always stays in view while you edit.",
+              "tags": [
+                "app",
+                "slicer",
+                "tool-dock",
+                "panels",
+                "floating",
+                "docked",
+                "editor"
+              ]
+            },
+            {
+              "id": "app-integrated-cad-workspace-bar",
+              "title": "Integrated CAD Mode: Top Workspace Bar and Side Tool Rail",
+              "path": "docs/en/app-guide/integrated-cad-workspace-bar.md",
+              "summary": "Switch between Slicer and CAD Mode from the top segmented bar, use the dark vertical tool rail, and open flyout panels that always stay on screen.",
+              "tags": [
+                "app",
+                "cad",
+                "workspace",
+                "tool-rail",
+                "flyout",
+                "slicer"
+              ]
+            },
+            {
+              "id": "app-fast-network-discovery",
+              "title": "Fast Local Network Printer Discovery: Watching the Scan Happen",
+              "path": "docs/en/app-guide/fast-network-discovery.md",
+              "summary": "Start a local network scan and follow live scan-stage progress as verified and community printers are found and confirmed, with Safe-Mode upload-only explained.",
+              "tags": [
+                "app",
+                "printer",
+                "network",
+                "discovery",
+                "scan",
+                "safe-mode"
               ]
             }
           ]
@@ -1211,6 +1254,48 @@
                 "import",
                 "export",
                 "slicer"
+              ]
+            },
+            {
+              "id": "app-smart-tool-dock",
+              "title": "Pro Dilimleyici Akıllı Araç Alanı: Yüzen ve Kenete Oturtulan Araç Panelleri",
+              "path": "docs/tr/app-guide/smart-tool-dock.md",
+              "summary": "Modelinizin yanında yüzen ya da ekran kenarına kenetlenen araç denetim panelleri; böylece düzenlerken model her zaman görünür kalır.",
+              "tags": [
+                "app",
+                "dilimleyici",
+                "arac-alani",
+                "paneller",
+                "yuzen",
+                "editor"
+              ]
+            },
+            {
+              "id": "app-integrated-cad-workspace-bar",
+              "title": "Entegre CAD Modu: Üst Çalışma Alanı Çubuğu ve Yan Araç Rayı",
+              "path": "docs/tr/app-guide/integrated-cad-workspace-bar.md",
+              "summary": "Üst bölümlü çubuktan Dilimleyici ile CAD Modu arasında geçiş yapın, koyu dikey araç rayını kullanın ve her zaman ekranda kalan açılır panelleri açın.",
+              "tags": [
+                "app",
+                "cad",
+                "calisma-alani",
+                "arac-rayi",
+                "acilip-panel",
+                "dilimleyici"
+              ]
+            },
+            {
+              "id": "app-fast-network-discovery",
+              "title": "Hızlı Yerel Ağ Yazıcı Keşfi: Taramayı İzleme",
+              "path": "docs/tr/app-guide/fast-network-discovery.md",
+              "summary": "Yerel ağ taraması başlatın ve doğrulanmış ile topluluk yazıcıları bulunup onaylanırken canlı tarama aşaması ilerlemesini izleyin; Güvenli Mod yalnızca-yükle açıklamasıyla.",
+              "tags": [
+                "app",
+                "yazici",
+                "ag",
+                "kesif",
+                "tarama",
+                "guvenli-mod"
               ]
             }
           ]

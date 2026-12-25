@@ -47,6 +47,12 @@ Bulunan aynı yazıcı filosu, elinizdeki ekrana uyum sağlar. Karşılaştırma
 
 ---
 
+### Taramayı izleme
+
+**Tara / Yenile**'ye basmak canlı tarama aşaması ilerlemesini gösterir: MakerSpell ağınızı dinler, yanıt veren her cihazı denetler ve yazıcıları tek tek onaylar; böylece bulunan yazıcılar yalnızca sonda değil, aşamalar tamamlandıkça listede görünür. Her aşamanın nasıl okunacağı ve keşfin doğrulanmış ve topluluk yazıcıları için ne anlama geldiği için [Hızlı Yerel Ağ Yazıcı Keşfi](fast-network-discovery.md) sayfasına bakın.
+
+---
+
 ## 2. Manuel IP ile Yazıcı Ekleme
 
 Eğer modeminiz ağ içi cihaz keşif paketlerini (mDNS) kısıtlıyorsa, cihazınızı doğrudan IP adresiyle ekleyebilirsiniz:

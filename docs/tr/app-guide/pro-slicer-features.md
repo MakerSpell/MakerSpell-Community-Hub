@@ -21,6 +21,10 @@ Panelde iki yardımcı vardır:
 
 > **İpucu:** rozet, kaydedilmemiş düzenlemeleri değil varsayılandan farklı olan *uygulanmış* değerleri sayar. Uygula'ya bastıktan sonra rozette 4 görüyorsanız dört ayar hâlâ özelleştirilmiş demektir; temiz bir profile dönmek için Sıfırla ve Uygula'ya basın.
 
+### Panel ve Akıllı Araç Alanı
+
+Bu panel **Akıllı Araç Alanı**'nda açılır; böylece modelinizin üstünü asla kapatmaz. Baskı tablasının yanında yüzer duruma gelebilir ya da ekranın yanına kenetlenebilir; siz sahneyi döndürmeye ve yakınlaştırmaya devam edebilirsiniz. Başlık çubuğundan sürükleyerek taşıyın ya da kenete oturtmak için bir kenara çekin. Yüzen ve kenetli panellerin masaüstü, tablet ve telefonda nasıl çalıştığı için [Pro Dilimleyici Akıllı Araç Alanı](smart-tool-dock.md) sayfasına bakın.
+
 ---
 
 ## Yüzey & Özel Modlar

@@ -34,3 +34,12 @@ MakerSpell's 3D Preparation workspace includes a built-in **CAD Mode** and **Pro
 3. Switch between **Standard** (two-point/edge/face/hole-center distance, angle, and 3D ΔX/ΔY/ΔZ guides) and **Wall Thickness** (single-click opposite-wall thickness inspection).
 4. Click **Pin** to keep multiple measurements visible on the bed at the same time.
 5. Enter a desired value in **Target (mm)** and click **Scale** to proportionally resize the model to match your target dimension.
+
+## Finding your way around: top bar and side rail
+
+CAD Mode sits right inside your normal workspace. The segmented workspace
+bar at the top switches between **Slicer** and **CAD Mode**, and a dark
+vertical rail at the side holds the CAD tools. Tapping a tool opens its
+options in a flyout panel beside the rail, and flyouts always stay fully on
+screen. For the step-by-step tour, see
+[Integrated CAD Mode: Top Workspace Bar and Side Tool Rail](integrated-cad-workspace-bar.md).

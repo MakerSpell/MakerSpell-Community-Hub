@@ -311,6 +311,16 @@ and carry on exactly where you left off.
 
 ---
 
+## Integrated CAD Mode: top bar, side rail and on-screen flyouts
+
+CAD Mode also lives inside your normal workspace. The segmented workspace
+bar at the top switches you between **Slicer** and **CAD Mode** with one tap,
+and inside CAD Mode a dark vertical rail holds your tools at the side. Each
+tool opens in a flyout panel beside the rail, and flyouts always stay fully
+inside the screen, even in small windows and on phones. See
+[Integrated CAD Mode: Top Workspace Bar and Side Tool Rail](integrated-cad-workspace-bar.md)
+for the step-by-step tour.
+
 ## Working with colored models
 
 1. Import a 3MF or STL file into the viewer.

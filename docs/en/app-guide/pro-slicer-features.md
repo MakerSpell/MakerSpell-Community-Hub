@@ -29,6 +29,15 @@ Two helpers sit in the panel:
 > unsaved edits. After you press Apply, a badge of 4 means four settings are
 > still customised; press Reset and Apply to return to a clean profile.
 
+### The panel and the Smart Tool Dock
+
+This panel opens in the **Smart Tool Dock**, so it never covers your model.
+It can float beside the build plate or dock to the side of the screen while
+you keep rotating and zooming the scene. Drag it by its title bar to move it,
+or pull it to an edge to dock it. See
+[Pro Slicer Smart Tool Dock](smart-tool-dock.md) for how floating and docked
+panels work on desktop, tablet and phone.
+
 ---
 
 ## Surface & Special Modes

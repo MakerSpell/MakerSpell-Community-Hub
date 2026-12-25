@@ -34,3 +34,7 @@ MakerSpell'in 3B Hazırlık alanı, hem Windows hem de mobil cihazlarda hızlı,
 3. **Standard** (iki nokta/kenar/yüzey/delik merkezi arası mesafe, açı ve 3B ΔX/ΔY/ΔZ kesikli kılavuz çizgileri) veya **Wall Thickness** (tek tıkla duvar et kalınlığı ölçümü) modları arasında geçiş yapın.
 4. Birden fazla ölçümü aynı anda sahnede tutmak için **Pin** butonunu kullanın.
 5. **Target (mm)** kutusuna hedef ölçüyü yazıp **Scale** butonuna basarak modeli tek tıkla istediğiniz ölçüye orantılı ölçekleyin.
+
+## Yolunuzu bulma: üst çubuk ve yan ray
+
+CAD Modu normal çalışma alanınızın içinde durur. Üstteki bölümlü çalışma alanı çubuğu **Dilimleyici** ile **CAD Modu** arasında geçiş yapar ve yanda koyu dikey bir ray CAD araçlarını tutar. Bir araca dokunmak seçeneklerini rayın yanındaki bir açılır panelde açar ve açılır paneller her zaman tamamen ekranda kalır. Adım adım anlatım için [Entegre CAD Modu: Üst Çalışma Alanı Çubuğu ve Yan Araç Rayı](integrated-cad-workspace-bar.md) sayfasına bakın.
