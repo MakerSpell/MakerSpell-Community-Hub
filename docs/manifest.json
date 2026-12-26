@@ -384,6 +384,53 @@
                 "scan",
                 "safe-mode"
               ]
+            },
+            {
+              "id": "app-ai-tools-and-3d-camera-scan",
+              "title": "AI Tools Hub & 3D Camera Scan (Zero-Cloud Photogrammetry)",
+              "path": "docs/en/app-guide/ai-tools-and-3d-camera-scan.md",
+              "summary": "The AI Tools workbench: phone-guided 3D Camera Scan with an A4 ArUco millimetre mat, local LAN capture, 4K orbit video or photo import, and watertight mesh export.",
+              "tags": [
+                "app",
+                "ai",
+                "3d-scan",
+                "photogrammetry",
+                "camera",
+                "local",
+                "lan",
+                "calibration"
+              ]
+            },
+            {
+              "id": "app-preview-mode-inspector",
+              "title": "Preview Mode: Translucent Inspector & Line Type Legend",
+              "path": "docs/en/app-guide/preview-mode-inspector.md",
+              "summary": "The frosted Preview dock: pinned plate bar, G-code Preview and Objects tabs, 4-column Line type legend, hide/restore pill, and per-line-type visibility.",
+              "tags": [
+                "app",
+                "preview",
+                "gcode",
+                "inspector",
+                "line-type",
+                "legend",
+                "plates"
+              ]
+            },
+            {
+              "id": "app-paint-and-multi-material",
+              "title": "Paint & Multi-Material: Color, Support, Seam & Multi-Plate",
+              "path": "docs/en/app-guide/paint-and-multi-material.md",
+              "summary": "Unified paint workspace for color, support enforcer/blocker and seam painting with circle, sphere, triangle, smart fill, gap fill and height range tools, plus multi-plate tips.",
+              "tags": [
+                "app",
+                "paint",
+                "multicolor",
+                "support-painting",
+                "seam",
+                "brush",
+                "height-range",
+                "multi-plate"
+              ]
             }
           ]
         },
@@ -1332,6 +1379,53 @@
                 "kesif",
                 "tarama",
                 "guvenli-mod"
+              ]
+            },
+            {
+              "id": "app-ai-tools-and-3d-camera-scan",
+              "title": "AI Araçları Merkezi ve 3D Kamera Taraması (Bulutsuz Fotogrametri)",
+              "path": "docs/tr/app-guide/ai-tools-and-3d-camera-scan.md",
+              "summary": "AI Araçları çalışma tezgahı: A4 ArUco mm matı, yerel LAN çekimi, 4K yörünge videosu veya fotoğraf içe aktarma ile telefon rehberli 3D Kamera Tarama ve su geçirmez mesh çıktısı.",
+              "tags": [
+                "app",
+                "ai",
+                "3d-scan",
+                "fotogrametri",
+                "kamera",
+                "yerel",
+                "lan",
+                "kalibrasyon"
+              ]
+            },
+            {
+              "id": "app-preview-mode-inspector",
+              "title": "Ön İzleme Modu: Yarı Saydam Denetçi ve Çizgi Türü Lejantı",
+              "path": "docs/tr/app-guide/preview-mode-inspector.md",
+              "summary": "Buzlu cam Ön İzleme yuvası: sabitlenmiş plaka çubuğu, G-code Önizleme ve Nesne Hiyerarşisi sekmeleri, 4 sütunlu Çizgi türü lejantı, gizle/geri getir hapı ve çizgi türü başına görünürlük.",
+              "tags": [
+                "app",
+                "on-izleme",
+                "gcode",
+                "denetci",
+                "cizgi-turu",
+                "lejant",
+                "plakalar"
+              ]
+            },
+            {
+              "id": "app-paint-and-multi-material",
+              "title": "Boyama & Çoklu Malzeme: Renk, Destek, Dikiş ve Çoklu Plaka",
+              "path": "docs/tr/app-guide/paint-and-multi-material.md",
+              "summary": "Renk, destek (Enforcer/Blocker) ve dikiş boyaması için birleşik boyama alanı; dairesel, küre, üçgen, akıllı doldurma, boşluk doldurma ve yükseklik aralığı araçları ile çoklu plaka ipuçları.",
+              "tags": [
+                "app",
+                "boyama",
+                "cok-renkli",
+                "destek-boyama",
+                "dikis",
+                "firca",
+                "yukseklik-araligi",
+                "coklu-plaka"
               ]
             }
           ]
