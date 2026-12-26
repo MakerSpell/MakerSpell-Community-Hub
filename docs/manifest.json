@@ -431,6 +431,43 @@
                 "height-range",
                 "multi-plate"
               ]
+            },
+            {
+              "id": "app-smart-profile-autotuner-and-print-twin",
+              "title": "Virtual Print Twin & Smart Profile Auto-Tuner",
+              "path": "docs/en/app-guide/smart-profile-autotuner-and-print-twin.md",
+              "summary": "Preview print safety and quality with the Virtual Print Twin, read overhang, thermal and ringing warnings, understand the 3-Tier Printer Physics Passport, and apply non-destructive Quality, Balanced or Turbo tuned presets.",
+              "screenshots": [],
+              "tags": [
+                "app",
+                "virtual-print-twin",
+                "simulation",
+                "quality-score",
+                "profile",
+                "auto-tuner",
+                "passport",
+                "presets",
+                "safety"
+              ]
+            },
+            {
+              "id": "app-shop-command-center-and-shipping-labels",
+              "title": "Shop Operations Command Center & Shipping Label Studio",
+              "path": "docs/en/app-guide/shop-command-center-and-shipping-labels.md",
+              "summary": "Run your shop from the Command Center KPI bar, order queue, urgent alerts, Store Vault sync and profit formulas, then print single or batch labels with four studio templates including A4 4-Up.",
+              "screenshots": [],
+              "tags": [
+                "app",
+                "shop",
+                "command-center",
+                "orders",
+                "shipping-label",
+                "thermal",
+                "a4-4-up",
+                "batch",
+                "vault",
+                "pricing"
+              ]
             }
           ]
         },
@@ -1426,6 +1463,43 @@
                 "firca",
                 "yukseklik-araligi",
                 "coklu-plaka"
+              ]
+            },
+            {
+              "id": "app-smart-profile-autotuner-and-print-twin",
+              "title": "Sanal Baskı İkizi & Akıllı Profil Otomatik Ayarı",
+              "path": "docs/tr/app-guide/smart-profile-autotuner-and-print-twin.md",
+              "summary": "Sanal Baskı İkizi ile baskı güvenliğini ve kalitesini önizleyin, çıkıntı, termal ve titreşim uyarılarını okuyun, 3 Katmanlı Yazıcı Fizik Pasaportu'nu anlayın ve yıkıcı olmayan Kalite, Dengeli veya Turbo ayar ön ayarlarını uygulayın.",
+              "screenshots": [],
+              "tags": [
+                "app",
+                "sanal-baski-ikizi",
+                "simulasyon",
+                "kalite-puani",
+                "profil",
+                "otomatik-ayar",
+                "pasaport",
+                "on-ayar",
+                "guvenlik"
+              ]
+            },
+            {
+              "id": "app-shop-command-center-and-shipping-labels",
+              "title": "Mağaza Operasyon Komuta Merkezi & Kargo Etiketi Stüdyosu",
+              "path": "docs/tr/app-guide/shop-command-center-and-shipping-labels.md",
+              "summary": "Komuta Merkezi KPI şeridi, sipariş kuyruğu, acil uyarılar, Mağaza Kasası senkronizasyonu ve kâr formülleriyle mağazanızı yönetin; ardından A4 4-Up dahil dört stüdyo şablonuyla tek veya parti kargo etiketleri yazdırın.",
+              "screenshots": [],
+              "tags": [
+                "app",
+                "magaza",
+                "komuta-merkezi",
+                "siparisler",
+                "kargo-etiketi",
+                "termal",
+                "a4-4-up",
+                "parti",
+                "kasa",
+                "fiyatlandirma"
               ]
             }
           ]
