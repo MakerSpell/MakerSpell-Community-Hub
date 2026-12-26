@@ -7,7 +7,7 @@
     "en",
     "tr"
   ],
-  "lastUpdated": "2026-12-25T00:00:00.000Z",
+  "lastUpdated": "2026-12-26T12:20:00.000Z",
   "locales": {
     "en": {
       "categories": [
@@ -74,20 +74,22 @@
               "id": "app-gcode-sending",
               "title": "G-code Transfer & Slicing Integration",
               "path": "docs/en/app-guide/gcode-sending.md",
-              "summary": "Wireless file transfer, Safe-Mode rules, and starting remote prints.",
+              "summary": "Wireless file transfer, Split-Hero preflight modal, automatic switch to Printer Control after sending, Safe-Mode rules, and starting remote prints.",
               "tags": [
                 "gcode",
                 "slicing",
                 "upload",
                 "safe-mode",
-                "print"
+                "print",
+                "preflight",
+                "printer-control"
               ]
             },
             {
               "id": "app-printer-controls",
               "title": "Device Control Panel (Camera, Temps, Axes)",
               "path": "docs/en/app-guide/printer-controls.md",
-              "summary": "Two-column dashboard for thermal targets, fans, XYZ motion, and universal printer camera auto-discovery with one-click Retry across Creality, Snapmaker, Klipper/Moonraker, Elegoo, FlashForge, QIDI, Anycubic, OctoPrint and Bambu printers.",
+              "summary": "Redesigned Printer Control with single-row header, fleet quick-action strip, live Camera HUD, camera memory and single-discovery, Z-UP 3/4 isometric thumbnails, and universal camera auto-discovery with one-click Retry.",
               "screenshots": [
                 "assets/screenshots/app/app-printer-controls-desktop.png",
                 "assets/screenshots/app/app-printer-controls-tablet.png",
@@ -108,13 +110,16 @@
               "id": "app-multicolor",
               "title": "Multi-Color Printing & Material Management",
               "path": "docs/en/app-guide/multicolor-printing.md",
-              "summary": "Reading filament bays, color matching for CFS/AMS, and external spool fallback.",
+              "summary": "Reading filament bays, CFS/AMS slot matching, plus unified Paint V2 channels, 6 brushes/tools, Auto-Subdivide, X-Symmetry and painting shortcuts.",
               "tags": [
                 "filament",
                 "cfs",
                 "ams",
                 "multicolor",
-                "slots"
+                "slots",
+                "paint-v2",
+                "painting",
+                "x-symmetry"
               ]
             },
             {
@@ -134,13 +139,17 @@
               "id": "app-mesh-editor-tools",
               "title": "Mesh Editing Tools",
               "path": "docs/en/app-guide/mesh-editor-tools.md",
-              "summary": "Simplify, emboss text, hollow with a drain hole, repair, drop to bed, merge, hide objects and per-object settings.",
+              "summary": "Simplify, emboss, hollow, repair, angled Planar Cut with pins, watertight Mesh Boolean, Add Model popover, Windows drag-and-drop and Multi-Tab projects.",
               "tags": [
                 "mesh",
                 "simplify",
                 "emboss",
                 "hollow",
-                "repair"
+                "repair",
+                "plane-cut",
+                "boolean",
+                "multi-tab",
+                "drag-and-drop"
               ]
             },
             {
@@ -159,14 +168,16 @@
               "id": "app-slicing-preferences",
               "title": "Slicing Settings & Slicer Preferences",
               "path": "docs/en/app-guide/slicing-and-preferences.md",
-              "summary": "Integrated OrcaSlicer profiles, infill density, tree supports, desktop docked Print Settings with live apply, and inline (?) visual help hints.",
+              "summary": "Full real FDM parameter coverage across Print, Filament, Printer and Plate tabs, Midnight & Indigo themes, desktop live apply, and inline (?) visual help.",
               "tags": [
                 "slicing",
                 "orcaslicer",
                 "infill",
                 "supports",
                 "live-apply",
-                "visual-help"
+                "visual-help",
+                "fdm",
+                "themes"
               ]
             },
             {
@@ -232,7 +243,7 @@
               "id": "app-cad-mode-and-pro-measure",
               "title": "CAD Mode & Pro Measurement Guide",
               "path": "docs/en/app-guide/cad-mode-and-pro-measure.md",
-              "summary": "2D sketching, extrude/cut/revolve, direct modeling, pattern, tolerance, always-on-top 3D Measure with live hover preview, and In-Place Mirror on X/Y/Z.",
+              "summary": "3D Surface Measure with vertex/midpoint snapping, hole diameter (Ø), instant wall thickness and ΔX/ΔY/ΔZ HUD, plus Native CAD Workspace single-window guide.",
               "tags": [
                 "cad",
                 "sketch",
@@ -1013,20 +1024,22 @@
               "id": "app-gcode-sending",
               "title": "G-code Gönderme & Dilimleme Entegrasyonu",
               "path": "docs/tr/app-guide/gcode-sending.md",
-              "summary": "Dilimlenen modelleri yazıcıya aktarma, Safe-Mode güvenlik kuralları ve baskı başlatma.",
+              "summary": "Dilimlenen modelleri Split-Hero ön kontrol penceresiyle yazıcıya aktarma, gönderim sonrası otomatik Yazıcı Kontrolüne geçiş, Safe-Mode güvenlik kuralları ve baskı başlatma.",
               "tags": [
                 "gcode",
                 "slicing",
                 "upload",
                 "safe-mode",
-                "print"
+                "print",
+                "on-kontrol",
+                "yazici-kontrolu"
               ]
             },
             {
               "id": "app-printer-controls",
               "title": "Cihaz Denetim Panosu (Kamera, Sıcaklık, Eksenler)",
               "path": "docs/tr/app-guide/printer-controls.md",
-              "summary": "Nozul ve tabla sıcaklıkları, fan hızları, eksen hareketi ve Creality, Snapmaker, Klipper/Moonraker, Elegoo, FlashForge, QIDI, Anycubic, OctoPrint ve Bambu yazıcılarda tek tıkla Tekrar Dene'li evrensel kamera otomatik keşfi.",
+              "summary": "Tek satırlık başlık, filo hızlı eylem şeridi, canlı Kamera HUD, kamera hafızası ve tek keşif, Z-UP 3/4 izometrik önizlemeler ve tek tıkla Tekrar Dene'li evrensel kamera otomatik keşfi.",
               "screenshots": [
                 "assets/screenshots/app/app-printer-controls-desktop.png",
                 "assets/screenshots/app/app-printer-controls-tablet.png",
@@ -1047,13 +1060,16 @@
               "id": "app-multicolor",
               "title": "Çok Renkli Baskı ve Filament (CFS / AMS) Yönetimi",
               "path": "docs/tr/app-guide/multicolor-printing.md",
-              "summary": "Çok renkli sistemlerde bobin yuvalarını görme, model renkleriyle eşleştirme ve harici makara.",
+              "summary": "Bobin yuvalarını görme, CFS/AMS eşleştirme ve birleşik Paint V2 kanalları, 6 fırça/araç, Auto-Subdivide, X-Symmetry ve boyama kısayolları.",
               "tags": [
                 "filament",
                 "cfs",
                 "ams",
                 "multicolor",
-                "slots"
+                "slots",
+                "paint-v2",
+                "boyama",
+                "x-symmetry"
               ]
             },
             {
@@ -1073,13 +1089,17 @@
               "id": "app-mesh-editor-tools",
               "title": "Mesh Düzenleme Araçları",
               "path": "docs/tr/app-guide/mesh-editor-tools.md",
-              "summary": "Sadeleştirme, yazı kabartma, tahliye delikli içini boşaltma, onarım, tablaya oturtma, birleştirme, nesne gizleme ve nesne bazlı ayarlar.",
+              "summary": "Sadeleştirme, kabartma, içini boşaltma, onarım, pimli açılı Düzlem Kesme, su geçirmez Mesh Boolean, Model Ekle paneli, Windows sürükle-bırak ve Çok Sekmeli projeler.",
               "tags": [
                 "mesh",
                 "simplify",
                 "emboss",
                 "hollow",
-                "repair"
+                "repair",
+                "duzlem-kesme",
+                "boolean",
+                "cok-sekmeli",
+                "surukle-birak"
               ]
             },
             {
@@ -1098,14 +1118,16 @@
               "id": "app-slicing-preferences",
               "title": "Dilimleme Ayarları & Tercihler Kılavuzu",
               "path": "docs/tr/app-guide/slicing-and-preferences.md",
-              "summary": "OrcaSlicer profil ayarları, dolgu desenleri, ağaç destekleri, canlı uygulamalı masaüstü kenetli Baskı Ayarları ve satır içi (?) görsel yardım ipuçları.",
+              "summary": "Baskı, Filament, Yazıcı ve Tabla sekmelerinde tam gerçek FDM parametre kapsamı, Midnight ve Indigo temaları, canlı uygulama ve satır içi (?) görsel yardım.",
               "tags": [
                 "slicing",
                 "orcaslicer",
                 "infill",
                 "supports",
                 "canli-uygulama",
-                "gorsel-yardim"
+                "gorsel-yardim",
+                "fdm",
+                "temalar"
               ]
             },
             {
@@ -1171,7 +1193,7 @@
               "id": "app-cad-mode-and-pro-measure",
               "title": "CAD Modu ve Profesyonel Ölçüm Rehberi",
               "path": "docs/tr/app-guide/cad-mode-and-pro-measure.md",
-              "summary": "2B çizim, ekstrüzyon/kesme/döndürme, doğrudan modelleme, çoğaltma, tolerans, canlı önizlemeli her zaman üstte 3B Ölçüm ve X/Y/Z Yerinde Aynalama.",
+              "summary": "Köşe/kenar yakalama, delik çapı (Ø), anında et kalınlığı ve ΔX/ΔY/ΔZ HUD içeren yeni 3B Yüzey Ölçümü ile Yerel CAD Çalışma Alanı tek pencere rehberi.",
               "tags": [
                 "cad",
                 "sketch",

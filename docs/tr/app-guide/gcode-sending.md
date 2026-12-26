@@ -67,3 +67,17 @@ Dilimleme tamamlandığında (veya doğrudan bir `.gcode` dosyası açtığını
 - **Color Show (10 Renk Şeması) ve Görünürlük Filtreleri:** **Feature Type** (çizim özelliği), **Filament**, **Speed** (hız), **Flow** (akış), **Layer Height**, **Line Width**, **Layer Time**, **Layer Time (Log)**, **Fan Speed** ve **Temperature** (sıcaklık) modları arasında geçiş yapın. Rol ve filament tablolarındaki onay kutuları ile **Travel**, **Retraction**, **Unretraction**, **Wipe**, **Z Hop** ve **Seams** hareket filtrelerini kullanarak istediğiniz takımyolu türünü gizleyin veya gösterin; metrik modlarında alt renk skalasından minimum/maksimum değerleri takip edin.
 - **G-code Satır İnceleyici:** Paneldeki **G-code** sekmesine geçerek komutları satır numaralarıyla inceleyin, aktif adımın satırını takip edin veya belirli bir satıra doğrudan atlayın.
 - **Katman Kaydırıcısı, Tek Katman ve Adım Kaydırıcısı:** Sağ kenardaki dikey kaydırıcı ile istediğiniz katmana gidin, **Single layer** seçeneğiyle yalnızca aktif katmanı izole edin ve alt kısımdaki yatay adım kaydırıcısı ile aktif katmandaki nozul hareketlerini adım adım oynatın.
+
+---
+
+## 4. Split-Hero G-code Gönderme Ön Kontrol Penceresi ve Otomatik Yazıcı Kontrolüne Geçiş
+
+Yenilenen **G-code Gönder** penceresi, görsel model onayı ile aktarım ve güvenlik seçeneklerini iki ayrı bölüme ayıran **Split-Hero (Bölünmüş Kahraman)** düzenini kullanır:
+
+1. **Sol kahraman paneli:** doğru işi gönderdiğinizi doğrulamak için dilimlenmiş modelin net bir önizlemesini, baskı süresini, filament tüketimini ve katman yüksekliğini birlikte inceleyin.
+2. **Sağ ön kontrol (preflight) paneli:**
+   - Hedef yazıcıyı seçin, bağlantı durumunu ve filament yuvası eşleşmesini (CFS/AMS yazıcılarda) kontrol edin.
+   - Aktarım öncesi otomatik **ön kontrol** maddelerini gözden geçirin; yukarıdaki doğrulanmış yazıcı kuralları geçerliliğini korur — doğrulanmamış yazıcılarda kilit **Yalnızca Yükle (Upload Only)** modunda kalır.
+   - Her zamanki gibi **Yalnızca Yükle** veya **Yükle ve Yazdır** seçeneğini belirleyip gönder düğmesine basın.
+3. **Gönderimden sonra otomatik Yazıcı Kontrolüne geçiş:** aktarım tamamlandığında MakerSpell, hedef yazıcının **Yazıcı Kontrolü** (Printer Control) ekranını otomatik olarak açar; böylece ısınma, sıfırlama ve ilk katmanları anında canlı kamerada izleyebilirsiniz.
+   - Bu otomatik geçişi açıp kapatmak için **Ayarlar**'ı açın ve G-code gönderme tercihleri altındaki **Gönderimden sonra Yazıcı Kontrolünü aç** seçeneğini değiştirin. Kapatıldığında uygulama yükleme sonrasında mevcut ekranda kalır.

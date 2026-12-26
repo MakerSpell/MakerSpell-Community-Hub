@@ -67,3 +67,23 @@ Aynalama, seçili modeli baskı tablasında hareket ettirmeden çevirir:
 4. Önceki yönelime dönmek için aynı eksende tekrar aynalayın.
 
 > **İpucu:** sol/sağ bir braket çifti için X aynalama kullanın; bir parçayı diğer yüzü tablaya gelecek şekilde çevirmek istediğinizde Z aynalama kullanın. Parça yerinde kaldığı için her iki yönelimi de yeniden ortalamadan karşılaştırabilirsiniz.
+
+## Yeni 3B Yüzey Ölçümü (Yüzeyden Seçim, Ø ve Et Kalınlığı)
+
+Yenilenen **3B Yüzey Ölçümü**, akıllı nokta yakalama ile doğrudan model yüzeyinde ölçüm yapmanızı sağlar:
+
+1. Görüntüleyici veya CAD araç çubuğundan **Ölçüm** aracını açın.
+2. Doğrudan model yüzeyine tıklayın. Akıllı yakalama üç hedef türünü tanır:
+   - **Köşe noktaları (Vertices):** geometrinin tam köşe noktaları.
+   - **Keskin kenar orta noktaları:** simetrik ölçümler için keskin bir kenarın tam ortasına oturur.
+   - **Silindirik delik çapları (Ø):** yuvarlak bir deliğin duvarına tıkladığınızda deliğin **Ø çapını** ve merkez konumunu anında gösterir; vida ve pim delikleri için idealdir.
+3. **Anında karşı duvar et kalınlığı:** bir duvar veya kabuk üzerinde ölçüm yaparken ön ve arka duvar arasındaki et kalınlığı anında görüntülenir; böylece araç değiştirmeden minimum baskı duvar kalınlığını doğrulayabilirsiniz.
+4. **ΔX / ΔY / ΔZ + açı HUD paneli:** ekrandaki HUD paneli bileşen farklarını (**ΔX**, **ΔY**, **ΔZ**, mm cinsinden), toplam mesafeyi ve ölçümler arasındaki **açıyı** nokta seçtikçe canlı güncelleyerek gösterir.
+
+## Yerel CAD Çalışma Alanı: Tek Pencereli Deneyim
+
+Windows masaüstünde **Yerel CAD Çalışma Alanı**, gömülü tarayıcı pencereleri olmadan gerçek bir tek pencere CAD deneyimi sunar:
+
+- **Tek birleşik yerel pencere:** model görünümü, üst çalışma alanı çubuğu, sol araç rayı, açılır alt paneller ve alt geçmiş şeridi tek hızlı yerel pencerede birlikte çalışır.
+- **Akıcı kamera ve doğrudan düzenleme:** eskiz, ekstrüzyon, kesme, döndürme, yuvarlatma/pah kırma ve ölçüm komutlarını çalıştırırken döndürme, kaydırma ve yakınlaştırma hızlı kalır.
+- **Dilimlemeye sorunsuz dönüş:** parçanız hazır olduğunda üst bölümlü çalışma alanı çubuğundan **Dilimleyici**'ye dönün; modelin tabla üzerindeki konumu korunur.

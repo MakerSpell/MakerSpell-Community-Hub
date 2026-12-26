@@ -77,3 +77,48 @@ Nesne bazlı ayarlar her zaman genel baskı ayarlarından önce gelir, ancak asl
 - Her seferinde tek bir araç uygulayın ve bir sonrakine geçmeden sonucu görünümde kontrol edin.
 - Sonradan doldurulacak içi boş bir baskı için tahliye deliğini açık bırakın.
 - Sadeleştirme çok fazla kaldırıyorsa aracı yeniden açın ve **Detayı koru** değerini artırın.
+
+## Gelişmiş Düzlem Kesme ve Su Geçirmez Mesh Boolean
+
+### Açılı düzlem kesme ve pim konnektörleri
+
+1. Bir model seçin ve araç çubuğundan **Kes** → **Düzlem Kesme** (veya düzlem kesme penceresi) aracını açın.
+2. Kesim yüksekliğini belirleyin ve kesme düzlemini **Pitch X (Eğim X)** ve **Roll Z (Yatış Z)** açılarıyla eğin; böylece yalnızca yatay değil, açılı veya pahlı kesimler de yapabilirsiniz. Canlı kesme düzlemi önizlemesi model üzerinde anında güncellenir.
+3. Kesim sonrası neyin korunacağını seçin:
+   - **Keep Both (İkisini de Tut):** iki parçayı da tablada ayrı nesneler olarak tutar.
+   - **Keep Upper (Üstteki Kalsın):** yalnızca kesme düzleminin üstünde kalan kısmı tutar.
+   - **Keep Lower (Alttaki Kalsın):** yalnızca kesme düzleminin altında kalan kısmı tutar.
+4. Parçaları sonradan birleştirecekseniz **Dowel Pin & Socket (Pim ve Yuva Konnektörleri)** seçeneğini açın. Bir yarıya hizalama pimleri, diğer yarıya eşleşen geçiş yuvaları yerleştirilir; ayarlanabilir **boşluk toleransı** (mm) pimlerin gevşek olmadan kolayca girmesini sağlar.
+5. Uygulamak için onaylayın.
+
+### Mesh Boolean (Birleştirme, Fark, Kesişim)
+
+İki katı gövdeyi uyarı vermeyen, **su geçirmez (watertight)** ve dilimlenmeye hazır sonuçlarla birleştirin:
+
+- **Union (Birleştir):** üst üste binen iki nesneyi tek bir katı gövdeye dönüştürür.
+- **Difference (Fark / Çıkar):** ikinci nesneyi birinciden çıkararak temiz cep veya kesitler oyar.
+- **Intersection (Kesişim):** yalnızca iki nesnenin ortaklaşa kapladığı hacmi bırakır.
+
+Hedef nesneleri sırayla seçin ve mesh/boolean araçlarından **Boolean Birleştir**, **Boolean Fark** veya **Boolean Kesişim** işlemini çalıştırın. Oluşan gövde kapalıdır ve doğrudan dilimlenebilir.
+
+## Model Ekleme Açılır Paneli, Windows Sürükle-Bırak ve Çok Sekmeli Projeler
+
+### Kompakt iki kolonlu Model Ekle açılır paneli
+
+Araç çubuğundaki **Model Ekle** düğmesine tıklayarak kompakt **iki kolonlu açılır paneli** açın: sol kolondan hızlı **temel geometrileri** (kutu, silindir, küre, koni ve benzeri temel şekiller) seçip ekleyin, sağ kolondan içe aktarma ve yerleştirme seçeneklerini baskı tablasının tamamını kapatmadan ayarlayın.
+
+### Yerel Windows sürükle-bırak desteği
+
+Windows'ta dosyaları doğrudan **Dosya Gezgini**'nden MakerSpell penceresine sürükleyip bırakabilirsiniz — 3B görünümün üzerine veya açık bir sekmenin üzerine bırakarak yükleyin:
+
+- Desteklenen biçimler: **`.stl`**, **`.3mf`**, **`.obj`**, **`.step`** ve **`.gcode`**.
+- Model dosyaları bıraktığınızda projenize eklenir; bir `.gcode` dosyası bıraktığınızda takımyolu önizlemesi açılır ve dosyayı inceleyip yazıcıya gönderebilirsiniz.
+
+### Tarayıcı tarzı çok sekmeli projeler
+
+Çalışma alanının üstündeki tarayıcı tarzı sekmelerle birden çok projeyi yan yana çalıştırın:
+
+- **Yeni sekme:** temiz bir proje sekmesi açmak için **`Ctrl+T`** tuşlarına basın (veya **+** sekme düğmesine tıklayın).
+- **Sekmeyi kapatma:** **`Ctrl+W`** kısayoluna basın veya sekmenin üzerine **orta fare tuşuyla (tekerlek)** tıklayın. Kaydedilmemiş değişiklikler varsa kapatmadan önce onay istenir.
+- **Sekmeler arası geçiş:** açık sekmelerde ileri dönmek için **`Ctrl+Tab`** tuşlarına basın ya da doğrudan sekme başlığına tıklayın.
+- Her sekme kendi modellerini, dilimleme ayarlarını ve düzenleme durumunu korur; sekme değiştirmek projelerinizi karıştırmaz.

@@ -85,3 +85,29 @@ Bir kamera adresi yazmanıza gerek yok. Bir yazıcının denetim panosunu açtı
 | "Bilinen kamera yöntemlerinin hiçbiri çalışmadı." | Bu yazıcıyla otomatik bir yöntem eşleşmedi | Yazıcı uyanınca **Tekrar Dene**'ye basın ya da **Kamera adresini gir**'i seçin |
 | Kamera önceden çalışıyordu, şimdi yok | Yazıcının bağlantısı kesildi ya da kamera adresi değişti | Yazıcıyı uyandırın, ardından yeniden aramak için **Tekrar Dene**'ye basın |
 | Farklı bir kamera adresi kullanmak istiyorum | Özel bir kamera adresiniz var | **Kamera adresini gir**'i seçin, adresi yazın ve **Adresi dene**'ye basın |
+
+---
+
+## 4. Yenilenen Tek Satırlık Başlık, Filo Şeridi, Canlı Kamera HUD ve Z-UP Küçük Önizlemeler
+
+### Tek satırlık Yazıcı Kontrolü başlığı ve filo kenar çubuğu şeridi
+
+- **Tek satırlık başlık:** yazıcı adı, bağlantı durumu ve birincil durum düğmeleri artık Yazıcı Kontrolü'nün üstünde tek temiz yatay satırda toplanır; kameraya ve sıcaklık kartlarına daha fazla dikey alan kalır.
+- **Hızlı filo kenar çubuğu eylem şeridi:** soldaki filo kenar çubuğu kompakt bir **hızlı eylem şeridi** içerir; bulunduğunuz ekranı kaybetmeden yazıcılar arasında geçiş yapabilir veya yaygın filo işlemlerini (durum yenileme ya da kontrollere geçiş gibi) tek tıkla çalıştırabilirsiniz.
+
+### Canlı Kamera HUD (baş üstü bilgi katmanı)
+
+Kamera görüntüsü üzerinde durum ve kontrolleri tek bakışta sunan kompakt bir **HUD** yerleşimi bulunur:
+
+- **LIVE (Canlı) rozeti:** video akışının aktif olarak oynadığını mı yoksa yeniden bağlanma/çevrimdışı durumunda mı olduğunu renkli canlı simgeyle gösterir.
+- **Hızlı yeniden bağlanma:** takılan bir kamera akışını paneli kapatmadan tek tıkla yeniden bağlamak için HUD üzerindeki yeniden bağlan düğmesini kullanın.
+- **Tam ekran görünümü:** kritik ilk katmanı incelerken kamerayı büyük bir görünüme genişletmek için HUD tam ekran düğmesine basın; kontrol paneline dönmek için tam ekrandan çıkın.
+
+### Otomatik kamera hafızası ve tek seferlik keşif
+
+- **Çalışan kamerayı hatırlar:** çalışan bir kamera adresi onaylandığında MakerSpell onu o yazıcı için kaydeder ve bir sonraki ziyarette doğrudan yeniden bağlanır.
+- **Tek keşif taraması:** uygulama, iç içe tekrarlanan aramalar yerine her yazıcı oturumunda **tek** temiz keşif taraması çalıştırır. Elle **Tekrar Dene** yalnızca siz istediğinizde yeni bir tek tarama başlatır.
+
+### Yazıcı ekranlarında Z-UP 3/4 izometrik G-code küçük önizlemeleri
+
+MakerSpell'den dilimlenip gönderilen G-code dosyaları artık dik duran (Z yukarı) üç çeyrek açılı **Z-UP 3/4 izometrik küçük önizlemeler** içerir. Yazıcınızın kendi ekranından (veya yerel depolama listesinden) dosyalara baktığınızda, dosyaya gömülü önizleme modeli düz yukarıdan bir taslak yerine gerçek baskı yönünde ayakta gösterir; bu da doğru dosyayı makinenin ekranında çok daha kolay bulmanızı sağlar.

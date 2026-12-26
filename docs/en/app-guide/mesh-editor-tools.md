@@ -112,3 +112,48 @@ The **Lay on face** tool highlights flat candidate faces with clean rounded outl
 - Apply one tool at a time and check the result in the view before the next one.
 - For a hollow print that will be filled later, keep the drain hole open.
 - If simplify removes too much, reopen the tool and raise **Keep detail**.
+
+## Upgraded Planar Cut & Watertight Mesh Boolean
+
+### Planar Cut with tilt angles and pin connectors
+
+1. Select a model and open **Cut** → **Plane Cut** (or the planar cut dialog in the toolbar).
+2. Set the cutting height and tilt the cutting plane with **Pitch X** and **Roll Z** angles to make angled or beveled cuts instead of only horizontal slices. The live cutting plane preview updates on the model.
+3. Choose what to keep after cutting:
+   - **Keep Both:** keeps both halves as separate objects on the plate.
+   - **Keep Upper:** keeps only the part above the cutting plane.
+   - **Keep Lower:** keeps only the part below the cutting plane.
+4. Turn on **Dowel Pin & Socket** connectors when joining parts later. MakerSpell places alignment pins on one half and matching clearance sockets on the other, with an adjustable **clearance tolerance** (mm) so pins slide in without excessive play.
+5. Confirm to apply the cut.
+
+### Mesh Boolean (Union, Difference, Intersection)
+
+Combine two solid bodies cleanly with **watertight** results that slice without non-manifold warnings:
+
+- **Union:** merges two overlapping objects into a single solid body.
+- **Difference:** subtracts the second object from the first to carve clean pockets or cutouts.
+- **Intersection:** keeps only the overlapping volume shared by both objects.
+
+Select the target objects in order and run **Boolean Union**, **Boolean Difference**, or **Boolean Intersection** from the mesh/boolean tools. The resulting body is closed and ready to slice.
+
+## Add Model Popover, Windows Drag-and-Drop & Multi-Tab Projects
+
+### Compact two-column Add Model popover
+
+Click **Add Model** in the toolbar to open the compact **two-column popover**: browse and add quick **primitives** (such as box, cylinder, sphere, cone and other basic shapes) from the left column and adjust import or placement options on the right without covering the whole build plate.
+
+### Native Windows drag-and-drop
+
+On Windows you can drag files straight from **File Explorer** onto the MakerSpell window — drop them onto the 3D view or onto an open tab to load them:
+
+- Supported formats: **`.stl`**, **`.3mf`**, **`.obj`**, **`.step`**, and **`.gcode`**.
+- Dropping model files adds them to your project; dropping a `.gcode` file opens its toolpath preview so you can inspect it or send it to a printer.
+
+### Browser-style Multi-Tab projects
+
+Work on several projects side by side with browser-style tabs at the top of the workspace:
+
+- **New tab:** press **`Ctrl+T`** (or click the **+** tab button) to open a fresh project tab.
+- **Close tab:** press **`Ctrl+W`** or **middle-click** a tab to close it. Unsaved changes prompt for confirmation before closing.
+- **Switch tabs:** press **`Ctrl+Tab`** to cycle forward through open project tabs, or click any tab title directly.
+- Each tab keeps its own models, slice settings, and edit state, so switching tabs does not mix up your projects.

@@ -83,3 +83,23 @@ Mirror flips the selected model without moving it on the build plate:
 > **Tip:** use an X mirror for a left/right pair of brackets, or a Z mirror
 > when you need to flip a part so the other face sits on the plate. Because the
 > part stays in place, you can compare both orientations without re-centering.
+
+## Upgraded 3D Surface Measure (Surface Picking, Ø & Wall Thickness)
+
+The upgraded **3D Surface Measure** lets you measure directly on the model's surface with smart point snapping:
+
+1. Open **Measure** from the viewport or CAD toolbar.
+2. Click directly on the model surface. Smart snapping recognizes three kinds of targets:
+   - **Vertices:** exact corner points of the geometry.
+   - **Sharp edge midpoints:** snaps to the middle of crisp edges for symmetric measurements.
+   - **Cylindrical hole diameters (Ø):** clicking a circular hole wall shows its **Ø diameter** and center position directly — ideal for bolt and pin holes.
+3. **Instant opposite-wall thickness readout:** while measuring across a wall or shell, the thickness between the front and back walls appears immediately so you can verify minimum printable wall thickness without switching tools.
+4. **ΔX / ΔY / ΔZ + angle HUD:** the on-screen HUD panel shows the component offsets (**ΔX**, **ΔY**, **ΔZ** in mm), total distance, and the **angle** between measurements, updating live as you pick points.
+
+## Native CAD Workspace: Single-Window Experience
+
+On Windows desktop, **Native CAD Workspace** gives you a true single-window CAD experience with no embedded browser frames:
+
+- **One unified native window:** model view, top workspace bar, left tool rail, flyout panels and bottom history strip live together in a single fast native window.
+- **Smooth camera & direct editing:** orbit, pan, and zoom stay responsive while running sketch, extrude, cut, revolve, fillet/chamfer, and measure commands.
+- **Seamless hand-off back to slicing:** switch back to the Slicer from the top segmented workspace bar whenever your part is ready, keeping your model placement on the build plate.

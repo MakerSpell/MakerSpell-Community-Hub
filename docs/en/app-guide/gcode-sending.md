@@ -67,3 +67,17 @@ After slicing completes (or when you open a `.gcode` file directly), the unified
 - **Color Show (10 Visualization Modes) & Visibility Filters:** Switch between **Feature Type**, **Filament**, **Speed**, **Flow**, **Layer Height**, **Line Width**, **Layer Time**, **Layer Time (Log)**, **Fan Speed**, and **Temperature**. Use the checkboxes in the role and filament tables—and the **Travel**, **Retraction**, **Unretraction**, **Wipe**, **Z Hop**, and **Seams** move-type filters—to show or hide individual toolpath categories. Metric color legends show the live minimum-to-maximum scale for speed, flow, temperature, fan, or layer timing.
 - **G-code Line Inspector:** Switch to the **G-code** tab inside the panel to inspect commands alongside line numbers, track the active move's command, or jump directly to a specific line.
 - **Layer Slider, Single Layer & Move Scrubber:** Use the vertical slider on the right to inspect up to any layer, enable **Single layer** to isolate only the active slice plane, and drag the bottom horizontal move scrubber to step through nozzle moves step by step within the active layer.
+
+---
+
+## 4. Split-Hero Send G-code Preflight Modal & Automatic Printer Control Handoff
+
+The redesigned **Send G-code** dialog uses a **Split-Hero** layout that separates visual model confirmation on one side from transfer options and safety checks on the other:
+
+1. **Left hero panel:** review a clear preview of the sliced model together with print time, filament usage, and layer height so you can confirm you are sending the right job.
+2. **Right preflight panel:**
+   - Pick the target printer and review connection status and filament slot mapping (for CFS/AMS printers).
+   - Check automatic **preflight** items before transfer; the verified-printer rules above still apply — non-verified printers stay locked to **Upload Only**.
+   - Choose **Upload Only** or **Upload & Print** as usual and press the send button.
+3. **Automatic switch to Printer Control after sending:** once the transfer completes, MakerSpell automatically opens the target printer's **Printer Control** screen so you can watch heating, homing, and the first layers on the live camera right away.
+   - To turn this handoff off or on, open **Settings** and toggle the **Open Printer Control after sending** option under G-code sending preferences. When turned off, the app stays on the current screen after upload.

@@ -92,3 +92,25 @@ After slicing, the G-code preview colours every toolpath by its **role**. Next t
 5. If **Solid infill** is high, reduce the top/bottom shell layers before lowering overall infill density.
 
 > **Tip:** The same print can be checked for risk before you send it. See [Pre-Flight diagnostics & safety gate](preflight-and-safety-gate.md) for the risk score, the physical safety gate, and the multi-material purge summary.
+
+## 7. Full FDM Parameter Coverage & Midnight / Indigo Themes
+
+### 100% real FDM parameter coverage across four tabs
+
+The Print Settings panel now covers the full set of real FDM slicing parameters — every field maps to an actual slicer setting and affects the generated toolpaths — organized into four clear tabs:
+
+1. **Print tab:** quality (layer heights, line widths), strength (walls, shells, infill), speed, acceleration, cooling, support structures, and surface finishing options.
+2. **Filament tab:** nozzle/bed temperatures, flow ratios, retraction and wipe settings, filament diameters, pressure/flow advance behavior, and multi-filament purge/volume values.
+3. **Printer tab:** printer limits (max speeds and accelerations), travel and lift behavior, extruder hardware capabilities, nozzle size, and single-extruder multi-material settings.
+4. **Plate tab:** build-plate adhesion options (brim types and widths, skirt loops and distances, draft shields and raft settings) along with bed temperature references.
+
+Use the tab bar at the top of the settings panel to move between these four groups. On desktop docked mode, changes still apply live immediately.
+
+### Midnight & Indigo dark/light themes
+
+MakerSpell's appearance preferences include refreshed **Midnight** and **Indigo** theme palettes for both **dark** and **light** modes:
+
+- **Midnight:** deep neutral dark tones for late-night workshop sessions (dark) and crisp, high-contrast slate accents on a light background (light).
+- **Indigo:** rich indigo-blue accents and surfaces in dark mode (dark) or soft indigo-tinted highlights on a clean light canvas (light).
+
+To switch themes, open **Settings → Appearance / Theme** (or use the theme button in the workspace header) and pick your preferred palette and light/dark mode. Your choice is saved automatically for future sessions.

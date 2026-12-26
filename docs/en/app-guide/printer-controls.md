@@ -102,3 +102,29 @@ search is going:
 | "None of the known camera methods worked." | No automatic method matched this printer | Press **Retry** once the printer is awake, or choose **Enter camera address** |
 | Camera worked before, now it is missing | The printer was disconnected or its camera address changed | Wake the printer, then press **Retry** to search again |
 | Want to use a different camera address | You have a custom camera URL | Choose **Enter camera address**, type the address and press **Test address** |
+
+---
+
+## 4. Redesigned Single-Row Header, Fleet Strip, Live Camera HUD & Z-UP Thumbnails
+
+### Single-row Printer Control header and fleet sidebar strip
+
+- **Single-row header:** printer name, connection state, and primary status actions now sit on one clean horizontal row at the top of Printer Control, freeing vertical space for the camera and temperature cards.
+- **Quick fleet sidebar action strip:** the fleet sidebar on the left includes a compact **quick action strip** so you can switch between printers or run common fleet actions (such as refresh status or open controls) with one click without losing your place.
+
+### Live Camera HUD
+
+A compact heads-up overlay (**HUD**) sits on the camera feed for at-a-glance status and controls:
+
+- **LIVE badge:** a colored live indicator shows when the video stream is actively playing versus reconnecting or offline.
+- **Quick reconnect:** use the HUD reconnect control to re-establish a stalled camera stream in one click without closing the panel.
+- **Fullscreen view:** press the HUD fullscreen button to expand the camera to a large view while inspecting a critical first layer, and exit fullscreen to return to the dashboard.
+
+### Automatic camera memory and single-discovery
+
+- **Remembers the best camera:** once a working camera address is confirmed, MakerSpell saves it for that printer and reconnects directly on the next visit.
+- **Single discovery pass:** instead of running overlapping searches, the app runs **one** clean discovery pass per printer session. Manual **Retry** simply starts a fresh single pass when you ask for it.
+
+### Z-UP 3/4 isometric G-code thumbnails on printer screens
+
+G-code files sliced and sent from MakerSpell now include **Z-UP 3/4 isometric thumbnails** oriented upright (Z-up) in three-quarter view. When you browse files on your printer's own screen (or in its local storage list), the embedded preview shows the model standing in its real print orientation rather than a flat top-down outline, making it much easier to identify the right file on the machine.

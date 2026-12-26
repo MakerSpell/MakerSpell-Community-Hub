@@ -76,3 +76,25 @@ Dilimlemeden sonra G-code önizlemesi her takımyolunu **rolüne** göre renklen
 5. **Katı dolgu** yüksekse toplam dolgu yoğunluğunu düşürmeden önce üst/alt kabuk katmanlarını azaltın.
 
 > **İpucu:** Aynı baskı, gönderilmeden önce risk açısından da denetlenebilir. Risk puanı, fiziksel güvenlik kapısı ve çoklu-malzeme purge özeti için [Uçuş Öncesi tanılama ve güvenlik kapısı](preflight-and-safety-gate.md) sayfasına bakın.
+
+## 7. Tam FDM Parametre Kapsamı ve Midnight / Indigo Temaları
+
+### Dört sekmede %100 gerçek FDM parametre kapsamı
+
+Baskı Ayarları paneli artık tam gerçek FDM dilimleme parametrelerini kapsar — her alan gerçek bir dilimleyici ayarına karşılık gelir ve oluşturulan takımyollarını etkiler. Parametreler dört net sekme halinde düzenlenir:
+
+1. **Baskı (Print) sekmesi:** kalite (katman yükseklikleri, çizgi genişlikleri), mukavemet (duvarlar, kabuklar, dolgu), hız, ivme, soğutma, destek yapıları ve yüzey bitirme seçenekleri.
+2. **Filament sekmesi:** nozul/tabla sıcaklıkları, akış oranları, geri çekme ve silme ayarları, filament çapları, basınç/akış ilerleme davranışı ve çoklu filament purge/hacim değerleri.
+3. **Yazıcı (Printer) sekmesi:** yazıcı sınırları (maksimum hız ve ivmeler), boşta hareket ve kafa kaldırma davranışı, ekstrüder donanım yetenekleri, nozul çapı ve tek ekstrüderli çoklu malzeme ayarları.
+4. **Tabla (Plate) sekmesi:** baskı tablası yapışma seçenekleri (kenarlık türleri ve genişlikleri, etek turları ve mesafeleri, hava perdesi ve raft ayarları) ile tabla sıcaklığı referansları.
+
+Bu dört grup arasında geçiş yapmak için ayarlar panelinin üstündeki sekme çubuğunu kullanın. Masaüstündeki kenetli modda değişiklikler yine canlı olarak anında uygulanır.
+
+### Midnight ve Indigo koyu/açık temalar
+
+MakerSpell'in görünüm tercihleri hem **koyu** hem **açık** mod için yenilenmiş **Midnight (Gece Yarısı)** ve **Indigo (Çivit Mavisi)** tema paletleri sunar:
+
+- **Midnight:** gece baskı takipleri için derin nötr koyu tonlar (koyu mod) veya açık zemin üzerinde net, yüksek kontrastlı arduvaz vurgular (açık mod).
+- **Indigo:** koyu modda zengin çivit mavisi vurgular ve yüzeyler (koyu mod) ya da temiz açık zemin üzerinde yumuşak çivit mavisi tonlu vurgular (açık mod).
+
+Tema değiştirmek için **Ayarlar → Görünüm / Tema** bölümünü açın (veya çalışma alanı başlığındaki tema düğmesini kullanın) ve tercih ettiğiniz paleti ile açık/koyu modu seçin. Seçiminiz sonraki oturumlar için otomatik olarak kaydedilir.
