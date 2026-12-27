@@ -7,7 +7,7 @@
     "en",
     "tr"
   ],
-  "lastUpdated": "2026-12-27T12:00:00.000Z",
+  "lastUpdated": "2026-12-28T12:00:00.000Z",
   "locales": {
     "en": {
       "categories": [
@@ -545,6 +545,101 @@
                 "cad",
                 "viewcube",
                 "preferences"
+              ]
+            },
+            {
+              "id": "app-free-3d-printing-calculators",
+              "title": "Free 3D Printing Calculators: Cost, Flow & G-Code",
+              "path": "docs/en/app-guide/free-3d-printing-calculators.md",
+              "summary": "Step-by-step guide to the free browser tools: print cost and selling price, hotend volumetric flow, Klipper rotation distance and pressure advance helpers, and a local G-code analyzer.",
+              "screenshots": [],
+              "tags": [
+                "tools",
+                "calculators",
+                "cost",
+                "pricing",
+                "flow-rate",
+                "klipper",
+                "gcode"
+              ]
+            },
+            {
+              "id": "app-mixed-filament-and-gradients",
+              "title": "Mixed Filament & Color Gradients",
+              "path": "docs/en/app-guide/mixed-filament-and-gradients.md",
+              "summary": "Combine two to four spools into one virtual filament, tune the ratios, run a Z-height color gradient, use mixing suggestions, and understand hardware mixing versus the safe optical layer mode on single-nozzle AMS and CFS printers such as the Creality K1 and Hi Combo.",
+              "screenshots": [],
+              "tags": [
+                "mixed-filament",
+                "gradient",
+                "multicolor",
+                "ams",
+                "cfs",
+                "creality",
+                "ratio"
+              ]
+            },
+            {
+              "id": "app-paint-v2-studio",
+              "title": "Paint V2 Studio: Channels, Brushes, Edge Quality & Photo Projection",
+              "path": "docs/en/app-guide/paint-v2-studio.md",
+              "summary": "Step-by-step guide to the Paint V2 Studio desktop floating dock and mobile bottom drawer: Color, Support and Seam channels, Circle, Sphere, Triangle, Smart Fill, Gap Fill, Height Range, Mask and Eraser tools, Edge Quality (Off/Smooth/Ultra), Crease Barrier, Lazy-Mouse with Trail, X Symmetry, and Project from Photo (Beta).",
+              "screenshots": [],
+              "tags": [
+                "app",
+                "paint-v2",
+                "paint",
+                "painting",
+                "channels",
+                "support-painting",
+                "seam",
+                "brush",
+                "mask",
+                "eraser",
+                "edge-quality",
+                "crease-barrier",
+                "lazy-mouse",
+                "x-symmetry",
+                "project-from-photo",
+                "beta",
+                "desktop-dock",
+                "mobile-drawer"
+              ]
+            },
+            {
+              "id": "app-virtual-print-twin",
+              "title": "Virtual Print Twin: Preview, Defects and Retry",
+              "path": "docs/en/app-guide/virtual-print-twin.md",
+              "summary": "Use the Virtual Print Twin in Preview: default-expanded report, running and unavailable status with Retry, quality score and safety badge, eight sub-scores, defect list and G-code Defect Map with tap-to-jump layer and line navigation, plus hardware safety boundaries.",
+              "screenshots": [],
+              "tags": [
+                "app",
+                "virtual-print-twin",
+                "preview",
+                "defects",
+                "retry",
+                "g-code",
+                "defect-map",
+                "safety",
+                "simulation"
+              ]
+            },
+            {
+              "id": "app-filament-vault-and-mixed-filament",
+              "title": "Filament Vault & Mixed Filament: From Spool to Print",
+              "path": "docs/en/app-guide/filament-vault-and-mixed-filament.md",
+              "summary": "Connect Filament Vault spool tracking to mixed filament recipes and Z-height gradients, understand hardware mixing versus safe optical layer mode on single-nozzle printers, and follow verified printer and Safe-Mode Upload Only safety boundaries.",
+              "screenshots": [],
+              "tags": [
+                "app",
+                "filament",
+                "vault",
+                "mixed-filament",
+                "gradient",
+                "spool",
+                "safe-mode",
+                "optical-mode",
+                "safety"
               ]
             }
           ]
@@ -1654,6 +1749,100 @@
                 "cad",
                 "viewcube",
                 "tercihler"
+              ]
+            },
+            {
+              "id": "app-free-3d-printing-calculators",
+              "title": "Ücretsiz 3D Baskı Hesaplayıcıları: Maliyet, Akış & G-Code",
+              "path": "docs/tr/app-guide/free-3d-printing-calculators.md",
+              "summary": "Ücretsiz tarayıcı araçlarının adım adım kullanımı: baskı maliyeti ve satış fiyatı, hotend hacimsel akışı, Klipper rotation distance ve pressure advance yardımcıları ile yerel G-code analizcisi.",
+              "screenshots": [],
+              "tags": [
+                "araclar",
+                "hesaplayici",
+                "maliyet",
+                "fiyatlandirma",
+                "akis-hizi",
+                "klipper",
+                "gcode"
+              ]
+            },
+            {
+              "id": "app-mixed-filament-and-gradients",
+              "title": "Karışık Filament ve Renk Geçişleri",
+              "path": "docs/tr/app-guide/mixed-filament-and-gradients.md",
+              "summary": "İki ile dört makarayı tek bir sanal filamente birleştirme, oranları ayarlama, Z yüksekliği renk geçişi kurma, karışım önerilerini kullanma ve Creality K1 ile Hi Combo gibi tek nozullu AMS ve CFS yazıcılarda donanım karıştırma ile güvenli optik katman modu arasındaki fark.",
+              "screenshots": [],
+              "tags": [
+                "karisik-filament",
+                "gecis",
+                "cok-renkli",
+                "ams",
+                "cfs",
+                "creality",
+                "oran"
+              ]
+            },
+            {
+              "id": "app-paint-v2-studio",
+              "title": "Paint V2 Studio: Kanallar, Fırçalar, Kenar Kalitesi ve Fotoğraftan Projeksiyon",
+              "path": "docs/tr/app-guide/paint-v2-studio.md",
+              "summary": "Paint V2 Studio masaüstü yüzen paneli ve mobil alt çekmecesi için adım adım kılavuz: Renk, Destek ve Dikiş kanalları; Daire, Küre, Üçgen, Akıllı Doldurma, Boşluk Doldurma, Yükseklik Aralığı, Maske ve Silgi araçları; Kenar Kalitesi (Off/Smooth/Ultra), Kıvrım Bariyeri, Lazy-Mouse ve İz, X Simetrisi ve Fotoğraftan Projeksiyon (Beta).",
+              "screenshots": [],
+              "tags": [
+                "app",
+                "paint-v2",
+                "boyama",
+                "kanallar",
+                "destek-boyama",
+                "dikis",
+                "firca",
+                "maske",
+                "silgi",
+                "kenar-kalitesi",
+                "kivrim-bariyeri",
+                "lazy-mouse",
+                "x-simetri",
+                "fotograftan-projeksiyon",
+                "beta",
+                "masaustu-panel",
+                "mobil-cekmece"
+              ]
+            },
+            {
+              "id": "app-virtual-print-twin",
+              "title": "Sanal Baskı İkizi: Ön İzleme, Hatalar ve Yeniden Deneme",
+              "path": "docs/tr/app-guide/virtual-print-twin.md",
+              "summary": "Ön İzlemede Sanal Baskı İkizi: açık başlayan rapor, çalışıyor ve kullanılamıyor durumu ile Yeniden Dene, kalite puanı ve güvenlik rozeti, sekiz alt puan, hata listesi ve katman/satıra atlama özellikli G-code Hata Haritası ile donanım güvenliği sınırları.",
+              "screenshots": [],
+              "tags": [
+                "app",
+                "sanal-baski-ikizi",
+                "on-izleme",
+                "hatalar",
+                "yeniden-dene",
+                "g-code",
+                "hata-haritasi",
+                "guvenlik",
+                "simulasyon"
+              ]
+            },
+            {
+              "id": "app-filament-vault-and-mixed-filament",
+              "title": "Filament Kasası ve Karışık Filament: Makaradan Baskıya",
+              "path": "docs/tr/app-guide/filament-vault-and-mixed-filament.md",
+              "summary": "Filament Kasası makara takibini karışık filament tarifleri ve Z yüksekliği geçişleriyle birleştirin, tek nozullu yazıcılarda donanım karıştırma ile güvenli optik katman modunu ayırt edin ve doğrulanmış yazıcı ile Güvenli Mod Yalnızca Yükle sınırlarını izleyin.",
+              "screenshots": [],
+              "tags": [
+                "app",
+                "filament",
+                "kasa",
+                "karisik-filament",
+                "gecis",
+                "makara",
+                "guvenli-mod",
+                "optik-mod",
+                "guvenlik"
               ]
             }
           ]
