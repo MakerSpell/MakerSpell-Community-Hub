@@ -101,6 +101,23 @@ Bu hedefler pratikte şu anlama gelir:
 - İstediğiniz zaman orijinal stok profilinize geri dönebilirsiniz.
 - Yalnızca güvenlik kontrollerinden geçen ve yazıcının fiziksel sınırları içinde kalan profiller önerilir.
 
+### Creality K1: pilot yazıcı
+
+**Creality K1**, eksiksiz bir ayar setine sahip ilk yazıcıdır. K1 için MakerSpell simülasyonda çok sayıda aday profili dener ve her hedef için en iyi güvenli olanı saklar:
+
+- En temiz yüzey ve en iyi dikiş yerleşimi için **MakerSpell Ayarı — Kalite**.
+- Günlük baskılar için **MakerSpell Ayarı — Dengeli**.
+- Güvenlik kontrollerinden hâlâ geçen en hızlı profil için **MakerSpell Ayarı — Turbo**.
+
+K1'inizde denemek için:
+
+1. **Creality K1** yazıcı profilinizi seçin ve modeli dilimleyin.
+2. Dilimleyici / Ön İzleme çalışma alanındaki **Akıllı Profil Danışmanı** kartını açın.
+3. Her hedef için tahmini puanı ve süreyi görmek için **Kalite**, **Dengeli** veya **Turbo** çipine dokunun.
+4. Her değişikliği gözden geçirmek için **Ayarları Karşılaştır** düğmesine, ardından **MakerSpell Ayarını Uygula** düğmesine dokunun.
+
+K1 stok profili asla değişmez: sonuç, daha sonra tekrar seçebileceğiniz ayrı bir **MakerSpell Ayarı** ön ayarı olarak kaydedilir. K1 yerel ağınızda ise daha yüksek pasaport katmanı sonucu otomatik olarak keskinleştirir. Snapmaker U1 ve Creality Hi Combo gibi diğer doğrulanmış yazıcılar da ayar setleri hazır oldukça aynı akışı izler.
+
 ---
 
 ## 4. Öncesi / Sonrası Karşılaştırma ve Tek Tıkla Uygulama

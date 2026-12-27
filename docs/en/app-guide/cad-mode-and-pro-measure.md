@@ -103,3 +103,43 @@ On Windows desktop, **Native CAD Workspace** gives you a true single-window CAD 
 - **One unified native window:** model view, top workspace bar, left tool rail, flyout panels and bottom history strip live together in a single fast native window.
 - **Smooth camera & direct editing:** orbit, pan, and zoom stay responsive while running sketch, extrude, cut, revolve, fillet/chamfer, and measure commands.
 - **Seamless hand-off back to slicing:** switch back to the Slicer from the top segmented workspace bar whenever your part is ready, keeping your model placement on the build plate.
+
+## Right-Click Quick Actions
+
+Right-click anywhere on the CAD canvas (or long-press on a touch screen) to open the CAD quick-action menu. It only offers CAD commands — you never see slicer plate actions mixed in.
+
+### While no sketch is open
+
+- **New Sketch** — starts a sketch session right away.
+- **Add Primitive** — a submenu with **Box**, **Cylinder** and **Sphere**.
+- **Model commands** — **Extrude**, **Revolve**, **Fillet**, **Chamfer**, **Shell** and **Offset Plane**. **Fillet**, **Chamfer** and **Shell** stay grey until a body is selected.
+- **Boolean** — a submenu with **Union**, **Cut** and **Intersect**.
+- **Camera** — a submenu with **Isometric**, **Top**, **Front** and **Right** views.
+- **Undo** (`Ctrl+Z`) and **Redo** (`Ctrl+Y`) — grey when there is nothing to undo or redo.
+- **Import STEP** and **Export STEP** — at the bottom of the menu.
+
+### While a sketch is open
+
+The menu switches to sketch commands: **Finish Sketch** (green), **Cancel Sketch**, then **Line**, **Rectangle**, **Circle**, **Trim** and **Dimension**. The camera, undo/redo and STEP entries stay available below.
+
+### Right-click in the Browser tree
+
+Right-click a row in the left **Browser** tree (or long-press it) to act on that item directly:
+
+| Row | Actions |
+| --- | --- |
+| **Sketch** | **Edit Sketch**, **Show** / **Hide**, **Clear** |
+| **Body** | **Show** / **Hide**, **Delete** |
+| **Feature** | **Hide** (suppresses the step) or **Show** (brings it back) |
+| **Contour** | **Delete** |
+
+Double-click a sketch row to jump straight back into that sketch for editing.
+
+## One Unified Look: Slicer and CAD Mode
+
+Slicer and CAD Mode now share a single Midnight & Indigo visual language, so your eyes never have to re-learn the screen when you switch workspaces.
+
+- **Same colours for the same meaning:** indigo marks the active tool and primary actions, green means confirm, red means cut or cancel, amber marks warnings and construction geometry, and blue marks hints such as an under-defined sketch.
+- **Same glass panels:** flyouts, inspectors, the Browser dock, the History strip, slice progress, paint and slicer feature panels all use the same translucent panels, borders and spacing.
+- **Theme aware:** in the dark theme you get the midnight studio look; in the light theme the same hierarchy stays readable on a bright background.
+- **Same icons and sizes:** CAD tools and slicer tools use the same colourful icon family, and every button is at least finger-sized on touch screens.

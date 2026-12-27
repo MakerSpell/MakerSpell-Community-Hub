@@ -87,3 +87,43 @@ Windows masaüstünde **Yerel CAD Çalışma Alanı**, gömülü tarayıcı penc
 - **Tek birleşik yerel pencere:** model görünümü, üst çalışma alanı çubuğu, sol araç rayı, açılır alt paneller ve alt geçmiş şeridi tek hızlı yerel pencerede birlikte çalışır.
 - **Akıcı kamera ve doğrudan düzenleme:** eskiz, ekstrüzyon, kesme, döndürme, yuvarlatma/pah kırma ve ölçüm komutlarını çalıştırırken döndürme, kaydırma ve yakınlaştırma hızlı kalır.
 - **Dilimlemeye sorunsuz dönüş:** parçanız hazır olduğunda üst bölümlü çalışma alanı çubuğundan **Dilimleyici**'ye dönün; modelin tabla üzerindeki konumu korunur.
+
+## Sağ Tık Hızlı İşlemler
+
+CAD tuvaline sağ tıklayın (dokunmatik ekranda basılı tutun) ve CAD hızlı işlem menüsünü açın. Menü yalnızca CAD komutlarını gösterir; dilimleyici tabla işlemleri burada hiç karışmaz.
+
+### Açık eskiz yokken
+
+- **Yeni Eskiz** — hemen bir eskiz oturumu başlatır.
+- **İlkel Ekle** — **Kutu**, **Silindir** ve **Küre** alt menüsü.
+- **Model komutları** — **Ekstrüzyon**, **Döndürme**, **Yuvarlatma**, **Pah**, **Kabuk** ve **Ofset Düzlem**. **Yuvarlatma**, **Pah** ve **Kabuk**, bir gövde seçilene kadar gri kalır.
+- **Boolean** — **Birleştir**, **Kes** ve **Kesişim** alt menüsü.
+- **Kamera** — **İzometrik**, **Üst**, **Ön** ve **Sağ** görünüm alt menüsü.
+- **Geri Al** (`Ctrl+Z`) ve **Yinele** (`Ctrl+Y`) — geri alınacak ya da yinelenecek adım yoksa gri görünür.
+- **STEP İçe Aktar** ve **STEP Dışa Aktar** — menünün altında.
+
+### Eskiz açıkken
+
+Menü eskiz komutlarına geçer: **Eskizi Bitir** (yeşil), **Eskizi İptal Et**, ardından **Çizgi**, **Dikdörtgen**, **Daire**, **Kırp** ve **Ölçülendir**. Kamera, geri al/yinele ve STEP satırları alt kısımda açık kalır.
+
+### Tarayıcı ağacında sağ tık
+
+Soldaki **Tarayıcı** ağacında bir satıra sağ tıklayın (veya basılı tutun) ve o öğe üzerinde doğrudan işlem yapın:
+
+| Satır | İşlemler |
+| --- | --- |
+| **Eskiz** | **Eskizi Düzenle**, **Göster** / **Gizle**, **Temizle** |
+| **Gövde** | **Göster** / **Gizle**, **Sil** |
+| **Özellik** | **Gizle** (adımı bastırır) veya **Göster** (geri getirir) |
+| **Kontur** | **Sil** |
+
+Bir eskiz satırına çift tıklayarak o eskizi düzenlemek için doğrudan geri dönün.
+
+## Tek Ortak Görünüm: Dilimleyici ve CAD Modu
+
+Dilimleyici ve CAD Modu artık aynı Gece Yarısı & İndigo görsel dilini paylaşır; böylece çalışma alanı değiştirdiğinizde ekranı yeniden öğrenmeniz gerekmez.
+
+- **Aynı anlam, aynı renk:** indigo etkin aracı ve ana işlemleri, yeşil onayı, kırmızı kesmeyi veya iptali, amber uyarıları ve yardımcı geometriyi, mavi ise eksik tanımlı eskiz gibi ipuçlarını gösterir.
+- **Aynı cam paneller:** açılır paneller, denetçiler, Tarayıcı paneli, Geçmiş şeridi, dilimleme ilerlemesi, boyama ve dilimleyici özellik panelleri aynı yarı saydam panel, kenarlık ve aralıkları kullanır.
+- **Temaya duyarlı:** koyu temada gece yarısı stüdyo görünümünü alırsınız; açık temada aynı hiyerarşi parlak zeminde de okunaklı kalır.
+- **Aynı simgeler ve boyutlar:** CAD araçları ve dilimleyici araçları aynı renkli simge ailesini kullanır ve her düğme dokunmatik ekranda parmak boyutundadır.

@@ -101,6 +101,23 @@ What each goal means in practice:
 - You can switch back to the original stock profile at any time.
 - Only profiles that pass the safety checks and stay inside the printer's physical limits are offered.
 
+### Creality K1: the pilot printer
+
+The **Creality K1** is the first printer with a complete tuned set. For the K1, MakerSpell tries many candidate profiles in simulation and keeps the best safe one for each goal:
+
+- **MakerSpell Tuned — Quality** for the cleanest surface and the best seam placement.
+- **MakerSpell Tuned — Balanced** for everyday printing.
+- **MakerSpell Tuned — Turbo** for the fastest profile that still passes the safety checks.
+
+To try them on your K1:
+
+1. Select your **Creality K1** printer profile and slice the model.
+2. Open the **Smart Profile Advisor** card in the Slicer / Preview workspace.
+3. Tap **Quality**, **Balanced** or **Turbo** to see the projected score and time for each goal.
+4. Tap **Compare Settings** to review every change, then tap **Apply MakerSpell Tuned**.
+
+The K1 stock profile is never changed: the result is saved as a separate **MakerSpell Tuned** preset you can pick again later. If you have the K1 on your local network, the higher passport tier sharpens the result automatically. Other verified printers, such as the Snapmaker U1 and the Creality Hi Combo, follow the same flow as their tuned sets become available.
+
 ---
 
 ## 4. Compare Before / After and Apply with One Click

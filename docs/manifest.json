@@ -7,7 +7,7 @@
     "en",
     "tr"
   ],
-  "lastUpdated": "2026-12-27T01:27:57.000Z",
+  "lastUpdated": "2026-12-27T05:55:00.000Z",
   "locales": {
     "en": {
       "categories": [
@@ -243,14 +243,16 @@
               "id": "app-cad-mode-and-pro-measure",
               "title": "CAD Mode & Pro Measurement Guide",
               "path": "docs/en/app-guide/cad-mode-and-pro-measure.md",
-              "summary": "3D Surface Measure with vertex/midpoint snapping, hole diameter (Ø), instant wall thickness and ΔX/ΔY/ΔZ HUD, plus Native CAD Workspace single-window guide.",
+              "summary": "CAD right-click quick actions, one unified Slicer/CAD Midnight & Indigo look, 3D Surface Measure with vertex/midpoint snapping, hole diameter (Ø), instant wall thickness and ΔX/ΔY/ΔZ HUD, plus Native CAD Workspace single-window guide.",
               "tags": [
                 "cad",
                 "sketch",
                 "extrude",
                 "measure",
                 "wall-thickness",
-                "mirror"
+                "mirror",
+                "right-click",
+                "unified-look"
               ]
             },
             {
@@ -436,7 +438,7 @@
               "id": "app-smart-profile-autotuner-and-print-twin",
               "title": "Virtual Print Twin & Smart Profile Auto-Tuner",
               "path": "docs/en/app-guide/smart-profile-autotuner-and-print-twin.md",
-              "summary": "Preview print safety and quality with the Virtual Print Twin, read overhang, thermal and ringing warnings, understand the 3-Tier Printer Physics Passport, and apply non-destructive Quality, Balanced or Turbo tuned presets.",
+              "summary": "Preview print safety and quality with the Virtual Print Twin, read overhang, thermal and ringing warnings, understand the 3-Tier Printer Physics Passport, and apply non-destructive Quality, Balanced or Turbo tuned presets, including the Creality K1 pilot tuned set.",
               "screenshots": [],
               "tags": [
                 "app",
@@ -445,6 +447,7 @@
                 "quality-score",
                 "profile",
                 "auto-tuner",
+                "creality-k1",
                 "passport",
                 "presets",
                 "safety"
@@ -1289,14 +1292,16 @@
               "id": "app-cad-mode-and-pro-measure",
               "title": "CAD Modu ve Profesyonel Ölçüm Rehberi",
               "path": "docs/tr/app-guide/cad-mode-and-pro-measure.md",
-              "summary": "Köşe/kenar yakalama, delik çapı (Ø), anında et kalınlığı ve ΔX/ΔY/ΔZ HUD içeren yeni 3B Yüzey Ölçümü ile Yerel CAD Çalışma Alanı tek pencere rehberi.",
+              "summary": "CAD sağ tık hızlı işlemleri, Dilimleyici/CAD için tek ortak Gece Yarısı & İndigo görünüm, köşe/kenar yakalama, delik çapı (Ø), anında et kalınlığı ve ΔX/ΔY/ΔZ HUD içeren yeni 3B Yüzey Ölçümü ile Yerel CAD Çalışma Alanı tek pencere rehberi.",
               "tags": [
                 "cad",
                 "sketch",
                 "extrude",
                 "olcum",
                 "et-kalinligi",
-                "aynalama"
+                "aynalama",
+                "sag-tik",
+                "ortak-gorunum"
               ]
             },
             {
@@ -1481,7 +1486,7 @@
               "id": "app-smart-profile-autotuner-and-print-twin",
               "title": "Sanal Baskı İkizi & Akıllı Profil Otomatik Ayarı",
               "path": "docs/tr/app-guide/smart-profile-autotuner-and-print-twin.md",
-              "summary": "Sanal Baskı İkizi ile baskı güvenliğini ve kalitesini önizleyin, çıkıntı, termal ve titreşim uyarılarını okuyun, 3 Katmanlı Yazıcı Fizik Pasaportu'nu anlayın ve yıkıcı olmayan Kalite, Dengeli veya Turbo ayar ön ayarlarını uygulayın.",
+              "summary": "Sanal Baskı İkizi ile baskı güvenliğini ve kalitesini önizleyin, çıkıntı, termal ve titreşim uyarılarını okuyun, 3 Katmanlı Yazıcı Fizik Pasaportu'nu anlayın ve Creality K1 pilot ayar seti dahil yıkıcı olmayan Kalite, Dengeli veya Turbo ayar ön ayarlarını uygulayın.",
               "screenshots": [],
               "tags": [
                 "app",
@@ -1490,6 +1495,7 @@
                 "kalite-puani",
                 "profil",
                 "otomatik-ayar",
+                "creality-k1",
                 "pasaport",
                 "on-ayar",
                 "guvenlik"
