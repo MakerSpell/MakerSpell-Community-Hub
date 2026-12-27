@@ -145,5 +145,5 @@ Repeat the whole sequence whenever you change filament brand, nozzle diameter, o
 
 ## Related guides
 
-- [Slicing settings & preferences](slicing-and-preferences.md) — where the profile values you tune here are stored.
-- [Pre-Flight diagnostics & safety gate](preflight-and-safety-gate.md) — what the app checks before it lets you send a print.
+- [Slicing settings & preferences](../app-guide/slicing-and-preferences.md) — where the profile values you tune here are stored.
+- [Pre-Flight diagnostics & safety gate](../app-guide/preflight-and-safety-gate.md) — what the app checks before it lets you send a print.

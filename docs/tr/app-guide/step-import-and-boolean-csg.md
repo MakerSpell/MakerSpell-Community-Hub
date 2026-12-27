@@ -138,4 +138,4 @@ Bu en çok kesim ve boolean sonuçları için önemlidir, çünkü hatalı hizal
 - [Yerel CAD çalışma alanı](native-cad-workspace.md) — STEP/STL dışa aktarma dahil tüm CAD araç seti.
 - [G-code gönderme ve dilimleme entegrasyonu](gcode-sending.md) — doğrulanmış yazıcılar ve Yalnızca Yükle koruması.
 - [Uçuş Öncesi tanılama ve güvenlik kapısı](preflight-and-safety-gate.md) — göndermeden önce risk puanı nasıl okunur.
-- [Kalibrasyon araçları](../../guides/calibration-tools.md) — pim boşluğunuzu söyleyen tolerans testi.
+- [Kalibrasyon araçları](../guides/calibration-tools.md) — pim boşluğunuzu söyleyen tolerans testi.

@@ -52,7 +52,7 @@ flowchart TD
 ```
 
 1. **Deklaratif JSON Tabanlı Sürücüler (`profile-v2`):** Yeni bir yazıcı modelini desteklemek veya arayüzünü özelleştirmek için uygulama kaynak kodunu derlemek gerekmez. JSON profili; ağ kanallarını (`channels`), endpoint operasyonlarını (`operations`), telemetri haritalamalarını (`state`), buton ve kontrol aksiyonlarını (`actions`) ve ekran düzenini (`ui`) bildirir.
-2. **Denetlenmiş Temel Taşıyıcılar (Transports):** Ağ soketleri, HTTP bağlantıları ve ikili (binary) haberleşme; güvenlik testlerinden geçmiş çekirdek adaptörler (`MoonrakerTransport`, `CrealityLocalTransport`, `OctoPrintTransport`, `BambuTransport` vb.) üzerinden yürütülür.
+2. **Denetlenmiş Temel Taşıyıcılar (Transports):** Ağ soketleri, HTTP bağlantıları ve ikili (binary) haberleşme; güvenlik testlerinden geçmiş çekirdek adaptörler (Moonraker, Creality Local, OctoPrint, Bambu Lab, Elegoo ve Prusa) üzerinden yürütülür.
 3. **Safe-Mode (Fiziksel Güvenlik):** Yalnızca laboratuvarda fiziksel olarak test edilip onaylanan cihazlar (`Creality K1`, `Snapmaker U1`, `Creality Hi / Hi Combo`) doğrudan uzaktan baskı başlatma yetkisine sahiptir. Topluluk cihazları katı `UPLOAD_ONLY` kuralına tabidir.
 
 ---

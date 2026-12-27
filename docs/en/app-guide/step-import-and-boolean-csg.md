@@ -138,4 +138,4 @@ This matters most for cut and boolean results, because a badly aligned half can 
 - [Native CAD workspace](native-cad-workspace.md) — the full CAD toolset, including STEP/STL export.
 - [G-code transfer & slicing integration](gcode-sending.md) — verified printers and the Upload Only guard.
 - [Pre-Flight diagnostics & safety gate](preflight-and-safety-gate.md) — how to read the risk score before sending.
-- [Calibration tools](../../guides/calibration-tools.md) — the tolerance test that tells you your pin clearance.
+- [Calibration tools](../guides/calibration-tools.md) — the tolerance test that tells you your pin clearance.

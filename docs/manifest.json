@@ -7,7 +7,7 @@
     "en",
     "tr"
   ],
-  "lastUpdated": "2026-12-26T12:20:00.000Z",
+  "lastUpdated": "2026-12-27T01:27:57.000Z",
   "locales": {
     "en": {
       "categories": [
@@ -467,6 +467,20 @@
                 "batch",
                 "vault",
                 "pricing"
+              ]
+            },
+            {
+              "id": "app-multi-tab-projects-and-3d-scanner",
+              "title": "Multi-Tab Projects & 3D Camera Scanner",
+              "path": "docs/en/app-guide/multi-tab-projects-and-3d-scanner.md",
+              "summary": "Keep several projects open in tabs, switch between them safely, and scan real objects into printable 3D models with your phone camera on a local network.",
+              "tags": [
+                "projects",
+                "tabs",
+                "workspace",
+                "3d-scanner",
+                "camera-scan",
+                "local"
               ]
             }
           ]
@@ -1003,9 +1017,7 @@
                 "dimensions",
                 "coordinates"
               ],
-              "screenshots": [
-                "assets/screenshots/web/viewer-transform-move.png"
-              ]
+              "screenshots": []
             },
             {
               "id": "guides-auto-orientation-options",
@@ -1500,6 +1512,20 @@
                 "parti",
                 "kasa",
                 "fiyatlandirma"
+              ]
+            },
+            {
+              "id": "app-multi-tab-projects-and-3d-scanner",
+              "title": "Sekmelerde Birden Çok Proje ve 3D Kamera Tarayıcısı",
+              "path": "docs/tr/app-guide/multi-tab-projects-and-3d-scanner.md",
+              "summary": "Birden çok projeyi sekmelerde açık tutma, güvenle aralarında geçiş yapma ve telefon kamerasıyla yerel ağda gerçek nesneleri baskıya hazır 3D modellere dönüştürme.",
+              "tags": [
+                "projeler",
+                "sekmeler",
+                "çalışma-alanı",
+                "3d-tarayıcı",
+                "kamera-taraması",
+                "yerel"
               ]
             }
           ]
@@ -2035,9 +2061,7 @@
                 "dimensions",
                 "coordinates"
               ],
-              "screenshots": [
-                "assets/screenshots/web/viewer-transform-move.png"
-              ]
+              "screenshots": []
             },
             {
               "id": "guides-auto-orientation-options",

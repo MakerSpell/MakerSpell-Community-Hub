@@ -60,5 +60,5 @@ Her taşıma adaptörü yazıcıyla aşağıdaki standart işlemler üzerinden i
 MakerSpell bir yazıcıyı bağlarken şu akışla adaptörü seçer:
 
 1. **Kullanıcı Tanımlı Profil:** Eğer cihaz için özel bir `profile-v2` atanmışsa, profildeki `channels` ve `operations` yürütülür.
-2. **Otomatik Probe Eşleşmesi:** Probe yanıtında `Creality` imzası varsa `CrealityLocalTransport`, `Moonraker` imzası varsa `MoonrakerTransport` seçilir.
-3. **Kullanıcı Değişimi:** Kullanıcı arayüzdeki "Yazıcı Ayarları" (`PrinterSettingsSheet`) üzerinden istediği adaptörü manuel olarak da seçebilir.
+2. **Otomatik Probe Eşleşmesi:** Probe yanıtında `Creality` imzası varsa Creality Local, `Moonraker` imzası varsa Moonraker adaptörü seçilir.
+3. **Kullanıcı Değişimi:** Kullanıcı, arayüzdeki "Yazıcı Ayarları" bölümünden istediği adaptörü manuel olarak da seçebilir.

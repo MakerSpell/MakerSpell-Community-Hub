@@ -20,7 +20,7 @@ Kullanıcı arayüzünde her bir filament bobini aşağıdaki bilgilerle görsel
 
 Bir 3D model dilimlendiğinde, dilimleyici (OrcaSlicer) çıktısında modelin hangi renk/malzeme ile basılması gerektiği belirtilir (Örn: `Filament 1: PLA Siyah`, `Filament 2: PLA Kırmızı`).
 
-G-code Gönderici (`GcodeSenderDialog`) ekranında:
+G-code Gönderici ekranında:
 1. Seçilen yazıcının bağlı bir CFS/AMS ünitesi olup olmadığı kontrol edilir.
 2. Yazıcıdan güncel slot telemetrisi istenir.
 3. Modeldeki filament gereksinimleri ile yazıcıdaki yuvalar otomatik eşleştirilir.
