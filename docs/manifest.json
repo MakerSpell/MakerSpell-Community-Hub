@@ -7,7 +7,7 @@
     "en",
     "tr"
   ],
-  "lastUpdated": "2026-12-27T05:55:00.000Z",
+  "lastUpdated": "2026-12-27T12:00:00.000Z",
   "locales": {
     "en": {
       "categories": [
@@ -21,7 +21,7 @@
               "id": "app-overview",
               "title": "App Overview & Features",
               "path": "docs/en/app-guide/README.md",
-              "summary": "General introduction, fleet control capabilities, and supported hardware.",
+              "summary": "General introduction, fleet control capabilities, supported hardware, and the 12 visual discovery category icons.",
               "screenshots": [
                 "assets/screenshots/app/app-overview-desktop.png",
                 "assets/screenshots/app/app-overview-tablet.png",
@@ -32,7 +32,9 @@
                 "desktop",
                 "mobile",
                 "overview",
-                "getting-started"
+                "getting-started",
+                "categories",
+                "category-icons"
               ]
             },
             {
@@ -110,7 +112,7 @@
               "id": "app-multicolor",
               "title": "Multi-Color Printing & Material Management",
               "path": "docs/en/app-guide/multicolor-printing.md",
-              "summary": "Reading filament bays, CFS/AMS slot matching, plus unified Paint V2 channels, 6 brushes/tools, Auto-Subdivide, X-Symmetry and painting shortcuts.",
+              "summary": "Reading filament bays, CFS/AMS slot matching, unified Paint V2 channels, 6 brushes/tools, Auto-Subdivide, X-Symmetry, painting shortcuts, and when the prime tower appears on a multi-color plate.",
               "tags": [
                 "filament",
                 "cfs",
@@ -119,7 +121,8 @@
                 "slots",
                 "paint-v2",
                 "painting",
-                "x-symmetry"
+                "x-symmetry",
+                "prime-tower"
               ]
             },
             {
@@ -243,7 +246,7 @@
               "id": "app-cad-mode-and-pro-measure",
               "title": "CAD Mode & Pro Measurement Guide",
               "path": "docs/en/app-guide/cad-mode-and-pro-measure.md",
-              "summary": "CAD right-click quick actions, one unified Slicer/CAD Midnight & Indigo look, 3D Surface Measure with vertex/midpoint snapping, hole diameter (Ø), instant wall thickness and ΔX/ΔY/ΔZ HUD, plus Native CAD Workspace single-window guide.",
+              "summary": "CAD right-click quick actions, seamless Slicer-to-CAD studio transitions in one unified Midnight & Indigo look, 3D Surface Measure with vertex/midpoint snapping, hole diameter (Ø), instant wall thickness and ΔX/ΔY/ΔZ HUD, plus Native CAD Workspace single-window guide.",
               "tags": [
                 "cad",
                 "sketch",
@@ -252,7 +255,9 @@
                 "wall-thickness",
                 "mirror",
                 "right-click",
-                "unified-look"
+                "unified-look",
+                "slicer-cad",
+                "workspace"
               ]
             },
             {
@@ -272,13 +277,14 @@
               "id": "app-pro-slicer-features",
               "title": "Pro Slicer Features: Surface, Quality & Adhesion",
               "path": "docs/en/app-guide/pro-slicer-features.md",
-              "summary": "Fuzzy skin, spiral vase mode, support ironing, bridging, gap fill, draft shield, raft and pressure advance in one panel.",
+              "summary": "Fuzzy skin, spiral vase mode, support ironing, bridging, gap fill, draft shield, raft and pressure advance in one panel, plus the free browser calculators.",
               "tags": [
                 "slicing",
                 "surface",
                 "bridging",
                 "adhesion",
-                "calibration"
+                "calibration",
+                "calculators"
               ]
             },
             {
@@ -484,6 +490,61 @@
                 "3d-scanner",
                 "camera-scan",
                 "local"
+              ]
+            },
+            {
+              "id": "app-openscad-parametric-studio",
+              "title": "OpenSCAD Parametric Studio: Customize, Render & Send to Slicer",
+              "path": "docs/en/app-guide/openscad-parametric-studio.md",
+              "summary": "Install OpenSCAD separately, open .scad files or the six starter templates, adjust Customizer sliders and views, render into the 3D viewport, Send to Slicer, and set the OpenSCAD path and timeout.",
+              "screenshots": [],
+              "tags": [
+                "app",
+                "openscad",
+                "parametric",
+                "customizer",
+                "templates",
+                "render",
+                "slicer",
+                "preferences",
+                "troubleshooting"
+              ]
+            },
+            {
+              "id": "app-filament-vault-and-inventory",
+              "title": "Filament Vault & Smart Spool Inventory",
+              "path": "docs/en/app-guide/filament-vault-and-inventory.md",
+              "summary": "Search 316+ global and Turkish filament profiles, Apply to Slicer in one click, weigh spools with tare, track remaining metres and value, read moisture risk and drying guides, check job feasibility, and import or export Spoolman JSON.",
+              "screenshots": [],
+              "tags": [
+                "app",
+                "filament",
+                "vault",
+                "inventory",
+                "spool",
+                "tare",
+                "moisture",
+                "drying",
+                "spoolman",
+                "brands"
+              ]
+            },
+            {
+              "id": "app-camera-controls-and-shortcuts",
+              "title": "Camera Controls & Keyboard Shortcuts",
+              "path": "docs/en/app-guide/camera-controls-and-shortcuts.md",
+              "summary": "One shared mouse navigation for Slicer and CAD, OrcaSlicer, Fusion 360, Blender or Custom presets, sensitivity and graphics options, the six-tab keyboard shortcut editor with conflict handling, and pro CAD shortcuts.",
+              "screenshots": [],
+              "tags": [
+                "app",
+                "camera",
+                "mouse",
+                "presets",
+                "shortcuts",
+                "keyboard",
+                "cad",
+                "viewcube",
+                "preferences"
               ]
             }
           ]
@@ -1070,7 +1131,7 @@
               "id": "app-overview",
               "title": "Uygulama Genel Bakış ve Özellikler",
               "path": "docs/tr/app-guide/README.md",
-              "summary": "Masaüstü ve mobil uygulamanın genel tanıtımı, öne çıkan özellikler ve desteklenen cihazlar.",
+              "summary": "Masaüstü ve mobil uygulamanın genel tanıtımı, öne çıkan özellikler, desteklenen cihazlar ve 12 görsel keşif kategori simgesi.",
               "screenshots": [
                 "assets/screenshots/app/app-overview-desktop.png",
                 "assets/screenshots/app/app-overview-tablet.png",
@@ -1081,7 +1142,9 @@
                 "desktop",
                 "mobile",
                 "overview",
-                "getting-started"
+                "getting-started",
+                "kategoriler",
+                "kategori-simgeleri"
               ]
             },
             {
@@ -1159,7 +1222,7 @@
               "id": "app-multicolor",
               "title": "Çok Renkli Baskı ve Filament (CFS / AMS) Yönetimi",
               "path": "docs/tr/app-guide/multicolor-printing.md",
-              "summary": "Bobin yuvalarını görme, CFS/AMS eşleştirme ve birleşik Paint V2 kanalları, 6 fırça/araç, Auto-Subdivide, X-Symmetry ve boyama kısayolları.",
+              "summary": "Bobin yuvalarını görme, CFS/AMS eşleştirme, birleşik Paint V2 kanalları, 6 fırça/araç, Auto-Subdivide, X-Symmetry, boyama kısayolları ve prime kulesinin çok renkli tablada ne zaman göründüğü.",
               "tags": [
                 "filament",
                 "cfs",
@@ -1168,7 +1231,8 @@
                 "slots",
                 "paint-v2",
                 "boyama",
-                "x-symmetry"
+                "x-symmetry",
+                "prime-kulesi"
               ]
             },
             {
@@ -1292,7 +1356,7 @@
               "id": "app-cad-mode-and-pro-measure",
               "title": "CAD Modu ve Profesyonel Ölçüm Rehberi",
               "path": "docs/tr/app-guide/cad-mode-and-pro-measure.md",
-              "summary": "CAD sağ tık hızlı işlemleri, Dilimleyici/CAD için tek ortak Gece Yarısı & İndigo görünüm, köşe/kenar yakalama, delik çapı (Ø), anında et kalınlığı ve ΔX/ΔY/ΔZ HUD içeren yeni 3B Yüzey Ölçümü ile Yerel CAD Çalışma Alanı tek pencere rehberi.",
+              "summary": "CAD sağ tık hızlı işlemleri, tek ortak Gece Yarısı & İndigo görünümde Dilimleyici'den CAD stüdyosuna kesintisiz geçiş, köşe/kenar yakalama, delik çapı (Ø), anında et kalınlığı ve ΔX/ΔY/ΔZ HUD içeren yeni 3B Yüzey Ölçümü ile Yerel CAD Çalışma Alanı tek pencere rehberi.",
               "tags": [
                 "cad",
                 "sketch",
@@ -1301,7 +1365,9 @@
                 "et-kalinligi",
                 "aynalama",
                 "sag-tik",
-                "ortak-gorunum"
+                "ortak-gorunum",
+                "dilimleyici-cad",
+                "calisma-alani"
               ]
             },
             {
@@ -1321,13 +1387,14 @@
               "id": "app-pro-slicer-features",
               "title": "Pro Dilimleme Özellikleri: Yüzey, Kalite & Yapışma",
               "path": "docs/tr/app-guide/pro-slicer-features.md",
-              "summary": "Bulanık yüzey, spiral vazo modu, destek ütüleme, köprü, boşluk dolgusu, hava perdesi, raft ve basınç avansı tek panelde.",
+              "summary": "Bulanık yüzey, spiral vazo modu, destek ütüleme, köprü, boşluk dolgusu, hava perdesi, raft ve basınç avansı tek panelde; ayrıca ücretsiz tarayıcı hesaplayıcıları.",
               "tags": [
                 "dilimleme",
                 "yuzey",
                 "kopru",
                 "yapisma",
-                "kalibrasyon"
+                "kalibrasyon",
+                "hesaplayicilar"
               ]
             },
             {
@@ -1532,6 +1599,61 @@
                 "3d-tarayıcı",
                 "kamera-taraması",
                 "yerel"
+              ]
+            },
+            {
+              "id": "app-openscad-parametric-studio",
+              "title": "OpenSCAD Parametrik Stüdyo: Özelleştir, Oluştur ve Dilimleyiciye Gönder",
+              "path": "docs/tr/app-guide/openscad-parametric-studio.md",
+              "summary": "OpenSCAD'ı ayrıca kurun, .scad dosyalarını veya altı başlangıç şablonunu açın, Özelleştirici kaydırıcılarını ve görünümlerini ayarlayın, 3B görünüme işleyin, Dilimleyiciye Gönder'e basın ve OpenSCAD yolu ile zaman aşımını belirleyin.",
+              "screenshots": [],
+              "tags": [
+                "app",
+                "openscad",
+                "parametrik",
+                "ozellestirici",
+                "sablonlar",
+                "islem",
+                "dilimleyici",
+                "tercihler",
+                "sorun-giderme"
+              ]
+            },
+            {
+              "id": "app-filament-vault-and-inventory",
+              "title": "Filament Kasası & Akıllı Makara Envanteri",
+              "path": "docs/tr/app-guide/filament-vault-and-inventory.md",
+              "summary": "316+ küresel ve Türkiye yerel filament profilini arayın, tek tıkla Dilimleyiciye Uygula'ya basın, makaraları daralı tartın, kalan metre ve değeri takip edin, nem riski ve kurutma rehberini okuyun, iş uygunluğunu denetleyin ve Spoolman JSON içe/dışa aktarın.",
+              "screenshots": [],
+              "tags": [
+                "app",
+                "filament",
+                "kasa",
+                "envanter",
+                "makara",
+                "dara",
+                "nem",
+                "kurutma",
+                "spoolman",
+                "markalar"
+              ]
+            },
+            {
+              "id": "app-camera-controls-and-shortcuts",
+              "title": "Kamera Kontrolleri & Klavye Kısayolları",
+              "path": "docs/tr/app-guide/camera-controls-and-shortcuts.md",
+              "summary": "Dilimleyici ve CAD için ortak fare gezinmesi, OrcaSlicer, Fusion 360, Blender veya Custom ön ayarları, hassasiyet ve grafik seçenekleri, çakışma yönetimli altı sekmeli kısayol düzenleyici ve profesyonel CAD kısayolları.",
+              "screenshots": [],
+              "tags": [
+                "app",
+                "kamera",
+                "fare",
+                "on-ayarlar",
+                "kisayollar",
+                "klavye",
+                "cad",
+                "viewcube",
+                "tercihler"
               ]
             }
           ]
